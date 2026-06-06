@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        p {
+            width: 500px;
+            height: 350px;
+            padding: 10px;
+            margin: 100px auto;
+            outline: 1px solid orange;
+
+            position: relative;
+        }
+        p::after {
+            content: '';
+            display: block;
+            width: 10px;
+            height: 40px;
+            background-color: orange;
+            /* color: white; */
+            margin-bottom: 5px;
+
+            position: absolute;
+            bottom: 5px;
+            right: 5px;
+        }
+        p::before {
+            content: '';
+            display: block;
+            width: 10px;
+            height: 40px;
+            background-color: orange;
+            /* color: white; */
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+   <p>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+    Cupiditate voluptas non vel aut iusto numquam nisi est vero 
+    vitae eaque, tempore voluptatum atque possimus debitis porro 
+    minima quia maiores corporis.
+   </p> 
+</body>
+</html>

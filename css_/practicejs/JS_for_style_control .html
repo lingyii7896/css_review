@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <title>test</title>
+
+    <style>
+
+      div.img_block{
+        border: 1px solid red;
+        width: 100px;
+        height: 100px;
+        font-size: 0;
+      }
+      div.img_block > img{
+        width: 100%;
+      }
+
+    </style>
+
+  </head>
+
+
+  <body>
+    <button type="button" id="btn">按鈕</button>
+    <div class="img_block">
+      <img src="https://picsum.photos/id/222/200/200">
+    </div>
+
+    <script>
+
+      var x = document.getElementById("btn");
+      var y = document.getElementsByClassName("img_block")[0];
+      var z = document.getElementsByTagName("img")[0];
+
+      // function aaa(){
+      //    alert('變圓形');
+      //    z.style.borderRadius = "50px" ;
+      //    y.style.borderRadius = '50px' ;
+      //    z.style.transition = 'border-radius 1s';
+      //    y.style.transition = 'border-radius 1s';
+      //  }
+      
+      //  function bbb(){
+      //    alert('變方形');
+      //    z.style.borderRadius = "0px" ;
+      //    y.style.borderRadius = '0px' ;
+      //    z.style.transition = 'border-radius 1s';
+      //    y.style.transition = 'border-radius 1s';
+      //  }
+
+      //  x.addEventListener('click', 
+      //  funtion(){ 
+      //    if(z.style.borderRadius = "50px"){
+      //   bbb();
+      //  }else{
+      //   aaa();
+      //  };
+
+      //  });
+
+      // x.addEventListener('click', function(){
+      //   alert('變圓形');
+      //   z.style.borderRadius = "50px" ;
+      //   y.style.borderRadius = '50px' ;
+      //   z.style.transition = 'border-radius 1s';
+      //   y.style.transition = 'border-radius 1s';
+      // });
+
+
+
+    </script>
+  </body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./reset.css" />
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        width: 1200px;
+        margin: 15px auto;
+        margin-top: 0;
+      }
+      header {
+        /* outline: 1px solid olivedrab; */
+
+        /* background-color: white; */
+
+        height: 95px;
+      }
+
+      nav {
+        padding: 14px 0;
+        position: fixed;
+        z-index: 10;
+        width: 1200px;
+        background-color: white;
+      }
+      .navbar-right {
+        float: right;
+      }
+      .navbar-item {
+        display: inline-block;
+        margin-right: 45px;
+        margin-top: 10px;
+        transition: color 0.3s ease;
+      }
+      .navbar-item:hover {
+        color: rgb(215, 181, 133);
+        transition: color 0.3s ease;
+        border-bottom: 2px solid rgb(215, 181, 133);
+        cursor: pointer;
+      }
+      main {
+        background-image: url(../img/main_kv.jpg);
+        width: 1200px;
+        height: 675px;
+        margin-top: 35px;
+        position: relative;
+      }
+      h1 {
+        color: rgb(215, 181, 133);
+        font-size: 50px;
+        font-weight: revert;
+      }
+      h3 {
+        color: rgb(105, 109, 123);
+        font-size: 19px;
+        margin-top: 5px;
+      }
+      button {
+        background-color: rgb(255, 255, 255);
+        border: 0px;
+        border-radius: 4px;
+        color: rgb(154, 155, 157);
+        line-height: 25px;
+        font-size: 17px;
+        /* font-weight: 20px;設定無效？ */ /*單位錯了*/
+        font-weight: bold;
+
+        padding: 3px 10px;
+        margin: 20px 0;
+
+        transition: color 0.3s ease, background-color 0.3s ease;
+      }
+      button:hover {
+        background-color: rgb(105, 109, 123);
+        color: white;
+        transition: color 0.3s ease, background-color 0.3s ease;
+        cursor: pointer;
+      }
+
+      p {
+        color: rgb(84, 83, 80);
+        line-height: 3ch;
+      }
+      .div-main {
+        width: 500px;
+        height: 500px;
+        position: absolute;
+        top: 164px;
+        left: 43px;
+        /* box-sizing: border-box; */
+        /* outline: red solid 1px; */
+        /* margin-top: 20px; */
+      }
+      section {
+        text-align: center;
+      }
+
+      section p {
+        margin-top: 15px;
+        font-size: 20px;
+        color: rgb(105, 109, 123);
+      }
+      li {
+        display: inline-block;
+        /* margin-right: 56px; */
+      }
+      .pic {
+        transition: width 0.5s ease, heigh 0.5s ease;
+      }
+      .pic:hover {
+        width: 345px;
+        height: 310px;
+        max-width: 110%;
+        max-height: 110%;
+
+        transition: width 0.5s ease, heigh 0.5s ease;
+      }
+
+      /* --- point start --- */
+      .pic_container {
+        display: block;
+        width: 339px;
+        height: 301px;
+        overflow: hidden;
+      }
+      .pic_container .pic {
+        transition: transform 0.5s ease;
+        width: 100%;
+        height: auto;
+      }
+      .pic_container .pic:hover {
+        width: 100%;
+        height: auto;
+      }
+      .art:hover .pic_container .pic {
+        transform: scale(1.1);
+        transition: transform 0.5s ease;
+      }
+      /* --- point complete --- */
+
+      .list2 {
+        width: 1200px;
+        margin: 30px auto;
+      }
+      .art {
+        background-color: rgb(126, 119, 113);
+        width: 339px;
+        height: 400px;
+        margin: 0 28.5px;
+        transition: transform 0.3s ease;
+        overflow: hidden;
+        /* outline: 1px solid red; */
+      }
+      .art:hover {
+        transform: translateY(-10px);
+        transition: transform 0.3s ease;
+      }
+
+      h5 {
+        color: white;
+        margin: 10px;
+      }
+
+      li p {
+        color: white;
+        margin: 10px;
+      }
+
+      .but-below {
+        background-color: rgb(126, 119, 113);
+        color: white;
+        padding: 9px 30px;
+        line-height: 18px;
+        margin-left: 40%;
+        transition: background-color 0.3s ease;
+      }
+      .but-below:hover {
+        background-color: rgb(215, 181, 133);
+        transition: background-color 0.3s ease;
+      }
+      .logo {
+        transition: transform 0.5s ease;
+      }
+      .logo:hover {
+        transform: rotate(90deg);
+        transition: transform 0.5s ease;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <li class="logo">
+          <img src="../img/logo.png" alt="" />
+        </li>
+        <ul class="navbar-right">
+          <li class="navbar-item">
+            <h6>HOME</h6>
+          </li>
+          <li class="navbar-item">
+            <h6>MENU</h6>
+          </li>
+          <li class="navbar-item">
+            <h6>OUR STORY</h6>
+          </li>
+          <li class="navbar-item">
+            <h6>CONTACT US</h6>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="div-main">
+        <h1>
+          IT'S TIME <br />
+          FORE HIKING
+        </h1>
+        <h3>LOREMIPSUM DOLOR</h3>
+        <button class="read-btn">READ MORE</button>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique,
+          fuga eum non, fugiat possimus quod explicabo sed labore repudimollitia
+          totam non hic fuga vel.
+        </p>
+      </div>
+    </main>
+
+    <section>
+      <h1>LET'S GO</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore
+        magnam<br />
+        enim reprehenderit suscipit ab quod eaque porro in veritatis.
+      </p>
+    </section>
+
+    <ul class="list2">
+      <li class="art">
+        <picture class="pic_container">
+          <img class="pic" src="../img/pic1.png" alt="" />
+        </picture>
+        <h5>TRAVEL</h5>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+      </li>
+      <li class="art">
+        <img class="pic" src="../img/pic2.png" alt="" />
+        <h5>TRAVEL</h5>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+      </li>
+      <li class="art">
+        <picture></picture>
+        <img class="pic" src="../img/pic3.png" alt="" />
+        <h5>TRAVEL</h5>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+      </li>
+    </ul>
+    <button class="but-below">SHOW MORE</button>
+  </body>
+</html>

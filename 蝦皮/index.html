@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./reset.css">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header></header>
+    <main>
+        <div class="banner_wrapper">
+            <img src="https://cf.shopee.tw/file/bd20a18941f78d6a1e95bab7df1c4d58" alt="">
+        </div>
+        <div class="logo_wrapper">
+            <div>
+                <p>蝦皮商城</p>
+                <a href="#">查看更多 ></a>
+            </div>
+
+            <nav>
+                <a href="#">
+                    <img src="https://cf.shopee.tw/file/ec70a4aa6eaa75110f2024cef90bd3f0" alt="">
+                </a>
+                <a href="#">
+                    <img src="https://cf.shopee.tw/file/b664729a4c44be4864a341264bebc9ba" alt="">
+                </a>
+                <a href="#">
+                    <img src="https://cf.shopee.tw/file/4c3506cca79d72a9cc25566fcc665379" alt="">
+                </a>
+                <a href="#">
+                    <img src="https://cf.shopee.tw/file/ec70a4aa6eaa75110f2024cef90bd3f0" alt="">
+                </a>
+
+                <a href="#">
+                    <img src="https://cf.shopee.tw/file/b664729a4c44be4864a341264bebc9ba" alt="">
+                </a>
+                <a href="#">
+                    <img src="https://cf.shopee.tw/file/4c3506cca79d72a9cc25566fcc665379" alt="">
+                </a>
+                <a href="#">
+                    <img src="https://cf.shopee.tw/file/ec70a4aa6eaa75110f2024cef90bd3f0" alt="">
+                </a>
+                <a href="#">
+                    <img src="https://cf.shopee.tw/file/b664729a4c44be4864a341264bebc9ba" alt="">
+                </a>
+
+                <a href="#">
+                    <img src="https://cf.shopee.tw/file/4c3506cca79d72a9cc25566fcc665379" alt="">
+                </a>
+                <a href="#">
+                    <img src="https://cf.shopee.tw/file/ec70a4aa6eaa75110f2024cef90bd3f0" alt="">
+                </a>
+                <a href="#">
+                    <img src="https://cf.shopee.tw/file/b664729a4c44be4864a341264bebc9ba" alt="">
+                </a>
+                <a href="#">
+                    <img src="https://cf.shopee.tw/file/4c3506cca79d72a9cc25566fcc665379" alt="">
+                </a>
+            </nav>
+
+        </div>
+        <div class="content_wrapper">
+            <aside>
+
+            </aside>
+
+            <section>
+
+                <nav></nav>
+
+                <ul>
+                    <!-- <li>
+                        <a href="#">
+                            <picture>
+                                <img src="https://cf.shopee.tw/file/8af8f727ddde44837db6f5440cf4f921_tn" alt="">
+                            </picture>
+                            <article>
+                                <h3>✨熱賣現倉✨螺螄粉系列 好歡螺 李子柒 螺霸王 臭寶 柳全 柳江人家螺螄粉 螺獅粉 螺絲粉 加辣加臭 魔芋爽 廣西柳州特</h3>
+                                <p>$9 - $39</p>
+                                <p>★★★★★ <span>已售出 358</span></p>
+                                <p>新北市新店區</p>
+                            </article>
+                        </a>
+                    </li> -->
+                </ul>
+            </section>
+        </div>
+    </main>
+    <footer></footer>
+
+    <script>
+        let ulContainer = document.querySelector('.content_wrapper ul')
+        const imgList = [
+            'https://cf.shopee.tw/file/8af8f727ddde44837db6f5440cf4f921_tn',
+            'https://cf.shopee.tw/file/b7575164bc69d2e3e9fdc78c6502bbe7_tn',
+            'https://cf.shopee.tw/file/ee78b978726a569634643befa4624a99_tn',
+            'https://cf.shopee.tw/file/cb46a0227c39d3bffb0274bf99c0bd0d_tn',
+            'https://cf.shopee.tw/file/8079701d086587fd729d1bb766009d57_tn',
+            'https://cf.shopee.tw/file/1f9f4071f90f79f6a0ae900c6d01cc13_tn',
+            'https://cf.shopee.tw/file/62412114cd7c9f1c42df6e2ae4c18d4c_tn'
+        ]
+
+        for (let index = 0; index < 60; index++) {
+            
+            ulContainer.insertAdjacentHTML('beforeend', `
+            <li>
+                <a href="#">
+                    <picture>
+                        <img src=${imgList[index % imgList.length]} alt="">
+                    </picture>
+                    <article>
+                        <h3>✨熱賣現倉✨螺螄粉系列 好歡螺 李子柒 螺霸王 臭寶 柳全 柳江人家螺螄粉 螺獅粉 螺絲粉 加辣加臭 魔芋爽 廣西柳州特</h3>
+                        <p>$9 - $39</p>
+                        <p>★★★★★ <span>已售出 358</span></p>
+                        <p>新北市新店區</p>
+                    </article>
+                </a>
+            </li>
+            `)
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>test2</title>
+    <style>
+        #file_input{
+            border: 1px solid red;
+        }
+        #file_name{
+            border: 1px solid blue;
+            display: inline-block;
+            /* display: none; */
+            min-width: 50px;
+            height: 18px;
+        }
+        .small_width{
+            width: 100px;
+        }
+    </style>
+</head>
+	
+<body>
+    <h1>0304_001</h1>
+    <input type="file" id="file_input">
+    <button type="button" id="choose_file">選取範圍</button>
+
+        <!-- 1 (beforebegin)-->
+    <div id="img_block">
+        <!-- 2 (afterbegin)-->
+        選擇的檔案:
+        <span id="file_name"></span><br>
+        <!-- 3 (beforeend) -->
+    </div>
+        <!-- 4 (afterend) -->
+
+	<script>
+        var choose_file = document.getElementById("choose_file");
+        var file_input = document.getElementById("file_input");
+        var file_name = document.getElementById("file_name");
+
+        choose_file.addEventListener("click", function(){
+            //alert("abc")
+            file_input.click();        
+        });
+
+        file_input.addEventListener("change", function(){
+            console.log( this.files[0].name );
+            //console.log(this);
+            file_name.innerHTML = this.files[0].name;
+
+            //讀取檔案
+            let reader = new FileReader();
+            reader.readAsDataURL(this.files[0]);
+
+            reader.addEventListener("load", function(){ //檔案讀取完，開始執行funtion
+                console.log( reader.result ); //讀出來的內容，為貝式64格式，當作字串即可
+                             //reader. 可以換成 this.
+
+
+             var img_block = document.getElementById("img_block");
+             img_block.insertAdjacentHTML("beforeend", '<img src="' + reader.result + '" class="small_width">'); //貼上至HTML
+            });
+
+        });
+
+	</script>
+</body>
+</html>

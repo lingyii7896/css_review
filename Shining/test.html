@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+        div {
+            outline: 1px solid orange;
+            background-color: lightcyan;
+
+            display: inline-flex;
+            width: 1000px;
+            justify-content: flex-start;
+        }
+        div > * {
+            font-size: 5vw;
+            color: dodgerblue;
+            font-weight: bolder;
+            outline: 1px solid deepskyblue;
+            background-color: rgba(67, 228, 153, 0.3);
+            flex-grow: 1;
+        }
+        div > p {
+            background-color: lightgoldenrodyellow;
+        }
+        div > p:hover {
+            background-color: lightpink;
+        }
+        div > p:hover b {
+            color: deeppink;
+        }
+        body div > p b:hover {
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <span>test1</span>
+        <span>test2</span>
+        <span>test3</span>
+        <p>test4 <b>@</b></p>
+    </div>
+</body>
+</html>

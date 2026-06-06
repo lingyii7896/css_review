@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=s, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            text-decoration: none;
+        }
+
+        .box-opener {
+            display: inline-block;
+            margin: 50px 30px;
+            height: 50px;
+            line-height: 50px;
+            color: gray;
+            border: 1px solid gray;
+            border-radius: 5px;
+            width: 200px;
+            text-align: center;
+            cursor: pointer;
+        }
+        .box-opener:hover {
+            color: orange;
+            border-color: orange;
+        }
+        .box-opener:active {
+            color: orangered;
+            border-color: orangered;
+        }
+
+
+        #lightBox:target {
+            display: block;
+        }
+
+        #lightBox {
+            width: 100%;
+            height: 100vh;
+            position: absolute;
+            top: 0;
+            left: 0;
+            display: none;
+        }
+        .box-container {
+            width: 75%;
+            height: 75vh;
+            position: fixed;
+            border: 1px solid gray;
+            border-radius: 5px;
+            top: 12vh;
+            left: 12%;
+            z-index: 2;
+            background-color: aliceblue;
+        }
+        .box-closer {
+            display: inline-block;
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            font-size: 40px;
+            color: gray;
+            text-align: center;
+        }
+        .box-closer:hover {
+            color: orange;
+        }
+        .box-closer:active {
+            color: orangered;
+        }
+        .box-container > p {
+            text-align: center;
+            font-size: 40px;
+            line-height: 5;
+        }
+        .box-bg {
+            display: block;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1;
+
+            width: 100%;
+            height: 100%;
+
+            background-color: rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <a href="#lightBox" class="box-opener">open the light boxs</a>
+    
+    <div id="lightBox">
+        <div class="box-container">
+            <a href="#" class="box-closer">×</a>
+            <p>This is light Box</p>
+        </div>
+        <a href="#" class="box-bg"></a>
+    </div>
+
+</body>
+</html>

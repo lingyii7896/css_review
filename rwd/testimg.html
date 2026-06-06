@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* picture {
+            display: block;
+            margin:  50px auto;
+        }
+        img {
+            display: block;
+            margin: 0 auto;
+        } */
+    </style>
+</head>
+<body>
+    <picture>
+
+        <!-- large size -->
+          <!-- <source 
+            media="(min-width: 768px)" 
+            srcset=" ???? " 
+            type="image/webp"> -->
+          <source 
+            media="(min-width: 768px)" 
+            srcset="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB78-SmhT6QFR2fupKiDNw1uyOXNvJRWA6gg&usqp=CAU" 
+            type="image/jpeg">
+            
+        <!-- small size  -->
+          <!-- <source 
+            srcset=" ???? " 
+            type="image/webp"> -->
+          <source 
+            srcset="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFZlbnNtVTcD9AMVI-5dS9nt5eeXF4Wh9BmA&usqp=CAU" 
+            type="image/jpeg">
+            
+          <img src="" alt="這是一張根據 viewport 大小改變的圖片">
+      </picture>
+
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./reset.css" />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <style>
+      main {
+        width: 100%;
+        height: 100vh;
+        background-color: #eeeeee;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+      }
+      ul {
+        width: 300px;
+        border: 20px solid #fff;
+        background-color: #fff;
+        border-radius: 3px;
+
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+      }
+      li {
+        width: 30px;
+        height: 30px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        border-radius: 50%;
+        padding: 3px;
+        border: 1px solid #ccc;
+
+        position: relative;
+        cursor: pointer;
+      }
+      span {
+        color: gray;
+      }
+      svg {
+        fill: gray;
+      }
+
+      ul:first-child li:not([data-msg="0"]):before {
+        content: attr(data-msg);
+        display: block;
+        width: 18px;
+        height: 18px;
+        background-color: red;
+        color: #fff;
+        text-align: center;
+        line-height: 18px;
+        border-radius: 50%;
+        font-family: Arial, Helvetica, sans-serif;
+        border: 2px solid #fff;
+        font-size: 12px;
+
+        position: absolute;
+        top: -6px;
+        right: -6px;
+      }
+    </style>
+    <title>Document</title>
+  </head>
+  <body>
+    <main>
+      <div>
+        <ul>
+          <li data-msg="3">
+            <!-- ::before  -->
+            <span class="material-icons"> settings </span>
+          </li>
+          <li data-msg="0">
+            <span class="material-icons"> favorite </span>
+          </li>
+          <li data-msg="16">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              height="24px"
+              viewBox="0 0 24 24"
+              width="24px"
+              fill="#000000"
+            >
+              <path d="M0 0h24v24H0V0z" fill="none" />
+              <path
+                d="M12 6c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2m0 9c2.7 0 5.8 1.29 6 2v1H6v-.99c.2-.72 3.3-2.01 6-2.01m0-11C9.79 4 8 5.79 8 8s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm0 9c-2.67 0-8 1.34-8 4v3h16v-3c0-2.66-5.33-4-8-4z"
+              />
+            </svg>
+          </li>
+          <li data-msg="0">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              enable-background="new 0 0 24 24"
+              height="24px"
+              viewBox="0 0 24 24"
+              width="24px"
+              fill="#000000"
+            >
+              <g><rect fill="none" height="24" width="24" /></g>
+              <g>
+                <path
+                  d="M19,4h-1V2h-2v2H8V2H6v2H5C3.89,4,3.01,4.9,3.01,6L3,20c0,1.1,0.89,2,2,2h14c1.1,0,2-0.9,2-2V6C21,4.9,20.1,4,19,4z M19,20 H5V10h14V20z M19,8H5V6h14V8z M9,14H7v-2h2V14z M13,14h-2v-2h2V14z M17,14h-2v-2h2V14z M9,18H7v-2h2V18z M13,18h-2v-2h2V18z M17,18 h-2v-2h2V18z"
+                />
+              </g>
+            </svg>
+          </li>
+          <li data-msg="99">
+            <span class="material-icons"> notifications </span>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <span class="material-icons"> settings </span>
+          </li>
+          <li>
+            <span class="material-icons"> favorite </span>
+          </li>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              height="24px"
+              viewBox="0 0 24 24"
+              width="24px"
+              fill="#000000"
+            >
+              <path d="M0 0h24v24H0V0z" fill="none" />
+              <path
+                d="M12 6c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2m0 9c2.7 0 5.8 1.29 6 2v1H6v-.99c.2-.72 3.3-2.01 6-2.01m0-11C9.79 4 8 5.79 8 8s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm0 9c-2.67 0-8 1.34-8 4v3h16v-3c0-2.66-5.33-4-8-4z"
+              />
+            </svg>
+          </li>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              enable-background="new 0 0 24 24"
+              height="24px"
+              viewBox="0 0 24 24"
+              width="24px"
+              fill="#000000"
+            >
+              <g><rect fill="none" height="24" width="24" /></g>
+              <g>
+                <path
+                  d="M19,4h-1V2h-2v2H8V2H6v2H5C3.89,4,3.01,4.9,3.01,6L3,20c0,1.1,0.89,2,2,2h14c1.1,0,2-0.9,2-2V6C21,4.9,20.1,4,19,4z M19,20 H5V10h14V20z M19,8H5V6h14V8z M9,14H7v-2h2V14z M13,14h-2v-2h2V14z M17,14h-2v-2h2V14z M9,18H7v-2h2V18z M13,18h-2v-2h2V18z M17,18 h-2v-2h2V18z"
+                />
+              </g>
+            </svg>
+          </li>
+          <li>
+            <span class="material-icons"> notifications </span>
+          </li>
+        </ul>
+      </div>
+    </main>
+    <script>
+      let btns = document.querySelectorAll("ul:first-child li");
+      btns.forEach((el) => {
+        el.addEventListener("click", function () {
+          alert("you clicked setting");
+          this.setAttribute("data-msg", 0);
+        });
+      });
+    </script>
+  </body>
+</html>

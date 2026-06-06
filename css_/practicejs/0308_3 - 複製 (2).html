@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <title></title>
+    <style>
+      .title01{
+        border: 2px solid rgb(230, 167, 9);
+        background-color: rgb(230, 230, 230);
+        padding: 0;
+        font-size: 30px;
+        /* margin-top: 50px; */
+        color: rgb(230, 167, 9);
+      }
+      .text_style01{
+        color: black;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+
+
+  <body>
+    <button value="button" id="btn_01">按鈕(afterend)</button>
+    <button value="button" id="btn_02">按鈕(beforeend)</button>
+    <button value="button" id="btn_03">按鈕(afterbegin)</button>
+    <button value="button" id="btn_04">按鈕(beforebegin)</button>
+
+
+    <p>這是新增<a href="#">連結</a>的<b>段落</b>標題</p>
+
+
+    <div class="title01">
+      <p>這是原來的段落</p>
+    </div>
+
+    <script>
+      var a = document.getElementById("btn_01");
+      var b = document.getElementById("btn_02");
+      var c = document.getElementById("btn_03");
+      var d = document.getElementById("btn_04");
+
+      var e = document.getElementsByClassName("title01")[0];
+
+      var f = e.previousElementSibling.outerHTML;
+      console.log(f);
+
+
+      a.addEventListener('click',function(){
+        //alert("aaa");
+        e.insertAdjacentHTML("afterend",f);
+      });
+
+      b.addEventListener('click',function(){
+        //alert("aaa");
+        e.insertAdjacentHTML("beforeend",f);
+        e.lastElementChild.classList.add("text_style01");
+      });
+
+      c.addEventListener('click',function(){
+        //alert("aaa");
+        e.insertAdjacentHTML("afterbegin",f);
+        e.firstElementChild.classList.add("text_style01");
+      });
+
+      d.addEventListener('click',function(){
+        //alert("aaa");
+        e.insertAdjacentHTML("beforebegin",f);
+      });
+      // a.addEventListener('click',function(){
+      //   e.insertAdjacentHTML("afterend", "<p> 這是新段落(afterend) </p>");
+      // });
+      // b.addEventListener('click',function(){
+      //   e.insertAdjacentHTML("beforeend", "<p> 這是新段落(beforeend) </p>");
+      //   e.lastElementChild.classList.add("text_style01");
+      // });
+      // c.addEventListener('click',function(){
+      //   e.insertAdjacentHTML("afterbegin", "<p> 這是新段落(afterbegin) </p>");
+      //   e.firstElementChild.classList.add("text_style01");
+      // });
+      // d.addEventListener('click',function(){
+      //   e.insertAdjacentHTML("beforebegin", "<p> 這是新段落(beforebegin) </p>");
+      // });
+
+
+
+
+    </script>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CSS3 Flexbox</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
+    <style>
+        /* .sel > li {
+            outline: 1px solid red;
+        } */
+    </style>
+</head>
+<body>
+
+<ul class="sel">
+    <li><a href="#">Photo</a></li>
+    <li><a href="#">Dreamweaver</a></li>
+    <li><a href="#">Illustrator</a></li>
+    <li><a href="#">Flash</a></li>
+    <li><a href="#">After Effect</a></li>
+    <li><a href="#">Bridge</a></li>
+</ul>
+
+<img src="pic01.jpg" alt="" id="myBanner">
+
+<script>
+    // let myBanner = document.getElementById("myBanner");
+
+    // myBanner.addEventListener("click", function () {
+    //     alert("點到我了");
+    // });
+
+    let xGroup = document.querySelectorAll(".sel > li > a");
+
+    // let ai = xGroup[2];
+    // ai.addEventListener("click", function () {
+    //     let aiText = ai.innerText;
+    //     alert("點到我了" + aiText);
+    // });
+
+    for (let i = 0; i < xGroup.length; i++) {
+        xGroup[i].addEventListener("click", function () {
+            let showText = xGroup[i].innerText;
+            alert("點到我了" + showText)
+        })
+    }
+
+</script>
+</body>
+</html>

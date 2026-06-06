@@ -1,0 +1,57 @@
+@import url("reset.css");
+
+
+body{
+    background-color: #e5e5e5;
+    font-family: '微軟正黑體';
+    padding-top: 50px;
+}
+
+.wrapper{
+    background-color: #fff;
+    width: 1000px;
+    margin: 0 auto;
+}
+ul{
+	display: flex;
+	padding: 10px;
+
+}
+
+li{
+	border: 1px solid #ccc;
+	width: 300px;
+	padding: 5px;
+	box-sizing: border-box;
+	margin: 20px;
+}
+
+img{
+	display: block;
+	width: 100%;
+}
+p{
+	padding: 10px;
+}
+.third-item{
+	display: flex;
+	padding: 10px;
+}
+
+.third-item p:nth-child(1){
+	background-image: url(left_bg.jpg);
+	padding-top: 150px;
+}
+.third-item p:nth-child(2){
+	background-image: url(right_bg.jpg);
+	padding-top: 150px;
+}
+
+
+
+
+
+
+
+
+

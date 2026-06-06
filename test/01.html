@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section {
+            margin: 50px auto;
+
+            width: calc(100vw - 20px);
+            height: 100px;
+
+            outline: 1px solid orange;
+
+            position: relative;
+            transition: all 3s ease;
+        }
+        section div {
+            width: 60px;
+            height: 60px;
+            background-color: orange;
+
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 10px;
+
+            margin: auto;
+            transition: all 3s ease;
+
+            transform: rotate(0deg);
+        }
+
+        section:hover div {
+            left: calc(100vw - 90px);
+            transition: all 3s ease;
+        }
+        section:not(:hover) {
+            outline: 1px solid dodgerblue;
+        }
+        section:not(:hover) div {
+            transform: rotate(720deg);
+        }
+
+        .card_wrapper {
+            width: 360px;
+            height: 420px;
+            outline: 1px solid orange;
+            margin: 100px 20px 20px;
+            position: relative;
+        }
+
+        .card {
+            width: 98%;
+            height: 98%;
+            background-color: lightsalmon;
+            position: absolute;
+
+            margin: auto;
+            top: 0;
+            right: 0;
+            left: 0;
+            bottom: 0;
+            transition: transform 0.5s ease;
+        }
+
+        .card_wrapper:hover .card {
+            transform: translateY(-50px);
+            transition: transform 0.5s ease;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <div></div>
+    </section>
+
+    <div class="card_wrapper">
+        <div class="card"></div>
+    </div>
+</body>
+</html>

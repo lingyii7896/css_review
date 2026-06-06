@@ -1,0 +1,200 @@
+@import url('reset.css');
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.out{
+    width:1200px;
+    margin:0 auto;
+}
+
+.header li{
+    outline: 1px solid #DEB37E;
+    float: right;
+    padding: 20px;
+}
+
+.header .logo img{
+    height: 60px;
+    transition: all 0.8s ease;
+}
+
+.header .logo img:hover{
+    transform:rotate(90deg);
+    transition: all 0.8s ease;
+}
+
+.header .logo{
+    outline: 1px solid #DEB37E;
+    float: left;
+    padding: 10px;
+}
+
+.header li a{
+    outline: 1px solid #FF4433;
+    text-decoration: none;
+    color:#666666;
+    font-size: 20px;
+}
+
+.header li a:hover{
+    color:#DEB37E;
+    text-decoration: underline;
+    transition: all 0.5s ease;
+}
+
+.header ul{
+    overflow: hidden;
+    background-color: #fff;
+    width: 1200px;
+    position:fixed;
+    top:0;
+}
+
+ /*上半部不見了？*/
+.main1{
+    outline: 1px solid #000;
+	background-image: url(img/main_kv.jpg);
+    width:1200px;
+    height: 675px;
+}
+
+/*不能用margin-top？*/
+.main1 h1{
+    outline: 1px solid #FF4433;
+    color:#DEB37E;
+    padding-top: 150px;
+    margin-left: 40px;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.main1 h2{
+    outline: 1px solid #FF4433;
+    color:#666666;
+    margin-top: 40px;
+    margin-left: 40px;
+    font-size:30px;
+    font-weight: bold;
+}
+
+/*不能跟下面合在一起？*/
+.main1 .button1{
+    outline: 1px solid #000;
+    margin-left: 40px;
+    margin-top: 40px;
+    width:200px;
+    height:50px;
+    border-radius: 5px; 
+}
+
+.main1 .button1 a{
+    outline: 1px solid #FF4433;
+    display: block;
+    text-decoration: none;
+    background-color: #fff;
+    color:#999999;
+    font-size:25px;
+    text-align: center;
+    padding: 12.5px 0;
+}
+
+.main1 .button1 a:hover{
+    color:#fff;
+    background-color:#999999;
+    transition: all 0.5s ease;
+}
+
+.main1 p{
+	font-size: 18px;
+    margin-top: 30px;
+    margin-left: 40px;
+    width:500px;
+    line-height: 2;
+}
+
+.main2{
+    outline: 1px solid #FF4433;
+}
+
+.main2 h1{
+    color:#DEB37E;
+    margin-top: 80px;
+    font-size: 60px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.main2 h2{
+    color:#666666;
+    margin: 70px 0;
+    font-size: 25px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+/*圖片比較寬還有一條白線？*/
+.main2 .list li{
+    outline: 1px solid #000;
+	width: 339px;
+	float: left;
+    margin:0 30px;
+    cursor: pointer;
+}
+
+.main2 .list{
+    overflow: hidden;
+}
+
+.main2 .list div{
+    border-radius:0 0 5px 5px;
+    background-color:#7F7770;
+}
+
+.main2 .list h3{
+    font-size: 25px;
+    color:#fff;
+    font-weight: bold;
+    padding:15px 0px 15px 10px;
+}
+
+.main2 .list p{
+    font-size: 15px;
+    letter-spacing:2px;
+    color:#fff;
+    line-height:1.5 ;
+    padding:0 0 30px 10px;
+}
+
+/*沒用的transition？*/
+.main2 .list li:hover{
+    position: relative;
+    bottom: 20px;
+    transition: all 3s ease;
+}
+
+.main2 .button2{
+    outline: 1px solid #000;
+    width:200px;
+    height:50px;
+    border-radius: 5px;
+    margin: 40px auto; 
+}
+
+.main2 .button2 a{
+    outline: 1px solid #FF4433;
+    display: block;
+    text-decoration: none;
+    background-color: #7F7770;
+    color:#FFF;
+    font-size:25px;
+    text-align: center;
+    padding: 12.5px 0;
+}
+
+.main2 .button2 a:hover{
+    color:#fff;
+    background-color:#DEB37E;
+    transition: all 0.5s ease;
+}

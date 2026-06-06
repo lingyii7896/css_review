@@ -1,0 +1,104 @@
+@import url('reset.css');
+
+html{
+	height: 100%;
+}
+
+body{
+	padding-top: 50px;
+	background-image: url(html_bg.png);
+	font-family: Verdana;
+}
+
+img{
+	display: block;
+	margin: 0 auto 30px auto;
+}
+
+ul{
+	width: 800px;
+	margin: 0 auto;
+	text-align: center;
+	background-color: #3f608a;
+}
+
+li{
+	display: inline-block;
+	font-size: 0;
+}
+
+li a{
+	display: block;
+	font-size: 13px;
+	line-height: 50px;
+	padding: 0 20px;
+	text-decoration: none;
+	color: #fff;
+}
+
+.main{
+	width: 800px;
+	padding-top: 50px;
+	margin: 0 auto;
+}
+
+.left{
+	width: 200px;
+	height: 200px;
+	float: left;
+	overflow: hidden;
+	margin-left: 20px;
+	position: relative;
+	border: 1px solid #ccc;
+}
+
+.left img{
+	width: 100%;
+	height: 100%;
+}
+
+.right{
+	width: 500px;
+	height: 200px;
+	float: right;
+	background-color: #fff;
+	border: 1px solid #ccc;
+	margin-right: 20px;
+}
+
+.right p{
+	padding: 30px;
+	line-height: 1.6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

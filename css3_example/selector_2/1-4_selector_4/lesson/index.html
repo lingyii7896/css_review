@@ -1,0 +1,179 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>第一章 選取器的應用</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .wrapper {
+            /* box-sizing: border-box; */
+            width: 1000px;
+            margin: 0 auto;
+            outline: 1px solid #ccc;
+            padding: 10px;
+        }
+        header img {
+            display: block;
+        }
+        section {
+            width: 100%;
+        }
+        section h2 {
+            /* outline: 1px solid orange; */
+            font-weight: 100;
+            margin-top: 15px;
+            margin-bottom: 15px;
+            font-size: 40px;
+            padding-left: 15px;
+            padding-top: 10px;
+            border-left: 10px solid #ccc;
+            border-bottom: 1px solid #ccc;
+        }
+        table {
+            /* outline: 1px solid orange; */
+            width: 50%;
+            margin: 0 auto;
+            border: 3px solid #ccc;
+        }
+        /* tr {
+            border-bottom: 1px solid #ccc;
+        } */
+        tr:nth-child(odd) {
+            background-color: #f6f6f6;
+        }
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #ccc;
+        }
+        /* td:first-child::before {
+            content: "姓名:";
+            color: deepskyblue;
+            padding-right: 5px;
+        } */
+        td:first-child p {
+            display: inline;
+        }
+
+        td p {
+            color: darkcyan;
+        }
+        td p + p {
+            color: darkblue;
+        }
+
+        td:last-child span::after{
+           content: "-2號廠";
+           padding-left: 5px;
+           color: darkolivegreen;
+        }
+        .select2, .select3 {
+            padding: 10px;
+            line-height: 1.75;
+            margin-bottom: 10px;
+        }
+        .select2::before {
+            content: "";
+            display: inline-block;
+            background-color: darkred;
+            width: 20px;
+            height: 40px;
+
+        }
+        .select2 p {
+            display: inline-block;
+            width: calc(100% - 50px);
+            margin-left: 16px;
+        }
+        button {
+            width: 120px;
+            height: 40px;
+            color: white;
+            background-color: deepskyblue;
+            border: 0;
+            border-radius: 5px;
+            cursor: pointer;
+            outline: 1px solid orange;
+            display: inline-block;
+            vertical-align: top;
+        }
+        button:hover {
+            background-color: cornflowerblue;
+        }
+        button:active {
+            zoom: 0.95;
+        }
+        .select3 p {
+            display: inline-block;
+            width: calc(100% - 300px);
+            outline: 1px solid orange;
+            margin-left: 20px;
+        }
+        footer {
+            width: 1022px;
+            height: 100px;
+            line-height: 100px;
+            background-color: #ccc;
+            margin: 0 auto;
+            text-align: center;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    
+    <header>
+        <img src="header.jpg" alt="">
+    </header>
+    
+    <section>
+        
+        <h2>before & after -1</h2>
+        <div class="select1">
+            <table>
+                <tr>
+                    <td><p>姓名:</p><p>李婉甫</p></td>
+                    <td><span>作業員</span></td>
+                </tr>
+                <tr>
+                    <td><p>姓名:</p><p>黃杰亨</p></td>
+                    <td><span>作業員</span></td>
+                </tr>
+                <tr>
+                    <td><p>姓名:</p><p>林育雯</p></td>
+                    <td><span>作業員</span></td>
+                </tr>
+                <tr>
+                    <td><p>姓名:</p><p>陳秋均</p></td>
+                    <td><span>作業員</span></td>
+                </tr>
+                <tr>
+                    <td><p>姓名:</p><p>郭俊友</p></td>
+                    <td><span>作業員</span></td>
+                </tr>
+            </table>
+        </div>
+        
+        <h2>before & after -2</h2>
+        <div class="select2">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Similique unde, quaerat mollitia, dolores dolor repellat accusantium consectetur tempora quis pariatur repellendus provident omnis ad obcaecati porro voluptas facere error, praesentium!</p>
+        </div>
+        <div class="select3">
+            <button>facebook</button>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Similique unde, quaerat mollitia, dolores dolor tempora quis pariatur repellendus provident omnis ad obcaecati porro voluptas facere error, praesentium!</p>
+        </div>
+        
+    </section>
+    
+</div>
+
+<footer>2018 copyright.</footer>
+
+</body>
+</html>

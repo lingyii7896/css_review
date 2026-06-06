@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+        div {
+            width: 600px;
+            height: 600px;
+            margin: 100px auto;
+            outline: 1px solid orange;
+            background-image: url(./p2.jpg);
+        }
+        .no-repeat {
+            background-repeat: no-repeat;
+        }
+        .center {
+            background-position: center top;
+            background-position: right bottom;
+            background-position: center;
+        }
+        .size {
+            background-size: contain;
+            background-size: cover;
+            background-size: 300px auto;
+            background-size: auto 50%;
+            background-size: 100% 100%;
+        }
+
+        section {
+            width: 800px;
+            height: 800px;
+            outline: 1px solid dodgerblue;
+            margin: 100px auto 500px;
+
+            background-image: url(./done/picture.png), url(./p2.jpg);
+            background-repeat: no-repeat, repeat;
+            background-position: center center, left top;
+            background-size: 500px auto, auto auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="original"></div>
+    <hr>
+    <div class="no-repeat"></div>
+    <hr>
+    <div class="no-repeat center"></div>
+    <hr>
+    <div class="no-repeat size"></div>
+    <hr>
+    <section></section>
+</body>
+</html>

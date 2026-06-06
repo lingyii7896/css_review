@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../reset.css" />
+    <title>Basic intro</title>
+    <style>
+      :root {
+        --w: 640px;
+        --h: 427px;
+      }
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      body {
+        background-color: #333;
+      }
+      section {
+        width: var(--w);
+        height: var(--h);
+        outline: 10px solid orangered;
+
+        position: fixed;
+        margin: auto;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: -1;
+        overflow: hidden;
+      }
+      picture {
+        display: block;
+        
+
+        width: calc(var(--w) * 6);
+        height: var(--h);
+        outline: 4px solid orange;
+
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        
+        animation: movPhoto 10s linear infinite;
+      }
+      picture:hover {
+        animation-play-state: paused;
+      }
+
+
+      picture div {
+        display: block;  
+        overflow: hidden;   
+        cursor: pointer; 
+      }
+
+      picture div:hover img {
+        transform: scale(1.25);      
+      }
+
+      
+      picture img {
+        display: block;
+        transition: transform 0.5s ease;
+      }
+
+      @keyframes movPhoto {
+        0% {
+          transform: translateX(0);
+        }
+        18.5% {
+          transform: translateX(0);
+        }
+        20% {
+          transform: translateX(calc(var(--w) * -1));
+        }
+        38.5% {
+          transform: translateX(calc(var(--w) * -1));
+        }
+        40% {
+          transform: translateX(calc(var(--w) * -2));
+        }
+        58.5% {
+          transform: translateX(calc(var(--w) * -2));
+        }
+        60% {
+          transform: translateX(calc(var(--w) * -3));
+        }
+        78.5% {
+          transform: translateX(calc(var(--w) * -3));
+        }
+        80% {
+          transform: translateX(calc(var(--w) * -4));
+        }
+        98.5% {
+          transform: translateX(calc(var(--w) * -4));
+        }
+        100% {
+          transform: translateX(calc(var(--w) * -5));
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section>
+        <picture>
+          <div>
+            <img src="../src/cat-1.jpg" alt="" />
+          </div>
+          <div>
+            <img src="../src/cat-2.jpg" alt="" />
+          </div>
+          <div>
+            <img src="../src/cat-3.jpg" alt="" />
+          </div>
+          <div>
+            <img src="../src/cat-4.jpg" alt="" />
+          </div>
+          <div>
+            <img src="../src/cat-5.jpg" alt="" />
+          </div>
+          <div>
+            <img src="../src/cat-1.jpg" alt="" />
+          </div>
+        </picture>
+      </section>
+    </main>
+  </body>
+</html>

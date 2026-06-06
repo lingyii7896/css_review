@@ -1,0 +1,101 @@
+@import url("reset.css");
+
+body{
+    background-color: dimgrey;
+    font-family: "微軟正黑體";
+}
+
+.wrapper{
+    width: 1000px;
+    padding: 10px;
+    margin: 10px auto 0 auto;
+    background-color: #fff;
+}
+
+h2{
+    font-size: 2em;
+    line-height: 1;
+    padding: 10px 0;
+    border-bottom: 1px solid #e5e5e5;
+    text-indent: .5em;
+    border-left: 10px solid #ccc;
+    margin-top: 20px;
+}
+
+article{
+    padding: 10px;
+    line-height: 1.6;
+    overflow: hidden;
+    padding: 10px;
+}
+
+/*----- 屬性選取器 -----*/
+/* .select1{} */
+
+.select1 p{
+    padding-bottom: 15px;
+}
+
+.select1 p[lang="en"]{
+    color:#999;
+    font-size: 13px;
+}
+
+.select1 p:last-child{
+    text-align: center;
+}
+
+.select1 a{
+    display: inline-block;
+    margin-right: 5px;
+    padding: 3px 20px;
+    background-color: firebrick;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.select1 a[title="info"]{
+    background-color: forestgreen;
+    margin-left: 20px;
+}
+
+.select1 [title="info"]{
+    color: red;
+}
+
+/*----- not 選取器 -----*/
+/* .select2{} */
+
+.select2 h3{
+    font-size: 20px;
+}
+
+.select2 p{
+    padding-bottom: 15px;
+}
+
+.select2 a{
+    display: block;
+    padding: 5px 0;
+    text-align: center;
+    background-color: dodgerblue;
+    color: #fff;
+    text-decoration: none;
+}
+
+.select2 :not(a){
+    font-style: italic;
+}
+
+
+
+footer{
+    line-height: 5;
+    background-color: #e5e5e5;
+    text-align: center;
+    width: 1020px;
+    margin: 0 auto;
+    font-size: 13px;
+    font-weight: bold;
+}

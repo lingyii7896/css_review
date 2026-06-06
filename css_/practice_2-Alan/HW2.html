@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        padding: 0 20vw;
+      }
+      .sections {
+        display: flex;
+        padding: 0 50px;
+      }
+      .header {
+        display: flex;
+      }
+      .link {
+        margin-left: auto;
+        margin-top:auto; 
+        margin-bottom: auto ;
+      }
+      a {
+        color: black;
+        margin-right: 30px;
+      }
+      h1 {
+        font-size: 50px;
+        margin-bottom: 0px;
+        color: orange;
+      }
+      h3 {
+        margin-top: 0px;
+      }
+      .p1{
+        max-width: 20vw;
+  
+      }
+      .btn {
+        font-size: 16px;
+        padding: 5px 30px;
+      }
+
+      .section1 {
+        /* padding: 0 50px; */
+        padding: 0;
+        background-image: url(img/main_kv.jpg);
+        background-size: contain;
+        background-repeat: no-repeat;
+        outline: 1px;
+        background-position: center;
+        aspect-ratio: 1200/675;
+      }
+      .section1content{
+        /* padding: 20vh 0; */
+        margin-left: 4.5%;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+      }
+      .section1content h1 {
+        margin-top: 0;
+      }
+      .section2{
+        padding: 0 50px;
+        text-align: center;
+      }
+      .p2{
+        line-height: 1.5;
+      }
+      .blog img{
+        display: block;
+        /* justify-content: space-between; */
+        width: calc(100% / 3 - 30px);
+      }
+      .blog{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+      /* .img3{
+        margin-right: 30px;
+      } */
+      .btn3{
+        display: flex;
+        background-color: brown;
+        color: white;
+        margin: auto;
+      }
+
+
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <div class="icon">
+        <img src="img/logo.png" alt="" />
+      </div>
+      <div class="link">
+        <a href="#">Home</a><a href="#">Menu</a><a href="#">Our Story</a
+        ><a href="#">Contact Us</a>
+      </div>
+    </div>
+
+    <div class="section1 sections">
+      <div class="section1content">
+        <h1>IT'S TIME<br> FOR THINKING</h1>
+        <h3>Loremipsum DOLOR</h3>
+        <button class="btn">Read More</button>
+        <p class="p1">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquid illo voluptate, pariatur laboriosam, quisquam numquam enim alias blanditiis minus perferendis veritatis cupiditate possimus dicta consequatur voluptatum. Temporibus in dolore velit!
+        </p>
+      </div>
+    </div>
+
+    <div class="section2 ">
+        <h1>LET'S GO</h1>
+        <p class="p2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita vel culpa facilis quis nihil assumenda veritatis, dolores et veniam ex reprehenderit cumque mollitia delectus officia tempora molestias autem nisi consequuntur.</p>
+      </div>
+
+      <div class="section3 ">
+        <div class="blog">
+          <img src="./img/pic1.png" alt="" class="img3"/>
+          <img src="./img/pic2.png" alt="" class="img3"/>
+          <img src="./img/pic3.png" alt="" class="img3" />
+        </div>
+        <button class="btn3">Show More</button>
+      </div>
+
+    </div>
+  </body>
+</html>

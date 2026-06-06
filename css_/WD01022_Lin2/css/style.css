@@ -1,0 +1,149 @@
+@import url("reset.css");
+
+body{
+	font-family: Arial;
+}
+.range{
+	width: 1200px;
+	margin: 0 auto;
+	padding-top:1px; 
+}
+h1{
+	color: rgb(222, 179, 126);
+	font-size: 70px;
+	font-weight: 600;
+}
+
+li{
+	display:inline-block;
+}
+a{
+	text-decoration: none;
+	display: inline-block;
+	text-align: center;
+	height: 50px;
+	line-height: 50px;
+
+}
+
+p{
+	line-height: 1.6;
+}
+
+
+/*-----------Start from: title -------------*/
+.title{
+	background-color: white;
+	width: 1200px;
+	height: 60px;
+	padding: 10px;
+	position: fixed;
+	margin: 0 auto;
+	right: 0;
+	left: 0; 
+}
+.title img{
+	width: 60px;
+}
+.title_1 {
+	float: right;
+}
+
+.title_1 li a{
+	color: rgb(102,102,102);
+	font-size: 20px;
+	padding-left: 30px;
+}
+.title_1 a:hover{
+	color: rgb(222, 179, 126);
+}
+
+/*-----------Start from: it's time for hiking -----------*/
+.main_1{
+	background-image: url(../img/main_kv.jpg);
+	width: 1200px;
+	height: 675px;
+	margin-top: 90px;
+}
+.main_1-1{
+	width: 500px;
+	padding: 100px 50px;
+}
+
+h2{
+	margin-top: 10px;
+	font-family: verdana; 
+	font-size: 28px;
+	color: rgb(102,102,102);
+}
+.main_1-1 a{
+	margin-top: 30px;
+	background-color: white;
+	width: 200px;
+	color: rgb(153,153,153);
+	font-size: 23px;
+	font-weight: bold;
+	
+}
+.main_1-1 a:hover{
+	background-color: rgb(153,153,153);
+	color: white;
+
+} 
+.main_1-1 p{
+	margin-top: 30px;
+	width: 420px;
+}
+
+/*--------------Start from: let's go --------------*/
+.main_2{
+	text-align: center;
+}
+.main_2 h1{
+	padding-top: 50px;
+
+}
+.main_2 p{
+	color: rgb(102,102,102);
+	font-size: 25px;
+	width: 700px;
+	margin: 10px auto 20px;
+
+}
+.main_2 a{
+	background-color: rgb(127,119,112);
+	color: white;
+	width: 200px;
+	margin: 50px 0;
+}
+
+
+.main_2-1{
+	padding:30px 50px 0 0;
+}
+
+.main_2-1 li {
+	width:280px;
+	background-color: rgb(127,119,112);
+	margin-left: 50px;
+	text-align: left;
+		
+}
+
+.main_2-1 img{
+	width: 100%;
+}
+
+h3{
+	color: white;
+	font-size: 25px;
+	margin: 20px 0 0 15px;
+
+}
+
+.main_2-1 p{
+	width: 250px;
+	font-size: 16px;
+	color: white;
+}
+

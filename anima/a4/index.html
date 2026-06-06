@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../reset.css" />
+    <style>
+      body {
+        background-color: rgba(1, 1, 1, 0.09);
+      }
+      .explain,
+      p {
+        display: block;
+        width: 1200px;
+        margin: 0 auto;
+      }
+      p {
+        box-sizing: border-box;
+        padding: 20px 20px;
+        margin: -60px auto 120px;
+      }
+      main {
+        background-color: white;
+        width: 1200px;
+        height: 300px;
+        margin: 60px auto;
+        position: relative;
+      }
+      .wrapper {
+        width: 200px;
+        height: 200px;
+        outline: 3px solid #333;
+        position: relative;
+        z-index: 2;
+        /* overflow: hidden; */
+        margin: 0 auto;
+      }
+      .wrapper img {
+        display: block;
+        top: 0;
+        left: 0;
+        z-index: -1;
+        position: absolute;
+        /* animation: 8s mov linear 2s; */
+        animation: 5s mov steps(6, start) 1 5s both;
+        animation: 5s mov steps(6, start) 1 5s;
+        /* animation: 5s mov steps(6, end) infinite 1s; */
+        animation: 5s mov steps(5, start) infinite;
+      }
+      .wrapper img:hover {
+        animation-play-state: paused;
+      }
+      @keyframes mov {
+        0% {
+          transform: translateX(200px);
+        }
+        100% {
+          /* transform: translateX(-1000px); */
+          transform: translateX(-1000px);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="wrapper">
+        <img src="../img/Group_switch.jpg" alt="" />
+      </div>
+    </main>
+
+    <hr />
+    <img src="../img/steps-explain.png" alt="" class="explain" />
+    <p>
+      參考文章：
+      <a
+        href="https://yachen168.github.io/article/%E7%94%A8%E7%B4%94CSS%E5%81%9A%E5%AE%9A%E6%A0%BC%E5%8B%95%E7%95%AB.html"
+        >文章連結</a
+      >
+    </p>
+  </body>
+</html>

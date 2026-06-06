@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      :root {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .btn__group {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        width: 150px;
+        z-index: 8;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .btn__item {
+        display: block;
+        width: 100%;
+        padding: 20px 0;
+        text-align: center;
+        text-decoration: none;
+        background-color: darkslategray;
+        color: white;
+        margin-bottom: 15px;
+        font-size: 24px;
+        border-radius: 5px;
+      }
+      .full-page {
+        /* box-sizing: border-box; */
+        width: 80%;
+        height: 700px;
+        margin: 10px auto;
+        border-radius: 3px;
+        padding: 10px;
+        font-size: 20px;
+        /* outline: 1px solid darkblue; */
+        border-top: 80px solid white;
+        margin-top: -70px;
+      }
+      .page--home {
+        background-color: lightblue;
+        position: relative;
+        z-index: 4;
+      }
+      .page--about {
+        background-color: lightpink;
+        position: relative;
+        z-index: 3;
+      }
+      .page--shop {
+        background-color: lightyellow;
+        position: relative;
+        z-index: 2;
+      }
+      .page--qa {
+        background-color: lightsalmon;
+        margin-bottom: 800px;
+        position: relative;
+        z-index: 1;
+      }
+
+      /* :target {
+        background-color: #ccc;
+        outline: 1px solid orangered;
+      } */
+      header {
+        height: 60px;
+        line-height: 60px;
+        width: 100%;
+        border-bottom: 1px solid #333;
+        text-align: center;
+        font-size: 40px;
+
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 7;
+        background-color: rgba(255, 255, 255, 0.5);
+      }
+      main {
+        margin-top: 80px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="btn__group">
+      <a href="#home" class="btn__item">home</a>
+      <a href="#about" class="btn__item">about</a>
+      <a href="#shop" class="btn__item">shop</a>
+      <a href="#qa" class="btn__item">Q&A</a>
+    </nav>
+    <header>
+      I am Header
+    </header>
+    <main>
+      <div class="full-page page--home" id="home">Home</div>
+      <div class="full-page page--about" id="about">About</div>
+      <div class="full-page page--shop" id="shop">Shop</div>
+      <div class="full-page page--qa" id="qa">Q&A</div>
+    </main>
+  </body>
+</html>

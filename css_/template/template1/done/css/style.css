@@ -1,0 +1,101 @@
+@import url('reset.css');
+
+body{
+	font-family: Arial;
+	line-height: 1.6;
+}
+
+.main{
+	background-image: url(../img/main_bg.jpg);
+	width: 1400px;
+	height: 787px;
+	margin: 50px auto;
+	position: relative;
+}
+
+/* --- 右上主選單 --- */
+.main-sel{
+	float: right;
+	padding: 50px 130px 50px 0;
+}
+
+.main-sel li{
+	float: left;
+	margin-left: 30px;
+}
+
+.main-sel a{
+	color: #333;
+	text-decoration: none;
+}
+
+.main-sel a:hover{
+	color: #84a7ab;
+	text-decoration: underline;
+}
+
+/* --- 文字主內容 --- */
+.main-text{
+	float: right;
+	width: 500px;
+	clear: both;
+}
+
+.main-text h1{
+	font-size: 72px;
+	font-weight: bold;
+}
+
+.main-text h2{
+	font-size: 42px;
+	margin-bottom: 20px;
+}
+
+.main-text p{
+	margin-bottom: 20px;
+}
+
+.main-text a{
+	display: block;
+	background-color: #84a7ab;
+	width: 150px;
+	line-height: 50px;
+	text-align: center;
+	color: white;
+	text-decoration: none;
+}
+
+.main-text a:hover{
+	background-color: black;
+}
+
+/* --- 右下社群按鈕 --- */
+.social-media{
+	position: absolute;
+	right: 30px;
+	bottom: 30px;
+}
+
+.social-media li{
+	float: left;
+	margin-left: 20px;
+}
+
+.social-media a{}
+
+.social-media img{}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

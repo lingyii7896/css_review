@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>test3_0217</title>
+</head>
+<body>
+	<h1>test3</h1>
+	<script>
+
+	var a = [1, 2];
+		
+	function add_number(x){
+  	x.push(3);
+  	console.log(x); // [1, 2, 3]
+}
+
+	add_number(a.slice());  // a.slice() 會回傳新的陣列
+	console.log(a); // [1, 2]
+
+	var x = {first:"1", second:"2"};
+	console.log(x);
+
+	var i = JSON.stringify(x);
+	console.log(i);
+
+	var j = JSON.stringify(i);
+	console.log(j);
+		
+	</script>
+</body>
+</html>

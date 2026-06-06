@@ -1,0 +1,66 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+main {
+    width: 100%;
+    height: 100vh;
+    padding-top: 1px;
+    background-color: lightgoldenrodyellow;
+
+    overflow: hidden;
+    padding: 80px 50px;
+}
+
+.coffee {
+    width: 500px;
+    height: 360px;
+    background-color: #fff;
+    /* margin: 100px auto; */
+    border-radius: 0 0 50% 50%;
+    border: 10px solid rgb(58,10,6);
+    border-top: 0px solid transparent;
+    overflow: hidden;
+    float: left;
+
+    position: relative;
+    z-index: 2;
+}
+
+.espresso {
+    /* outline: 1px solid orange; */
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    line-height: 360px;
+    font-size: 60px;
+    background-color: brown;
+    color: transparent;
+
+    height: 0px;
+    transition: height 1s ease-in-out 2s, color 2s ease-in-out;
+    
+    
+}
+
+.coffee:hover .espresso {
+    height: 100%;
+    color: orange;
+    transition: height 3s ease-in-out, color 2s ease-in-out 3s;
+}
+
+.coffee-handler {
+    width: 120px;
+    height: 150px;
+    background-color: transparent;
+    /* margin: 0 auto; */
+    border-radius: 80px;
+    border: 20px solid rgb(58,10,6);
+    float: left;
+    margin-top: 20px;
+    margin-left: -40px;
+
+    position: relative;
+    z-index: 1;
+}

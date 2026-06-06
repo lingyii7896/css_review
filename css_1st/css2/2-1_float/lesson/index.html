@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>CSS float</title>
+	<style>
+		* {
+			padding: 0;
+			margin: 0;
+			font-family: Arial, Helvetica, sans-serif;
+		}
+		body {
+			background-image: url(./html_bg.png);
+		}
+		div {
+			width: 1200px;
+			height: 800px;
+			background-color: white;
+			margin: 50px auto;
+			padding: 50px;
+		}
+		h1 {
+			font-size: 42px;
+			text-align: center;
+			color: brown;
+			padding: 30px 0;
+		}
+		h2 {
+			width: 70%;
+			text-align: center;
+			margin: 0 auto 40px;
+			font-weight: normal;
+		}
+		ul {
+	  }
+		li {
+			list-style: none;
+			width: 300px;
+			text-align: center;
+			float: left;
+			margin: 0 30px;
+		}
+		.item_1 {
+			margin-left: calc((1200px - 360px * 3) / 2 + 30px);
+		}
+		h3 {
+			color: brown;
+			padding: 15px 0;
+		}
+		p {
+			line-height: 1.35;
+			text-align: left;
+			padding-bottom: 10px;
+			
+		}
+		.focused {
+			outline: 1px solid red;
+		}
+
+	</style>
+</head>
+<body>
+	<div>
+		<h1>ARTIST ON STREET</h1>
+		<h2>Lorem ipsum, dolor sit amet consectetur adipisicing, elit. Repudiandae dicta ullam, voluptatem velit quam, at consequatur fuga totam similique rerum officiis numquam, reprehenderit</h2>
+		<ul>
+			<li class="item_1">
+				<img src="p1.jpg" alt="">
+				<h3>Hugo Silva</h3>
+				<p class="focused">Lorem ipsum dolor sit ametm fugit repellendus aperiam modi possimus, sunt eveniet adipisci dignissimos</p>
+			</li>
+			<li class="item_2">
+				<img src="p2.jpg" alt="">
+				<h3>Imanol Arias</h3>
+				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem dolores laborum fugit repellendus aperiam modi possimus, sunt eveniet adipisci dignissimos</p>
+			</li>
+			<li class="item_3">
+				<img src="p3.jpg" alt="">
+				<h3>Javier Bardem</h3>
+				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem dolores laborum fugit repellendus aperiam modi possimus, sunt eveniet adipisci dignissimos</p>
+			</li>
+		</ul>
+	</div>
+	
+</body>
+</html>

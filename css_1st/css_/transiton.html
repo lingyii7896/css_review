@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+        .my-block {
+            /* outline: 1px solid orange; */
+            /* position: absolute;
+            top: 200px; */
+
+            display: block;
+            width: 100px;
+            height: 100px;
+            margin: 0 50px;
+            margin-top: 50px;
+            /* margin-left: 50px; */
+
+            background-color: orange;
+            transition: background-color 0.5s ease, border-radius 0.5s ease;
+
+        }
+        .my-block:active {
+            background-color: deepskyblue;
+            border-radius: 15%;
+            margin: 50px 200px 0;
+
+            transition: background-color 0.5s ease, border-radius 0.5s ease,  margin-left 1s ease 1s;
+
+        }
+
+        .photo-wrapper {
+            display: block;
+            width: 300px;
+            height: 250px;
+            margin: 60px auto;
+            outline: 1px solid orange;
+            overflow: hidden;
+        }
+        .photo-wrapper img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            transition: transform 0.5s linear;
+        }
+
+        .photo-wrapper:hover img {
+            transform: scale(1.1);
+            transition: transform 0.5s linear;
+        }
+    </style>
+</head>
+<body>
+    <div class="my-block"></div>
+    
+    <div class="photo-wrapper">
+        <img src="./作業2/img/pic2.png" alt="">
+    </div>
+</body>
+</html>

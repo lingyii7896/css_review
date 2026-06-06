@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CSS style</title>
+	<style>
+		* {
+			font-family: Arial, Helvetica, sans-serif;
+		}
+		body {
+			background-color: #ddd;
+		}
+		div {
+			/* outline: 1px solid orange; */
+			width: 600px;
+			height: 400px;
+			background-color: #f1edea;
+			margin: 50px auto;
+			padding: 30px;
+
+			background-image: url(./picture.png);
+
+			background-repeat: no-repeat;
+			background-position: right center;
+		}
+		h1, h3, a {
+			color: orangered;
+		}
+		h2 {
+			color: #908567;
+			font-size: 18px;
+			font-family: Verdana, Geneva, Tahoma, sans-serif;
+		}
+		h3 {
+			font-size: 16px;
+		}
+		p {
+			/* outline: 1px solid orange; */
+			width: 40%;
+			font-size: 12px;
+			line-height: 1.5;
+			margin: 65px 0;
+			/* padding: 50px 0; */
+		}
+		p a {
+			text-decoration: none;
+			color: black;
+		}
+		p:hover a {
+			color: orange;
+		}
+		div > a {
+			outline: 1px solid orange;
+			/* padding: 0px calc((600px - 64px) / 2); */
+			margin: 0px calc((600px - 64px) / 2);
+		}
+	</style>
+  </head>
+  <body>
+    <div>
+      <h1>Travel Time</h1>
+
+      <h2>Landing Page</h2>
+
+      <h3>let’s get lost</h3>
+
+      <p>
+        <a href="https://health.udn.com/health/story/5968/6947237?from=udn_indexrecommend_ch1005">
+			Lorem ipsum dolor sit amet, consectetur adipisicing elit. Necessitatibus
+			esse ipsum odit laudantium molestias eligendi, id laboriosam ipsa,
+			fugiat tenetur qui porro dolores. Vel excepturi beatae inventore,
+			repellendus quo, reiciendis.
+		</a>
+      </p>
+
+      <a href="https://health.udn.com/health/story/5968/6947237?from=udn_indexrecommend_ch1005">Continue</a>
+
+    </div>
+  </body>
+</html>

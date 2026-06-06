@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+        .block_1, .block_2 {
+            width: 600px;
+           
+            margin: 0 auto;
+            outline: 1px solid #ccc;
+        }
+        .block_1 {
+            background-color: lightgoldenrodyellow;
+        }
+        .block_2 {
+            background-color: lightskyblue;
+            min-height: 600px;
+        }
+        .children_1, .children_2 {
+            outline: 1px solid orange;
+            width: 400px;
+            height: 300px;
+            float: left;
+        }
+        .children_1 {
+            background-color: lightsalmon;
+        }
+        .children_2 {
+            background-color: violet;
+
+        }
+        .block_1 {
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <div class="block_1">
+        <section class="children_1">children 1</section>
+        <section class="children_2">children 2</section>
+    </div>
+    <div class="block_2"></div>
+</body>
+</html>

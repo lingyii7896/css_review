@@ -1,0 +1,113 @@
+@import url('reset.css');
+
+body{
+	padding-top: 50px;
+	background-image: url(html_bg.png);
+	color: #333;
+	font-family: 'Righteous', cursive;
+}
+
+h1{
+	text-align: center;
+	color: #fff;
+	font-size: 4em;
+	margin-bottom: 50px;
+	font-family: 'Fredoka One', cursive;
+
+	text-shadow:
+		0 0 3px #333, 
+		1px 1px 0 #999,
+		2px 2px 0 #666,
+		3px 3px 0 #555,
+		4px 4px 0 #444,
+		5px 5px 0 #333;
+}
+
+.out{
+	width: 800px;
+	height: 500px;
+	background-color: #fff;
+	margin: 0 auto 50px auto;
+	box-shadow: 0 0 10px 3px rgba(0,0,0,.3);
+	position: relative;
+}
+
+ul{
+	width: 300px;
+	height: 300px;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+
+	perspective: 500px;
+
+	transform-style: preserve-3d;
+	transform: rotate3d(0,0,0,0deg);
+
+	transition: all .5s;
+}
+
+ul:hover{
+	transform: rotate3d(-1,-1,0,45deg);
+}
+
+li{
+	width: 100%;
+	height: 100%;
+	font-size: 3em;
+	text-align: center;
+	line-height: 300px;
+	text-transform: uppercase;
+	opacity: .5;
+
+	position: absolute;
+	left: 0;
+	top: 0;
+}
+
+
+.top{
+	background-color: red;
+	transform: rotate3d(-1,0,0,90deg);
+	transform-origin: center top;
+	z-index: 4;
+}
+
+.left{
+	background-color: orange;
+	transform: rotate3d(0,1,0,90deg);
+	z-index: 1;
+	transform-origin: left center;
+}
+
+.right{
+	background-color: yellow;
+	transform: rotate3d(0,-1,0,90deg);
+	z-index: 2;
+	transform-origin: right center;
+}
+
+.bottom{
+	background-color: green;
+	z-index: 3;
+	transform: rotate3d(1,0,0,90deg);
+	transform-origin: center bottom;
+}
+
+.front{
+	background-color: blue;
+	z-index: 5;
+}
+
+.back{
+	background-color: purple;
+	transform: translate3d(0,0,-300px);
+}
+
+
+
+
+

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>test3_0217</title>
+</head>
+<body>
+	<h1>test4</h1>
+	<script>
+var arr1 = ["a", "b", "c"];
+var arr2 = arr1.slice();
+
+arr2[2] = "d";
+
+console.log(arr1); // ["a", "b", "d"]
+console.log(arr2); // ["a", "b", "d"]
+	
+
+var obj1 = { a: 10, b: 20, c: 30 };
+var obj2 = JSON.parse(JSON.stringify(obj1));
+
+obj2.a = 50;
+
+console.log(obj1); // {a: 50, b: 20, c: 30}
+console.log(obj2); // {a: 50, b: 20, c: 30}
+
+
+	</script>
+</body>
+</html>

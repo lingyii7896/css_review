@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../reset.css">
+    <title>Basic intro</title>
+    <style>
+        main {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        picture img {
+            display: block;
+            width: 800px;
+            animation-name: moveHorse;
+            animation-duration: 10s;
+            /* animation-iteration-count: infinite; */
+            animation-timing-function: step-end;
+        }
+        picture {
+            display: inline-block;
+            outline: 1px solid orange;
+            width: 800px;
+
+            width: 200px;
+            height: calc(587.2px / 4);
+            /* overflow: hidden; */
+        }
+        @keyframes moveHorse {
+            /* --- */
+            0% {
+                transform: translate(0px, 0px);
+            }
+            6.25% {
+                transform: translate(-200px, 0px);
+            }
+            12.5% {
+                transform: translate(-400px, 0px);
+            }
+            18.75% {
+                transform: translate(-600px, 0px);
+            }
+
+            /* --- */
+            25% {
+                transform: translate(0px, calc(587.2px / 4 *-1));
+            }
+            31.25% {
+                transform: translate(-200px, calc(587.2px / 4 *-1));
+            }
+            37.5% {
+                transform: translate(-400px, calc(587.2px / 4 *-1));
+            }
+            43.75% {
+                transform: translate(-600px, calc(587.2px / 4 *-1));
+            }
+
+            /* --- */
+            49.75% {
+                transform: translate(0px, calc(587.2px / 4 *-2));
+            }
+            56.25% {
+                transform: translate(-200px, calc(587.2px / 4 *-2));
+            }
+            62.5% {
+                transform: translate(-400px, calc(587.2px / 4 *-2));
+            }
+            68.75% {
+                transform: translate(-600px, calc(587.2px / 4 *-2));
+            }
+
+            /* --- */
+            75% {
+                transform: translate(0px, calc(587.2px / 4 *-3));
+            }
+            81.25% {
+                transform: translate(-200px, calc(587.2px / 4 *-3));
+            }
+            87.5% {
+                transform: translate(-400px, calc(587.2px / 4 *-3));
+            }
+            93.75% {
+                transform: translate(-600px, calc(587.2px / 4 *-3));
+            }
+
+            /* --- */
+            100% {
+                transform: translate(-600px, calc(587.2px / 4 *-3));
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <picture>
+            <img src="../img/Muybridge_race_horse_gallop.jpg" alt="">
+        </picture>
+    </main>
+</body>
+</html>

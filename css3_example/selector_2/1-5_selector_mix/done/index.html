@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        b {
+            font-size: 26px;
+            padding: 10px;
+            line-height: 2;
+        }
+
+        main {
+            width: calc(100% - 20px);
+            margin: 10px auto;
+            background-color: #eee;
+            box-sizing: border-box;
+            padding: 10px;
+        }
+
+        article {
+            width: 600px;
+            margin: 10px auto;
+            background-color: #ccc;
+            font-size: 0;
+        }
+
+        div, section {
+            font-size: 20px;
+            display: inline-block;
+            width: 55px;
+            height: 55px;
+            line-height: 55px;
+            text-align: center;
+            margin: 5px;
+            color: #fff;
+        }
+
+        div {
+            background-color: darkslategrey;
+        }
+        section {
+            background-color: darkslateblue;
+        }
+        /* ------------------------------- */
+
+        main > div, main > section {
+            width: 100%;
+            background-color: transparent;
+            color: darkslategrey;
+            height: 24px;
+            line-height: 22px;
+        }
+
+        /* article:first-of-type {
+            outline: 2px solid orange;
+        } */
+        /* div:first-child {
+            outline: 3px solid deeppink;
+        } */
+        div ~ div {
+            outline: 3px solid orange;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <b>Div</b>
+        <hr>
+        <div>This is description directly in Div Tag</div>
+        <article>
+            <div>Div</div>
+            <div>Div</div>
+            <div>Div</div>
+            <div>Div</div>
+
+            <div>Div</div>
+            <div>Div</div>
+            <div>Div</div>
+            <div>Div</div>
+            
+            <div>Div</div>
+            <div>Div</div>
+            <div>Div</div>
+            <div>Div</div>
+
+            <div>Div</div>
+            <div>Div</div>
+            <div>Div</div>
+            <div>Div</div>
+
+            <div>Div</div>
+            <div>Div</div>
+            <div>Div</div>
+            <div>Div</div>
+        </article>
+        <br>
+        
+        <b>Sect</b>
+        <hr>
+        <section>This is description directly in Section Tag</section>
+        <article>
+            <section>Sect</section>
+            <section>Sect</section>
+            <section>Sect</section>
+            <section>Sect</section>
+
+            <section>Sect</section>
+            <section>Sect</section>
+            <section>Sect</section>
+            <section>Sect</section>
+            
+            <section>Sect</section>
+            <section>Sect</section>
+            <section>Sect</section>
+            <section>Sect</section>
+
+            <section>Sect</section>
+            <section>Sect</section>
+            <section>Sect</section>
+            <section>Sect</section>
+
+            <section>Sect</section>
+            <section>Sect</section>
+            <section>Sect</section>
+            <section>Sect</section>
+        </article>
+        <br>
+
+        <b>Div + Sect</b>
+        <hr>
+        <div>This is description directly in Div Tag</div>
+        <section>This is description directly in Section Tag</section>
+        <article>
+            <div>Div</div>
+            <section>Sect</section>
+            <div>Div</div>
+            <section>Sect</section>
+
+            <div>Div</div>
+            <section>Sect</section>
+            <div>Div</div>
+            <section>Sect</section>
+            
+            <div>Div</div>
+            <section>Sect</section>
+            <div>Div</div>
+            <section>Sect</section>
+
+            <div>Div</div>
+            <section>Sect</section>
+            <div>Div</div>
+            <section>Sect</section>
+
+            <div>Div</div>
+            <section>Sect</section>
+            <div>Div</div>
+            <section>Sect</section>
+        </article>
+        <br>
+
+    </main>
+</body>
+</html>

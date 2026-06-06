@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>CSS Animation 動畫</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="./reset.css" />
+    <style>
+      article {
+        outline: 1px solid #ccc;
+        width: 1200px;
+        min-height: 600px;
+        margin: 0 auto;
+      }
+
+      .anim1 {
+        width: 100%;
+        height: 386px;
+        background-image: url(./anbg01.png);
+
+        position: relative;
+        overflow: hidden;
+      }
+      .anim2 {
+        width: 100%;
+        height: 358px;
+        background-image: url(./anbg02.png);
+
+        position: relative;
+        overflow: hidden;
+      }
+
+      .road {
+        position: absolute;
+
+        width: 300%;
+        height: 7px;
+
+        bottom: 23px;
+        left: 0;
+
+        background-image: linear-gradient(to right, white 65%, transparent 65%);
+        background-size: 40px 100%;
+
+        animation: moveRoad 15s linear infinite;
+      }
+
+      @keyframes moveRoad {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-60%);
+        }
+      }
+
+      .car1 {
+        position: absolute;
+        bottom: 50px;
+        right: -200px;
+        /* filter: drop-shadow(0px 100px 0px rgba(0, 0, 0, 0.7)); */
+
+        animation: moveCar1 15s linear infinite;
+      }
+      .car1-shadow {
+        transform: rotateX(180deg) skewX(70deg) scaleY(0.5);
+        transform-origin: center bottom;
+        animation: moveCar1shadow 15s linear infinite;
+        filter: brightness(20%) opacity(0.8);
+      }
+
+      @keyframes moveCar1 {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-1600px);
+        }
+      }
+      @keyframes moveCar1shadow {
+        0% {
+          transform: rotateX(180deg) skewX(70deg) scaleY(0.5) translateX(0);
+        }
+        100% {
+          transform: rotateX(180deg) skewX(-70deg) scaleY(0.5)
+            translateX(-1600px);
+        }
+      }
+      .car2 {
+        width: 160px;
+        height: 65px;
+        background-image: url(./car2.png);
+        background-size: contain;
+        background-position: center top;
+        background-repeat: no-repeat;
+        position: absolute;
+        bottom: 25px;
+        right: 0;
+        animation: moveCar2 15s linear infinite;
+      }
+      .car2 img {
+        position: absolute;
+        bottom: 0;
+        right: 15px;
+        animation: rotating 1s linear infinite;
+      }
+      .car2 img + img {
+        position: absolute;
+        bottom: 0;
+        right: 100px;
+      }
+      @keyframes rotating {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(-360deg);
+        }
+      }
+      @keyframes moveCar2 {
+        0% {
+          transform: translateX(180px);
+        }
+        49% {
+          transform: translateX(-1380px);
+        }
+        50% {
+          transform: translateX(-1380px) rotateY(180deg);
+        }
+        99% {
+          transform: translateX(180px) rotateY(180deg);
+        }
+        100% {
+          transform: translateX(180px) rotateY(0deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <article>
+      <section class="anim1">
+        <!-- 道路 -->
+        <div class="road"></div>
+
+        <!-- 車 -->
+        <img src="car1.png" alt="" class="car1" />
+        <img src="car1.png" alt="" class="car1 car1-shadow" />
+      </section>
+
+      <section class="anim2">
+        <!-- 道路 -->
+        <div class="road"></div>
+
+        <!-- 車 -->
+        <div class="car2">
+          <img src="tire.png" alt="" />
+          <img src="tire.png" alt="" />
+        </div>
+      </section>
+    </article>
+    <!-- 參考資料
+    1. filter
+    https://www.w3schools.com/cssref/playdemo.php?filename=playcss_filter
+
+    2. transform
+    https://ithelp.ithome.com.tw/articles/10200713
+    https://www.daconote.com/css-tranform-%E8%BD%89%E6%8F%9B/
+
+    -->
+  </body>
+</html>

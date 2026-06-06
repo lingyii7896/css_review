@@ -1,0 +1,35 @@
+@import url('reset.css');
+
+body{
+  background-color: #f6f6f6;
+  font-family: Candara, Arial, sans-serif;
+}
+
+/* ------------- Main Buttons ------------- */
+
+
+/* ------------- Sub Buttons ------------- */
+
+
+/* ------------- hover & show ------------- */
+
+
+
+
+
+
+
+/* content */
+.content{
+  width: 800px;
+  height: 300px;
+  margin: 0 auto;
+  border: 1px solid #ccc;
+}
+
+.content img{
+  display: block;
+}
+
+
+

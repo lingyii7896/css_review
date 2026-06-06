@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            padding: 0;
+            margin: 0;
+        }
+
+        .coffee {
+            border: 5pt solid #c1e4e9;
+            width: 500px;
+            height: 620px;
+            border-bottom-left-radius: 200px;
+            border-bottom-right-radius: 200px;
+            margin: 10vh auto;
+            overflow: hidden;
+
+            position: relative;
+        }
+
+        .coffee::before {
+            content: 'COFFEE 20%';
+            font-size: 30px;
+            width: 500px;
+            height: 250px;
+            background-color: #9f6f55;
+            position: absolute;
+            bottom: 0px;
+            z-index: -1;
+            display: block;
+            transform: scaleY(0);
+
+            text-align: center;
+            line-height: 250px;
+            font-size: 30px;
+            letter-spacing: 1.5px;
+            color: #fbfaf5;
+        }
+
+        .coffee:hover::before {
+            transform: scaleY(1);
+            transform-origin: bottom center;
+            transition: transform 0.5s ease;
+            
+        }
+
+        .coffee::after {
+            content: 'MILK 80%';
+            font-size: 30px;
+            width: 500px;
+            height: 370px;
+            background-color: #fbfaf5;
+            position: absolute;
+            bottom: 250px;
+            z-index: -2;
+            transform: scaleY(0);
+            height: 370px;
+
+            text-align: center;
+            line-height: 370px;
+            font-size: 30px;
+            letter-spacing: 1.5px;
+            color: #9f6f55;
+        }
+
+        .coffee:hover::after {
+            transform: scaleY(1);
+            transform-origin: bottom center;
+            transition: transform 0.5s ease 0.35s;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="coffee"></div>
+</body>
+</html>

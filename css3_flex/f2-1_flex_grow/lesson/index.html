@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CSS3 Flexbox</title>
+    <!-- <link href="style.css" rel="stylesheet" type="text/css"> -->
+    <link rel="stylesheet" href="./reset.css">
+    <style>
+        body {
+            background-color: #ccc;
+        }
+        .sel, img {
+            display: block;
+            width: 1200px;
+            outline: 1px solid #999;
+            margin: 0 auto;
+        }
+        .sel {
+            margin-top: 100px;
+            background-color: #fff;
+
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+        }
+        li {
+            outline: 1px solid #ccc;
+            padding: 30px 0;
+            background-image: linear-gradient(to top, #ccc, #fff);
+            /* width: calc(100% / 6); */
+            text-align: center;
+
+            flex-basis: 0;
+            flex-grow: 1;
+        }
+        li:first-child {
+            outline: 2px solid red;
+            background-image: linear-gradient(to top , orange, orange);
+
+            flex-grow: 3;
+        }
+        li:hover {
+            background-image: linear-gradient(to bottom, #ccc, #fff);
+        }
+        a {
+            text-decoration: none;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #444;
+            font-size: 22px;
+        }
+    </style>
+</head>
+<body>
+
+    <ul class="sel">
+        <li><a href="#">Photoshop</a></li>
+        <li><a href="#">Dreamweaver</a></li>
+        <li><a href="#">Illustrator</a></li>
+        <li><a href="#">Flash</a></li>
+        <li><a href="#">After Effect</a></li>
+        <li><a href="#">Bridge</a></li>
+    </ul>
+
+    <img src="pic01.jpg" alt="">
+
+</body>
+</html>

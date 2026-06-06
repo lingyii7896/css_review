@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <title>test</title>
+
+    <style>
+
+      #range01{
+        border: 1px solid red;
+        padding: 30px 0;
+        color: red;
+        margin-top: 20px;;
+      }
+
+      .enlarge_text{
+        font-size: 50px;
+      }
+    </style>
+
+  </head>
+
+
+  <body>
+    <button onclick="aaa()">按鈕(classList.add)</button>
+    <button onclick="bbb()">按鈕(classList.remove)</button>
+    <button onclick="ccc()">按(classList.contains)</button>
+    <button onclick="ddd()">按鈕(classList.toggle)</button>
+    <div id="range01">
+      <p id="para">這是段落</p>
+    </div>
+  
+
+    <script>
+      var x = document.getElementById("para");
+
+      function aaa(){
+        x.classList.add('enlarge_text');
+      };
+
+      function bbb(){
+        x.classList.remove('enlarge_text');
+      };
+      function ccc(){
+        if( x.classList.contains('enlarge_text')){
+          console.log("yes");
+          x.classList.remove('enlarge_text');
+        }else{
+          console.log("no");
+          x.classList.add('enlarge_text');
+        };
+       
+      };
+      function ddd(){
+        x.classList.toggle('enlarge_text');
+      };
+
+
+    </script>
+  </body>
+</html>

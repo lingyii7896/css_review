@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./reset.css">
+    <style>
+        *:not(hr) {
+            padding: 5px;
+        }
+
+        :root {
+            /* --bg-color: #ccc;
+            --color: gray; */
+            /* --lg: 24px; */
+        }
+
+        body {
+            /* --bg-color: #ccc;
+            --color: gray;
+
+            background-color: var(--bg-color);
+            color: var(--color); */
+        }
+        /* body:hover {
+            --bg-color: lightblue;
+            --color: darkblue;
+        }
+        body:active {
+            --bg-color: lightpink;
+            --color: brown;
+        } */
+        a {
+            font-size: var(--lg);
+        }
+
+        .menu {
+            display: block;
+            outline: 1px solid gray;
+
+
+            --col: darkslategray;
+            --bg: lightgrey;
+
+
+            background-color: var(--bg);
+        }
+
+        .menu a {
+            color: var(--col);
+        }
+        .menu a:last-child {
+            --col: green; 
+        }
+
+        .menu a:hover {
+            --col: deeppink; 
+        }
+
+        .menu a:first-child:hover {
+            --col: pink; 
+        }
+
+        .menu a:nth-child(2):hover {
+            --col: blue; 
+        }
+
+        .menu:hover {
+            --col: orange;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#dark" id="dark">Dark mode</a>
+        <a href="#light" id="light">Light mode</a>
+    </nav>
+    <hr>
+
+    <nav class="menu">
+        <a href="#">home</a>
+        <a href="#">about</a>
+        <a href="#">Q&A</a>
+        <a href="#">products</a>
+    </nav>
+    <hr>
+
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Itaque dolorem, quae nam sequi unde eius 
+        vel ad aperiam harum consequatur accusamus debitis nihil molestiae atque alias nostrum. Illo, excepturi! Eveniet.</p>
+
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Itaque dolorem, quae nam sequi unde eius 
+        vel ad aperiam harum consequatur accusamus debitis nihil molestiae atque alias nostrum. Illo, excepturi! Eveniet.</p>
+
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Itaque dolorem, quae nam sequi unde eius 
+        vel ad aperiam harum consequatur accusamus debitis nihil molestiae atque alias nostrum. Illo, excepturi! Eveniet.</p>
+
+    <ul>
+        <li>Lorem ipsum dolor, sit ametepturi ratione quo.</li>
+        <li>sit ametepturi ratione quo. sit ametepturi rat</li>
+        <li>nihil molestiae atque alias nostrum. Illo, exceptur tione quo.</li>
+    </ul>
+
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Itaque dolorem, quae nam sequi unde eius 
+        vel ad aperiam harum consequatur accusamus debitis nihil molestiae atque alias nostrum. Illo, excepturi! Eveniet.</p>
+</body>
+</html>

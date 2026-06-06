@@ -1,0 +1,100 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>css id & class & descendant</title>
+<link rel="stylesheet" href="./reset.css">
+<style>
+  * {
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  body {
+    background-image: url(./html_bg.png);
+  }
+  #out {
+    outline: 1px solid orange;
+    width: 800px;
+    height: 759px;
+
+    margin: 50px auto;
+    background-image: url(./main_bg.png);
+    padding-top: 1px;
+  }
+
+  /* 解法 1 */
+  /* .banner1, .banner2, .banner3 {
+    width: 700px;
+    height: 200px;
+    margin: 30px auto;
+  } */
+
+  /* 解法 2 */
+  /* #out div {
+    width: 700px;
+    height: 200px;
+    margin: 30px auto;
+  } */
+
+  /* 解法 3 */
+  .banner {
+    /* outline: 10px solid red; */
+    width: 700px;
+    height: 200px;
+    margin: 30px auto;
+  }
+
+  h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 38px;
+    font-weight: bold;
+    padding: 50px 20px 0;
+  }
+
+  p {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px 20px;
+  }
+
+  .banner1 {
+    background-image: url(./banner1.png);
+    color: #f19ec2;
+  }
+
+  .banner2 { 
+    background-image: url(./banner2.png);
+    text-align: right;
+    color: darkgreen;
+  }
+
+  .banner3 {
+    background-image: url(./banner3.png);
+    text-align: center;
+    color: skyblue;
+  }
+
+</style>
+</head>
+
+<body>
+
+    <div id="out">     
+      <div class="banner banner1">
+        <h2>Photoshop</h2>
+        <p>影像編輯和構圖。</p>
+      </div>
+
+      <div class="banner banner2">
+        <h2>Illustrator</h2>
+        <p>向量圖形和插圖。</p>
+      </div>
+
+      <div class="banner banner3">
+        <h2>Dreamweaver</h2>
+        <p>設計及開發現代化的互動式網站。</p>
+      </div>
+    </div>
+
+   
+
+</body>
+</html>

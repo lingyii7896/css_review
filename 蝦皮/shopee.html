@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./reset.css">
+    <link rel="stylesheet" href="./shopee.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <section class="header-nav"></section>
+        <section class="header-searching"></section>
+    </header>
+    <main>
+        <div class="banner">
+            <img src="https://cf.shopee.tw/file/bd20a18941f78d6a1e95bab7df1c4d58" alt="">
+        </div>
+        <div class="banner-nav">
+            <div class="nav-title">
+                <a href="#">蝦皮商城</a>
+                <a href="#">查看全部></a>
+            </div>
+            <nav class="nav-logo-wrapper">
+                <a href="#"><img src="https://cf.shopee.tw/file/ec70a4aa6eaa75110f2024cef90bd3f0" alt=""></a>
+                <a href="#"><img src="https://cf.shopee.tw/file/b664729a4c44be4864a341264bebc9ba" alt=""></a>
+                <a href="#"><img src="https://cf.shopee.tw/file/4c3506cca79d72a9cc25566fcc665379" alt=""></a>
+                <a href="#"><img src="https://cf.shopee.tw/file/de2ffdad2b0c37aadfe5bbd6d9c3a458" alt=""></a>
+                <a href="#"><img src="https://cf.shopee.tw/file/cb024180be9362266f9b70a5a6f2bb01" alt=""></a>
+                <a href="#"><img src="https://cf.shopee.tw/file/be33906d2436d84b0936d6ad9dbf9b8b" alt=""></a>
+                <a href="#"><img src="https://cf.shopee.tw/file/ec70a4aa6eaa75110f2024cef90bd3f0" alt=""></a>
+                <a href="#"><img src="https://cf.shopee.tw/file/ec70a4aa6eaa75110f2024cef90bd3f0" alt=""></a>
+                <a href="#"><img src="https://cf.shopee.tw/file/ec70a4aa6eaa75110f2024cef90bd3f0" alt=""></a>
+                <a href="#"><img src="https://cf.shopee.tw/file/ec70a4aa6eaa75110f2024cef90bd3f0" alt=""></a>
+                <a href="#"><img src="https://cf.shopee.tw/file/ec70a4aa6eaa75110f2024cef90bd3f0" alt=""></a>
+                <a href="#"><img src="https://cf.shopee.tw/file/ec70a4aa6eaa75110f2024cef90bd3f0" alt=""></a>
+            </nav>
+        </div>
+        <div class="shopping-wrapper">
+            <aside class="shopping-aside">
+                
+            </aside>
+            <div class="shopping-content">
+                <nav class="content-filter">
+                    <p>篩選</p>
+                    <a href="#">綜合排名</a>
+                    <a href="#">最新</a>
+                    <a href="#">最熱銷</a>
+                    <a href="#">價格</a>
+                </nav>
+                <ul class="content-list">
+                    <li class="content-card">
+                        <picture>
+                            <img src="https://cf.shopee.tw/file/ae4cd380a02dc29a75a4f459b80677cf_tn" alt="">
+                        </picture>
+                        <article>
+                            <h3>Menz&gasser  曼佳果醬 獨立包裝 義大利進口義大利  草莓.藍</h3>
+                            <div class="card-price">
+                                <b>$140</b>
+                            </div>
+                            <div class="card-note">
+                                <div></div>
+                                <p>已售出 8.2萬</p>
+                            </div>
+                            <div class="card-address">
+                                台北市中山區
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+    <script>
+        const ul = document.querySelector('.content-list')
+        const imgList = [
+            'https://cf.shopee.tw/file/8af8f727ddde44837db6f5440cf4f921_tn',
+            'https://cf.shopee.tw/file/b7575164bc69d2e3e9fdc78c6502bbe7_tn',
+            'https://cf.shopee.tw/file/ee78b978726a569634643befa4624a99_tn',
+            'https://cf.shopee.tw/file/cb46a0227c39d3bffb0274bf99c0bd0d_tn',
+            'https://cf.shopee.tw/file/8079701d086587fd729d1bb766009d57_tn',
+            'https://cf.shopee.tw/file/1f9f4071f90f79f6a0ae900c6d01cc13_tn',
+            'https://cf.shopee.tw/file/62412114cd7c9f1c42df6e2ae4c18d4c_tn'
+        ]
+
+        for (let i = 0; i < 59; i++) {
+            ul.insertAdjacentHTML('beforeend', `
+            <li class="content-card">
+                <picture>
+                    <img src="${imgList [i % imgList.length]}" alt="">
+                </picture>
+                <article>
+                    <h3>Menz&gasser  曼佳果醬 獨立包裝 義大利進口義大利  草莓.藍</h3>
+                    <div class="card-price">
+                        <b>$140</b>
+                    </div>
+                    <div class="card-note">
+                        <div></div>
+                        <p>已售出 8.2萬</p>
+                    </div>
+                    <div class="card-address">
+                        台北市中山區
+                    </div>
+                </article>
+            </li>
+            `)
+        }
+        
+    </script>
+</body>
+</html>

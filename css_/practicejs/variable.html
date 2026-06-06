@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>variable</title>
+</head>
+<body>
+	<script>
+		var students_score = [50, 30, 87, 99, 71, 78];
+		console.log(students_score);
+
+		var x = students_score[0] + students_score[1]  + students_score[2]  + students_score[3] + students_score[4] + students_score[5]; 
+		console.log(x);
+
+		var y = x / students_score.length;
+		console.log(y);
+
+		var y = y.toFixed(2);
+		console.log(y);
+
+		/*var a = 0;
+		for(var i = 0; i < students_score.length; i++){
+			console.log(i);
+			var b = students_score[i];
+			console.log(b);
+			a = a+b;
+			console.log(a);
+		}*/
+		var a = 0;
+		for(var i = 0; i<students_score.length; i++){
+			a = a + students_score[i];
+			console.log(a);
+		}
+		var b = a/ students_score.length;
+		var b = b.toFixed(2);
+		console.log(b);
+		
+		
+	</script>
+</body>
+</html>

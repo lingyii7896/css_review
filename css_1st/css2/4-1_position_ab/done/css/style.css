@@ -1,0 +1,70 @@
+@import url('reset.css');
+
+body{
+	font-family: Arial;
+	line-height: 1.6;
+}
+
+.wrapper{
+	background-image: url(../img/main_bg.jpg);
+	width: 1200px;
+	height: 600px;
+	margin: 50px auto;
+
+	position: relative;
+}
+
+.bigCircle{
+	width: 300px;
+	position: absolute;
+	left: 300px;
+	top: 150px;
+}
+
+.list{}
+
+.list li{
+	background-image: url(../img/list_bg.png);
+	width: 300px;
+	height: 89px;
+	padding: 16px;
+	box-sizing: border-box;
+	position: absolute;
+}
+
+.list .item1{ right: 300px; top: 100px; }
+.list .item2{ right: 250px; top: 200px; }
+.list .item3{ right: 250px; top: 300px; }
+.list .item4{ right: 300px; top: 400px; }
+
+.list img{
+	height: 60px;
+	float: left;
+	margin-right: 10px;
+}
+
+.list h3{
+	font-size: 18px;
+	color: darkblue;
+}
+
+.list p{
+	font-size: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

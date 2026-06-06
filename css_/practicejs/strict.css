@@ -1,0 +1,9 @@
+
+div.block{
+  border: 1px solid black;
+  color: red;
+}
+p.para{
+  border: 1px solid blue;
+  color: blue;
+}

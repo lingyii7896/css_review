@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CSS3 Flexbox</title>
+    <!-- <link href="style.css" rel="stylesheet" type="text/css"> -->
+    <link rel="stylesheet" href="./reset.css">
+    <style>
+       body {
+        background-color: #ccc;
+       }
+
+       .sel, img {
+        display: block;
+        width: 1920px;
+
+        margin: 0 auto;
+       }
+
+       .sel {
+        margin-top: 100px;
+        background-color: aliceblue;
+        display: flex;
+        justify-content: space-between;
+        align-items: stretch;
+       }
+
+       li {
+        height: 80px;
+        line-height: 80px;
+        font-size: 30px;
+        outline: 1px solid #ccc;
+
+        flex-basis: 0;
+        flex-grow: 1;
+        /* flex-basis: calc(100% / 6); */
+
+        text-align: center;
+       }
+       /* li:first-child {
+        flex-grow: 3;
+       } */
+
+       a {
+        text-decoration: none;
+        color: gray;
+        
+       }
+    </style>
+</head>
+<body>
+
+<ul class="sel">
+    <li><a href="#">Photoshop</a></li>
+    <li><a href="#">Dreamweaver</a></li>
+    <li><a href="#">Illustrator</a></li>
+    <li><a href="#">Flash</a></li>
+    <li><a href="#">After Effect</a></li>
+    <li><a href="#">Bridge</a></li>
+</ul>
+
+<img src="pic01.jpg" alt="">
+
+</body>
+</html>

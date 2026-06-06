@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./reset.css">
+    <style>
+        article {
+            width: 1200px;
+            margin: 30px auto;
+            font-size: 24px;
+            line-height: 1.5;
+        }
+        main {
+            outline: 1px solid orange;
+            margin: 20px auto 0;
+            width: 1200px;
+            height: 300vh;
+
+            font-size: 0;
+            position: relative; /* 為了絕對定位，而指定 */
+            right: 0;
+            top: 0;
+        }
+        div {
+            width: 50px;
+            height: 50px;
+            background-color: dodgerblue;
+            display: inline-block;
+            margin: 10px;
+        }
+        /* 相對定位 */
+        .focused {
+            background-color: deeppink;
+
+            position: relative;
+            right: 30px;
+            top: 30px;
+            z-index: 1;
+            /* margin-left: 0; */
+        }
+        .dependency {
+            background-color: lightskyblue;
+        }
+
+        /* 絕對定位 */
+        .focused2 {
+            background-color: deeppink;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+        .dependency2 {
+            background-color: lightskyblue;
+        }
+
+        /* fixed 定位 */
+        .focused3 {
+            background-color: deeppink;
+            position: fixed;
+            top: 0;
+            left: 0;
+            margin: 0;
+            width: 100vw;
+            height: 80px;
+
+        }
+        .dependency3 {
+            background-color: lightskyblue;
+        }
+    </style>
+</head>
+<body>
+    <article>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Non quia pariatur laudantium, eveniet at rerum reiciendis rem molestias necessitatibus mollitia illum ullam, voluptas ratione dicta nemo nam sint libero voluptates!
+    </article>
+    <main>
+        <div></div>
+        <div></div>
+        <div></div> 
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div class="focused"></div>
+        <div class="dependency"></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div class="focused2"></div>
+        <div class="dependency2"></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div class="focused3"></div>
+        <div class="dependency3"></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </main>
+</body>
+</html>

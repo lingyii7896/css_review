@@ -1,0 +1,86 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CSS3 Flexbox</title>
+    <!-- <link href="style.css" rel="stylesheet" type="text/css"> -->
+    <link rel="stylesheet" href="./reset.css">
+    <style>
+        body {
+            background-color: rgb(230, 195, 163);
+        }
+        main {
+            width: 100%;
+            padding-top: 1px;
+            aspect-ratio: 1920 / 1104;
+            background-image: url(./html_bg.jpg);
+            background-repeat: no-repeat;
+            background-size: contain;
+        }
+
+        ul {
+            width: 1020px;
+            /* outline: 1px solid deeppink; */
+            margin: 300px auto 0;
+
+            display: flex;
+            justify-content: flex-start;
+            align-items: stretch;
+            background-color: rgba(255, 255, 255, 0.4);
+            padding: 15px;
+        }
+
+        li {
+            /* flex-basis: 300px; */
+            width: 300px;
+            flex-grow: 1;
+            /* flex-shrink: 1; */
+            /* outline: 1px solid dodgerblue; */
+
+            padding: 15px 15px 30px;
+            
+        }
+        li:hover {
+            background-color: rgba(1, 1, 1, 0.1);
+        }
+
+        li a {
+            text-decoration: none;
+            color: darkslategray;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.5;
+        }
+        img {
+            display: block;
+            width: 100%;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <main>
+        <ul>
+            <li>
+                <a href="#">
+                    <img src="pic01.png" alt="">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consectetur, dolorem!</p>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <img src="pic02.png" alt="">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores magni ullam veniam eveniet beatae natus, in id cupiditate voluptatum eius esse perferendis velit nisi culpa, cum odit fuga repellat amet.</p>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <img src="pic03.png" alt="">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis vero non ipsam accusamus aliquam placeat sapiente perferendis sed recusandae rerum!</p>
+                </a>
+            </li>
+        </ul>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>array</title>
+</head>
+	
+<body>
+    <h1>array</h1>
+
+
+	<script>
+
+var line_ids = ["232fsda", "fsafsdf", "barwr", "232fsda", "98yfsae", "barwr"];
+
+var line_ids_unique = [];
+
+// 程式寫在這
+for(i=0;i<line_ids.length;i++){
+    console.log(i);
+    console.log( line_ids_unique.includes(line_ids[i]));
+    if( line_ids_unique.includes(line_ids[i])){}
+    else{
+        line_ids_unique.push(line_ids[i])
+    };
+    console.log(line_ids_unique);
+}
+
+console.log(line_ids_unique);
+    </script>
+</body>
+</html>

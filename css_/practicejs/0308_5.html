@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>js selector</title>
+	<style>
+	*{
+		outline: 1px solid blue;
+	}
+	.add_border{
+		border: 2px solid red;
+	  }
+	</style>
+
+</head>
+	
+<body>
+	<p class="para">段落一</p>
+	<p class="para">段落二</p>
+
+
+	<div id="my_block">
+		<h1>h1 標題</h1>
+		<ul>
+			<li class="bbb"><a href="#" class="link">連結二</a></li>
+			<li><a href="#" class="link">連結三</a></li>
+			<li><a href="#" class="link">連結四</a></li>
+		</ul>
+		<a href="#" class="link">連結一</a>
+
+	</div>
+
+
+	<p class="para">段落三</p>
+	<p class="para">段落四</p>
+
+	<button value="button" id="button_01" >按鈕</button>
+
+	<script>
+		
+		var x = document.getElementsByClassName("bbb")[0];
+
+		var y = document.getElementById("button_01");
+		y.addEventListener("click",function(){
+			alert('aaa');
+			var z = x;
+			console.log(z);
+			z.classList.add("add_border");
+			
+		});
+
+
+
+	
+	</script>
+</body>
+</html>

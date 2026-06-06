@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>0304002</title>
+</head>
+<body>
+	<h1>0304002</h1>
+	<script>
+		var i = 0;
+
+		var interval_id = setInterval(function(){
+  
+  		console.log("執行");
+  		i++;
+  		if(i == 5){
+    		clearInterval(interval_id);
+    		console.log("停止執行");
+  		}
+  
+		}, 3000);
+
+console.log("interval 的 id：" + interval_id);
+
+		
+	</script>
+</body>
+</html>

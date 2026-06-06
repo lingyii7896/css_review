@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        padding: 5px;
+      }
+      header,
+      main,
+      footer {
+        padding: 10px;
+      }
+      header {
+        border-bottom: 1px solid #111;
+      }
+      footer {
+        border-top: 1px solid #111;
+        text-align: center;
+        /* color: brown;  */
+      }
+      /* ul ~ p {
+				outline: 1px solid orange;
+			} */
+
+      .darkMode {
+        background-color: darkslategray;
+        color: aliceblue;
+      }
+			.darkMode header {
+				border-bottom: 1px solid aliceblue;
+			}
+			.darkMode footer {
+				border-top: 1px solid aliceblue;
+			}
+
+			.lightMode {
+        background-color: lavenderblush;
+        color: brown;
+      }
+			.lightMode header {
+				border-bottom: 1px solid brown;
+			}
+			.lightMode footer {
+				border-top: 1px solid brown;
+			}
+    </style>
+  </head>
+  <body>
+    <header>
+      <button>theme switcher</button>
+    </header>
+    <main>
+      <h1>Article Title</h1>
+      <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Illo
+        architecto facere reprehenderit eaque dignissimos harum quas
+        exercitationem et corrupti fugit! Voluptatibus corporis fugiat aut, fuga
+        odio veniam repellendus recusandae exercitationem.
+      </p>
+
+      <ul>
+        <li>psum dolor, sit amet consect</li>
+        <li>it eaque dignissi</li>
+        <li>ationem et corrupti fugit! Voluptat</li>
+      </ul>
+
+      <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Illo
+        architecto facere reprehenderit eaque dignissimos harum quas
+        exercitationem et corrupti fugit! Voluptatibus corporis fugiat aut, fuga
+        odio veniam repellendus recusandae exercitationem.
+      </p>
+
+      <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Illo
+        architecto facere reprehenderit eaque dignissimos harum quas
+        exercitationem et corrupti fugit! Voluptatibus corporis fugiat aut, fuga
+        odio veniam repellendus recusandae exercitationem.
+      </p>
+    </main>
+    <footer>Copyright © 2023</footer>
+
+    <!-- <script>
+			// /** 
+			//  * querySelector vs querySelectorAll
+			//  * querySelector 抓到的是 css selector 選定的 html 元素的第一個
+			//  * querySelectorAll 抓到的是 css selector 選定的 所有 html 元素 (用陣列裝起來)
+			//  * 
+			//  * 如果要操控 querySelector ? ==> 直接操作即可	==> 無法跑回圈
+			//  * 如果要操控 querySelectorAll ? ==> 需要再指定是陣列裡的第幾號 ==> 可以跑回圈
+			//  */
+
+			let themeMode = 'light'
+			let themeModeSwitcher = document.querySelector('header > button')
+
+			themeModeSwitcher.addEventListener('click', function() {
+				//alert("clicked")
+
+				if (themeMode === 'light') {
+					themeMode = 'dark'
+					alert('now should be dark theme')
+
+					document.querySelector('body').style.backgroundColor = "darkslategray"
+					document.querySelector('h1').style.color = 'aliceblue'
+					// document.querySelectorAll('p').style.color = 'aliceblue'
+
+					// document.querySelectorAll('p')[0].style.outline = '1px solid orange'
+					// document.querySelectorAll('p')[1].style.outline = '1px solid orange'
+					// document.querySelectorAll('p')[2].style.outline = '1px solid orange'
+
+					for( let i = 0; i <= 2 ; i++){
+						document.querySelectorAll('p')[i].style.color = 'aliceblue'
+					};
+
+					document.querySelector('ul').style.color = 'aliceblue'
+					document.querySelector('footer').style.color = 'aliceblue'
+
+					
+
+				} else {
+					themeMode = 'light'
+					alert('now should be light theme')
+
+					document.querySelector('body').style.backgroundColor = "lavenderblush"
+					document.querySelector('h1').style.color = 'brown'
+					// document.querySelectorAll('p').style.color = 'brown'
+					for( let i = 0; i <= 2 ; i++){
+						document.querySelectorAll('p')[i].style.color = 'brown'
+					};
+
+					document.querySelector('ul').style.color = 'brown'
+					document.querySelector('footer').style.color = 'brown'
+
+				}
+			})
+		</script> -->
+
+    <script>
+      let themeMode = "light";
+      let themeModeSwitcher = document.querySelector("header > button");
+      let classBody = document.querySelector("body");
+			
+
+      themeModeSwitcher.addEventListener("click", function () {
+        //alert("clicked")
+        if (themeMode === "light") {
+          themeMode = "dark";
+          alert("now should be dark theme");
+					classBody.classList.remove("lightMode")
+					classBody.classList.add("darkMode")
+        } else {
+          themeMode = "light";
+          alert("now should be light theme");
+					classBody.classList.remove("darkMode")
+					classBody.classList.add("lightMode")
+        }
+      });
+    </script>
+  </body>
+</html>

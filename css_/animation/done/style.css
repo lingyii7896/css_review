@@ -1,0 +1,393 @@
+@import url('reset.css');
+
+body{
+	background-color: #f6f6f6;
+}
+
+.wrapper{
+	width: 0px;
+	height: 0px;
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 0;
+	bottom: 0;
+	margin: auto;
+	background-image: url(html_bg.jpg);
+	padding-left: 90px;
+	box-shadow: 0 0 20px 10px rgba(0,0,0,.1);
+	overflow: hidden;
+
+	animation: out 2s forwards;
+}
+
+.wrapper:before{
+	content: '';
+	display: block;
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	background-color: #fff;
+	left: 0;
+	top: 0;
+	z-index: 10;
+	animation: mask 2s forwards;
+}
+
+@keyframes out{
+	0%{
+		width: 20px;
+		height: 0;
+	}
+	50%{
+		width: 1440px;
+		height: 20px;
+	}
+	100%{
+		width: 1440px;
+		height: 900px;
+	}
+}
+
+@keyframes mask{
+	0%{
+		opacity: 1;
+	}
+	80%{
+		opacity: 1;
+	}
+	100%{
+		opacity: 0;
+		visibility: hidden;
+	}
+}
+
+/*------ Left Bar ------*/
+nav{
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 0;
+	height: 100%;
+	background-color: #fff;
+	overflow: hidden;
+
+	animation: nav .5s 2s forwards;
+}
+
+@keyframes nav{
+	0%{
+		width: 0;
+	}
+	30%{
+		width: 120px;
+	}
+	100%{
+		width: 90px;
+	}
+}
+
+nav img{
+	display: block;
+	margin: 20px auto;
+}
+
+nav ul{
+	width: 90px;
+	margin-top: 90px;
+}
+
+nav li{
+	margin-bottom: 50px;
+	transform: scale(0) rotate(0deg);
+}
+
+nav li:nth-child(1){
+	animation: navb1 .5s 2.5s forwards;
+}
+
+nav li:nth-child(2){
+	animation: navb2 .5s 2.8s forwards;
+}
+
+nav li:nth-child(3){
+	animation: navb3 .5s 3.1s forwards;
+}
+
+@keyframes navb1{
+	0%{
+		transform: scale(0) rotate(0deg);
+	}
+	30%{
+		transform: scale(1.5) rotate(45deg);
+	}
+	100%{
+		transform: scale(1) rotate(0deg);
+	}
+}
+
+@keyframes navb2{
+	0%{
+		transform: scale(0) rotate(0deg);
+	}
+	30%{
+		transform: scale(1.5) rotate(45deg);
+	}
+	100%{
+		transform: scale(1) rotate(0deg);
+	}
+}
+
+@keyframes navb3{
+	0%{
+		transform: scale(0) rotate(0deg);
+	}
+	30%{
+		transform: scale(1.5) rotate(45deg);
+	}
+	100%{
+		transform: scale(1) rotate(0deg);
+	}
+}
+
+nav a{
+	display: block;
+	text-align: center;
+}
+
+nav a:hover .fa{
+	color: #666;
+}
+
+nav li .fa{
+	color: #ccc;
+	font-size: 20px;
+}
+
+nav li:first-child .fa{
+	font-size: 24px;
+}
+
+nav > .fa{
+	width: 24px;
+	color: #ccc;
+	font-size: 20px;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 50px;
+	margin: auto;
+}
+
+nav > .fa:hover{
+	color: #666;
+}
+
+/*------ Main ------*/
+main{}
+
+main h1{
+	font-family: 'Lato', sans-serif;
+	font-size: 137px;
+	font-weight: 100;
+	padding-top: 100px;
+	text-align: center;
+	position: relative;
+	z-index: 1;
+	margin-bottom: 30px;
+	opacity: 0;
+	transform: translateY(100px);
+
+	animation: btitle 1s 4s forwards;
+}
+
+@keyframes btitle{
+	0%{
+		opacity: 0;
+		transform: translateY(100px);
+	}
+	100%{
+		opacity: 1;
+		transform: translateY(0px);
+	}
+}
+
+main h2{
+	font-family: 'Lato', sans-serif;
+	font-weight: 300;
+	font-size: 22px;
+	text-align: center;
+	position: relative;
+	z-index: 1;
+	margin-bottom: 30px;
+	opacity: 0;
+	transform: translateY(100px);
+
+	animation: stitle 1s 4.3s forwards;
+}
+
+@keyframes stitle{
+	0%{
+		opacity: 0;
+		transform: translateY(100px);
+	}
+	100%{
+		opacity: 1;
+		transform: translateY(0px);
+	}
+}
+
+main p{
+	font-family: 'Lato', sans-serif;
+	font-size: 250px;
+	font-weight: bold;
+	color: #e7e7e7;
+	position: absolute;
+	left: -200px;
+	top: 100px;
+	opacity: 0;
+
+	animation: backtext 1s 3.5s forwards;
+}
+
+@keyframes backtext{
+	0%{
+		left: -200px;
+		opacity: 0;
+	}
+	30%{
+		left: 250px;
+		opacity: 1;
+	}
+	100%{
+		left: 200px;
+		opacity: 1;
+	}
+}
+
+main a{
+	display: block;
+	width: 135px;
+	height: 35px;
+	font-family: 'Lato', sans-serif;
+	font-size: 12px;
+	background-color: #0023ff;
+	text-align: center;
+	line-height: 35px;
+	color: white;
+	text-decoration: none;
+	font-weight: 900;
+	border-radius: 50px;
+	position: relative;
+	z-index: 1;
+	margin: 0 auto;
+	opacity: 0;
+	transform: translateY(100px);
+
+	animation: vbtn 1s 4.5s forwards;
+}
+
+@keyframes vbtn{
+	0%{
+		opacity: 0;
+		transform: translateY(100px);
+	}
+	100%{
+		opacity: 1;
+		transform: translateY(0px);
+	}
+}
+
+/*------ Right Top Btn ------*/
+.rightBtn{
+	display: block;
+	width: 83px;
+	height: 95px;
+	position: absolute;
+	right: 605px;
+	top: 126px;
+	background-color: #fff;
+	border-radius: 50%;
+	z-index: 5;
+	opacity: 0;
+
+	animation: sel 2s 5.5s forwards;
+}
+
+@keyframes sel{
+	0%{
+		opacity: 0;
+		right: 605px;
+		top: 126px;
+		transform: scale(1, 1);
+		box-shadow: 0 0 10px 5px rgba(0,0,0,0);
+	}
+	20%,70%{
+		opacity: 1;
+		right: 605px;
+		top: 126px;
+		transform: scale(1, 1);
+		box-shadow: 0 0 10px 5px rgba(0,0,0,0);
+	}
+	90%{
+		opacity: 1;
+		right: 605px;
+		top: 126px;
+		transform: scale(0.8, 0.7);
+		box-shadow: 0 0 10px 5px rgba(0,0,0,0);
+	}
+	100%{
+		opacity: 1;
+		right: 50px;
+		top: 50px;
+		transform: scale(0.8, 0.7);
+		box-shadow: 0 0 10px 5px rgba(0,0,0,.1);
+	}
+}
+
+.rightBtn b{
+	display: block;
+	width: 20px;
+	height: 2px;
+	background-color: #0023ff;
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 0;
+	bottom: 0;
+	margin: auto;
+	opacity: 0;
+	transition: all .5s;
+
+	animation: selb .5s 7.5s forwards;
+}
+
+@keyframes selb{
+	0%{
+		opacity: 0;
+	}
+	100%{
+		opacity: 1;
+	}
+}
+
+.rightBtn b:nth-child(1){
+	transform: translateY(-4px);
+}
+.rightBtn b:nth-child(3){
+	transform: translateY(4px);
+}
+
+.rightBtn:hover b:nth-child(2){
+	background-color: #fff;
+}
+.rightBtn:hover b:nth-child(1){
+	transform: translateY(0) rotate(45deg);
+}
+.rightBtn:hover b:nth-child(3){
+	transform: translateY(0) rotate(-45deg);
+}
+
+
+
+

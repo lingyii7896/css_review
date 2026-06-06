@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./reset.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- 
+        logo:
+        http://ciroesposito.com/rwd/rwd.png
+
+        banner:
+        http://ciroesposito.com/rwd/image.png
+     -->
+    <header>
+      <div class="wrapper">
+        <div id="logo">
+          <img src="http://ciroesposito.com/rwd/rwd.png" />
+        </div>
+        <b></b>
+        <nav>
+          <ul class="nav-list">
+            <li><a href="https://google.com" class="active">Home</a></li>
+            <li><a href="#">Cos'è RWD</a></li>
+            <li><a href="#">Workshop</a></li>
+            <li><a href="#">Partecipa</a></li>
+          </ul>
+          <a class="nav-bg" href="#"></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="wrapper">
+        <section class="immagine">
+          <picture>
+            <img src="http://ciroesposito.com/rwd/image.png" />
+          </picture>
+        </section>
+
+        <ul class="context">
+          <li class="text">
+            <h1>Cos'è RWD</h1>
+            <p>
+              Nato da un’intuizione di
+              <a href="#">Ethan Marcotte</a>
+              , il
+              <a href="#">Responsive Web Design</a>
+              è un approccio nuovo e diverso alla creazione e progettazione di
+              pagine web, orientato al multi-device.
+            </p>
+          </li>
+
+          <li class="text">
+            <h1>Workshop</h1>
+            <p>
+              Il 31 Maggio presso il co-working
+              <a href="#">The Collective</a>
+              di Verona parleremo del passato, del presente e del futuro del Web
+              Design, di workflow e realizzeremo pagine web responsive
+            </p>
+          </li>
+
+          <li class="text">
+            <h1>Partecipa</h1>
+            <p>
+              Sulla
+              <a href="#">pagina evento del Workshop</a>
+              è possibile trovare tutte le informazioni sul programma della
+              giornata, su come parteciapre e una presentazione del docente.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrapper">
+        <p>
+          <span class="mobile">RWD</span>
+          <span class="desktop">Responsive Web Design</span> |
+          <a href="#">The Collective</a> -
+          <a href="#">Evento su Eventbrite</a>
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const navBtn = document.querySelector("header .wrapper > b");
+      const nav = document.querySelector("header nav");
+
+      let navController = false;
+
+      navBtn.addEventListener("click", function () {
+        // this.classList.toggle('navbtn--turn_on')
+        // nav.classList.toggle('nav--turn_on')
+
+        navController = !navController;
+
+        if (navController) {
+          this.classList.add("navbtn--turn_on");
+          nav.classList.add("nav--turn_on");
+        } else {
+          this.classList.remove("navbtn--turn_on");
+          nav.classList.remove("nav--turn_on");
+        }
+      });
+
+      document.addEventListener("click", function (e) {
+
+        if (!navController) return false
+        //console.log("e", e, e.target.className);
+
+        if (`${e.target.className}`.includes("nav-list")) return false;
+        if (e.target === navBtn) return false;
+
+        navController = false
+        navBtn.classList.remove('navbtn--turn_on')
+        nav.classList.remove('nav--turn_on')
+      });
+    </script>
+  </body>
+</html>

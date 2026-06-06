@@ -1,0 +1,264 @@
+body {
+    background-color: #eee;
+}
+header {
+    width: 100%;
+}
+header div {
+    height: 34px;
+    width: 100%;
+    background-color: #ee4d2d;
+}
+header div + div {
+    height: 85px;
+    width: 100%;
+    background-image: linear-gradient(to bottom, #ee4d2d, #ff7337);
+}
+
+
+main {
+    width: 1200px;
+    margin: 0 auto;
+    /* outline: 1px solid #ccc; */
+}
+
+.banner {
+    margin-top: 30px;
+    width: 100%;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+}
+
+
+.brands {
+    margin-top: 30px;
+    width: 100%;
+    background-color: #fff;
+}
+
+.brands_title {
+    box-sizing: border-box;
+    padding: 0px 5px 10px;
+    width: 100%;
+    height: 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brands_title > b, .brands_title > a  {
+    color: #ee4d2d;
+    text-decoration: none;
+}
+
+.brands_logos {
+    width: 100%;
+    height: 226px;
+
+    background-color: #fff;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+}
+
+.brands_logos li {
+    /* flex-basis: calc(100% / 6); */
+    width: calc(100% / 6);
+    height: 50%;
+    /* outline: 1px solid #ccc; */
+}
+
+.brands_logos li > a {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-top: 1px solid transparent;
+
+    background-position: center;
+    background-size: auto 95%;
+    background-repeat: no-repeat;
+
+}
+.brands_logos li > a:hover {
+    /* background-color: #eee; */
+    /* filter: grayscale(50%); */
+    background-size: auto 110%;
+}
+
+.brands_logos li a {
+    background-image: url(https://cf.shopee.tw/file/ec70a4aa6eaa75110f2024cef90bd3f0);
+} 
+
+.brands_logos li:first-child > a {
+    background-image: url(https://cf.shopee.tw/file/ec70a4aa6eaa75110f2024cef90bd3f0);
+}
+.brands_logos li:nth-child(2n) > a {
+    background-image: url(https://cf.shopee.tw/file/b664729a4c44be4864a341264bebc9ba);
+}
+.brands_logos li:nth-child(3n) > a {
+    background-image: url(https://cf.shopee.tw/file/4c3506cca79d72a9cc25566fcc665379);
+}
+.brands_logos li:nth-child(4n) > a {
+    background-image: url(https://cf.shopee.tw/file/de2ffdad2b0c37aadfe5bbd6d9c3a458);
+}
+
+.specials {
+    background-color: #fff;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 20px;
+}
+
+.specials > p {
+    color: gray;
+    padding-bottom: 20px;
+}
+
+.specials ul {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.specials li {
+    flex-basis: 0;
+    flex-grow: 1;
+
+    margin: 0 4px;
+
+    box-sizing: border-box;
+    height: 228px;
+    border: 1px solid #ddd;
+
+    background-size: 90% auto;
+    background-position: center top;
+    background-repeat: no-repeat;
+}
+
+.specials a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+.specials a > p {
+    padding: 15px;
+    color: black;
+}
+
+.specials ul li {
+    background-image: url(https://cf.shopee.tw/file/https%3A%2F%2Fcf.shopee.tw%2Ffile%2Fce7239b84af9007cfe936210519ae512);
+}
+.specials ul li:nth-child(2n) {
+    background-image: url(https://cf.shopee.tw/file/https%3A%2F%2Fcf.shopee.tw%2Ffile%2Fefd49d9567211431afe120a1fda1243a);
+}
+.specials ul li:nth-child(3n) {
+    background-image: url(https://cf.shopee.tw/file/https%3A%2F%2Fcf.shopee.tw%2Ffile%2F13ea4325320d7e424169e89a0c5815ee);
+}
+
+.fresh {
+    margin-top: 20px;
+}
+.fresh ul li {
+    background-image: url(https://cf.shopee.tw/file/https%3A%2F%2Fcf.shopee.tw%2Ffile%2F6ea709c52bdba83c33acef1df9333f3a);
+}
+.fresh ul li:nth-child(2n) {
+    background-image: url(https://cf.shopee.tw/file/https%3A%2F%2Fcf.shopee.tw%2Ffile%2Fbdd4423848109a82569f353f4f87fa71);
+}
+.fresh ul li:nth-child(3n) {
+    background-image: url(https://cf.shopee.tw/file/https%3A%2F%2Fcf.shopee.tw%2Ffile%2Fbdd4423848109a82569f353f4f87fa71);
+}
+
+.cards {
+    margin-top: 30px;
+    margin-bottom: 50px;
+    width: 100%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.cards_aside {
+    width: 190px;
+    flex-shrink: 0;
+    flex-grow: 0;
+    margin-right: 20px;
+
+    outline: 1px solid #ddd;
+}
+.cards_main {
+    flex-basis: auto;
+    flex-grow: 1;
+    outline: 1px solid #ddd;
+
+    min-height: 30vh;
+}
+
+.cards_bar {
+    width: 100%;
+    height: 60px;
+    background-color: #ccc;
+    margin-bottom: 8px;
+}
+
+.cards_group {
+    outline: 1px solid #ccc;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+
+.cards_group li {
+    width: calc((100% - 50px) / 5);
+    margin: 5px;
+
+    height: 318px;
+    /* outline: 1px solid orange; */
+
+    background-color: #fff;
+}
+
+.cards_group li a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    color: black;
+}
+
+.cards_group li picture {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #ccc;
+}
+
+.cards_group li img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cards_group li h3 {
+    margin: 5px 0;
+    font-size: 12px;
+    font-weight: bold;
+}

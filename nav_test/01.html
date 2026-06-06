@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+        main {
+            width: 95%;
+            height: 95vh;
+            background-color: #ddd;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+
+            margin: auto;
+
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+        }
+
+        ul {
+            list-style: none;
+
+            
+            background-color: darkslategray;
+            width: 100%;
+
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+
+            height: 80px;
+        }
+
+        li {
+            color: #fff;
+            flex-grow: 1;
+            text-align: center;
+            border: 1px solid #fff;
+            line-height: 80px;
+        }
+        li:first-child {
+            flex-grow: 2;
+        }
+
+        li > ul {
+            display: block;
+            height: calc(80px * 5);
+            display: none;
+        }
+        
+        li:hover > ul {
+            display: block;
+        }
+        li:hover {
+            background-color: #333;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <ul>
+            <li>導覽列 1
+                <ul>
+                    <li>子導覽 1</li>
+                    <li>子導覽 2</li>
+                    <li>子導覽 3</li>
+                    <li>子導覽 4</li>
+                    <li>子導覽 5</li>
+                </ul>
+            </li>
+            <li>導覽列 2</li>
+            <li>導覽列 3</li>
+            <li>導覽列 4</li>
+            <li>導覽列 5</li>
+            <li>導覽列 6</li>
+        </ul>
+    </main>
+</body>
+</html>

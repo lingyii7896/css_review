@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>assignment3</title>
+</head>
+	
+<body>
+    <h1>assignment3</h1>
+
+
+	<script>
+    var DateDiff = function (sDate1, sDate2) {
+      var x = new Date(sDate1);
+      var y = new Date(sDate2);
+      var a = parseInt(Math.abs(x.getTime() - y.getTime()) /86400000   );
+      return a;
+
+  };
+
+    console.log("差" + DateDiff("2019/12/31", "2020/01/02") + "天。"); // 差2天。
+
+
+
+	</script>
+</body>
+</html>

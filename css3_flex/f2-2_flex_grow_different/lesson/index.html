@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>CSS3 Flexbox</title>
+    <link href="https://fonts.googleapis.com/css?family=Squada+One" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Jaldi" rel="stylesheet">
+    <link rel="stylesheet" href="./reset.css" />
+	<style>
+		body {
+			background-color: #e3e3e3;
+		}
+		h1, h2, ul {
+			margin: 0 auto;
+			text-align: center;
+		}
+		h1 {
+			font-size: 85px;
+			font-weight: 500;
+			margin-top: 100px;
+			font-family: "Squada One", cursive;
+		}
+		h2 {
+			font-size: 25px;
+			font-weight: 300;
+			letter-spacing: 5px;
+			font-family: "Jaldi";
+			text-transform: uppercase;
+			color: gray;
+			padding: 20px 0;
+		}
+		ul {
+			width: 1200px;
+			height: 500px;
+			margin-top: 60px;
+			outline: 5px solid #fff;
+
+			display: flex;
+			justify-content: center;
+			
+		}
+		li {
+			flex-grow: 1;
+			background-image: url(./item1_bg.jpg);
+			background-repeat: no-repeat;
+			background-size: cover;
+			background-position: center;
+			transition: all 0.5s ease;
+		}
+
+		.item1 {
+			flex-grow: 3;
+		}
+
+		.item2 {
+			background-image: url(./item2_bg.jpg);
+		}
+
+		.item3 {
+			flex-grow: 2;
+			background-image: url(./item3_bg.jpg);
+		}
+
+		li:hover {
+			flex-grow: 5;
+			filter: grayscale(0.7);
+		}
+	</style>
+  </head>
+  <body>
+    <h1>JAPANESE</h1>
+    <h2>Best PrestaShop Template Ever!</h2>
+
+    <ul>
+      <li class="item1"></li>
+      <li class="item2"></li>
+      <li class="item3"></li>
+    </ul>
+  </body>
+</html>

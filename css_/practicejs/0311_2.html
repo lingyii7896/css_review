@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <title>test</title>
+    <style>
+      .range_01{
+        border: 1px solid red;
+      }
+
+    </style>
+
+  </head>
+
+
+  <body>
+    <button value="button" id="btn_01">按鈕(remove)</button>
+
+    <div class="range_01">
+      <p>這是原來的段落1</p>
+      <p id="para">這是原來的段落2</p>
+      <p>這是原來的段落3</p>
+
+    </div>
+
+    <script>
+      var x = document.getElementById("btn_01");
+      var y = document.getElementById("para");
+      var z = document.getElementsByClassName("range_01")[0];
+      var s = z.innerHTML;
+
+      x.addEventListener("click", function(){
+        alert("bbb");
+       
+        s.removeChild(z);
+
+      });
+
+    </script>
+  </body>
+</html>

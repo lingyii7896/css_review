@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>rwd2</title>
+    <style>
+        *{
+  box-sizing: border-box;
+}
+body{
+  margin: 0;
+  padding: 10px;
+}
+header.header{
+  background-color: #ddd;
+  width: 720px;
+  margin: 0 auto 10px auto;
+  border: 1px solid #999;
+}
+
+div.main_content{
+  width: 720px;
+  margin: 0 auto;
+  font-size: 0;
+}
+aside.aside{
+  background-color: #ddd;
+  width: 200px;
+  display: inline-block;
+  vertical-align: top;
+  font-size: 1rem;
+  margin-right: 10px;
+  border: 1px solid #999;
+}
+main.main{
+  background-color: #ddd;
+  width: calc(100% - 200px - 10px);
+  display: inline-block;
+  vertical-align: top;
+  font-size: 1rem;
+  border: 1px solid #999;
+}
+
+footer.footer{
+  background-color: #ddd;
+  width: 720px;
+  margin: 10px auto 0 auto;
+  border: 1px solid #999;
+}
+img{ 
+   max-width: 100%;
+
+       } 
+
+@media screen and (max-width: 575px) {
+div.main_content{
+    width: 100%;
+        }
+ aside.aside{
+    display: block;
+    width: 100%;
+    margin-bottom:10px;
+
+  }
+  main.main{
+    width: 100%;
+  }
+  header.header{
+    width: 100%;
+  }
+  footer.footer{
+      width: 100%;
+  }
+}
+@media screen and (min-width: 576px) and (max-width: 767px){
+  header.header{
+    width: 540px;
+  }
+  footer.footer{
+      width: 540px;
+  }
+div.main_content{
+    width: 540px;
+       }
+}
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        header 區域
+      </header>
+      
+      <div class="main_content">
+        <aside class="aside">
+          <h1>側邊欄區域</h1>
+          <ul>
+            <li>列表1</li>
+            <li>列表2</li>
+          </ul>
+        </aside>
+        <main class="main">
+          <h1>主內容標題</h1>
+          <p>內容段落</p>
+          <p>內容段落</p>
+          <p>內容段落</p>
+          <img src="https://picsum.photos/id/0/400/200">
+          <p>內容段落</p>
+          <p>內容段落</p>
+          <p>內容段落</p>
+        </main>
+      </div>
+      
+      <footer class="footer">
+        footer 區域
+      </footer>
+</body>
+</html>

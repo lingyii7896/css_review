@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            padding: 15px;
+        }
+        section:not(.div_wrapper) {
+            outline: 1px solid orange;
+            height: 300px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        div {
+            height: 150px;
+            aspect-ratio: 1/1;
+        }
+
+        .div_wrapper {
+            height: 150px;
+            aspect-ratio: 1/1;
+            /* outline: 1px solid #ccc; */
+        }
+
+        .trans div {
+            background-color: dodgerblue;
+            transition: transform 0.5s ease;
+        }
+        .anim div {
+            background-color: green;
+        }
+
+        .div_wrapper:hover {
+            & div {
+                background-color: orange;
+                transform: translateX(600px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="trans">
+            <section class="div_wrapper">
+                <div></div>
+            </section>
+        </section>
+        <section class="anim">
+            <div></div>
+        </section>
+    </main>
+</body>
+</html>

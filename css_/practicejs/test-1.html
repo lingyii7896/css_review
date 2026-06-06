@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <title>test0203_1</title>
+
+    <style>
+        span{
+            display: inline-block;
+            background-color:#cccc;
+            border: 1px solid gray;
+            width: 100px;
+            height: 30px;;
+            color: white;
+            text-align: center;
+        }
+    </style>
+
+  </head>
+  <body>
+      
+    <form action="#" method="#">
+        <input type="text" id="item1" placeholder="單價">
+        <input type="text" id="item2" placeholder="數量">
+        <button type="button" id="btn">按鈕</button>
+    </form>
+
+    <br>
+    <p>result:<span id="result"></span></p>
+
+
+    
+    <script>
+        //alert("aaa")
+    document.addEventListener("DOMContentLoaded", function(){
+        
+        var btn_el = document.getElementById("btn");
+        console.log(btn_el);
+    
+        btn_el.addEventListener("click", function(){
+            alert("點擊");
+
+            var price_el = document.getElementById("item1");
+            var count_el = document.getElementById("item2");
+            console.log( price_el.value );
+            console.log( count_el.value );
+
+            var answer_el = document.getElementById("result");
+            answer_el.innerHTML = (parseInt(price_el.value) * parseInt(count_el.value));
+            console.log( answer_el );
+
+        })
+    
+    })
+    </script> 
+  </body>
+</html>

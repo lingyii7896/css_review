@@ -1,0 +1,109 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CSS3 Flexbox 進階排版班</title>
+    <!-- <link href="style.css" rel="stylesheet" type="text/css"> -->
+    <link rel="stylesheet" href="./reset.css">
+    <style>
+        body {
+            background-color: #ddd;
+        }
+        .wrapper {
+            width: 1200px;
+            margin: 60px auto;
+            background-color: #fff;
+        }
+        h1 {
+            font-size: 38px;
+            text-align: center;
+            font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+            height: 100px;
+            line-height: 100px;
+            background-color: brown;
+            color: #fff;
+            font-weight: 200;
+        }
+        .wrapper > img {
+            /* outline: 5px solid orange; */
+            /* vertical-align: bottom; */
+            display: block;
+        }
+        /* ul {
+            outline: 1px solid orange;
+            width: calc(50% - 2px);
+            display: inline-flex;
+            display: inline-block;
+            display: flex;
+            display: inline-flex;
+        }
+        li {
+            outline: 1px solid deeppink;
+            width: 150px;
+            text-align: center;
+        }
+        li span {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            line-height: 1.5;
+        } */
+        ul {
+            outline: 1px solid orange;
+        }
+        /* li {
+            outline: 1px solid deeppink;
+        } */
+
+        div {
+            display: flex;
+        }
+
+        ul {
+            width: 50%;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        li {
+            text-align: center;
+            margin: 0 10px;
+            /* background-color: lightpink; */
+        }
+        li img {
+            display: block;
+        }
+        li span {
+            font-size: 30px;
+            line-height: 2;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+<section class="wrapper">
+
+    <img src="pic.jpg" alt="">
+    <h1>Mobile APP Design</h1>
+    
+    <div>
+        <ul>
+            <li><img src="pic01.png" alt=""><span>Google+</span></li>
+            <li><img src="pic02.png" alt=""><span>Skype</span></li>
+            <li><img src="pic03.png" alt=""><span>Android</span></li>
+        </ul>
+        
+        <ul>
+            <li><img src="pic04.png" alt=""><span>twitter</span></li>
+            <li><img src="pic05.png" alt=""><span>Yahoo!</span></li>
+            <li><img src="pic06.png" alt=""><span>Youtube</span></li>
+        </ul>
+    </div>
+    
+</section>
+
+</body>
+</html>

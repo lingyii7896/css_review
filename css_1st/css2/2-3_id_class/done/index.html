@@ -1,0 +1,80 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link href="style.css" rel="stylesheet" type="text/css" />
+<title>css id & class & descendant</title>
+<style>
+  /* #out {
+    outline: 3px solid dodgerblue;
+  } */
+  /* #out .title {
+    color: blue;
+  } */
+
+  /* div div:first-child h2 {
+    color: orange;
+  }
+  .banner1 h2 {
+    color: blue !important;
+  }
+  #banner1 h2 {
+    color: red;
+  } */
+  p a.xxx {
+    color: green;
+  }
+  a.xxx {
+    color: pink;
+  }
+  .xxx {
+    color: blue;
+  }
+  p a {
+    color: red;
+  }
+  a {
+    color: yellow;
+  }
+  div.banner1 a.xxx {
+    color: gray;
+  }
+</style>
+</head>
+<body>
+
+    <div id="out">
+      
+      <div class="banner1" id="banner1" >
+        <h2 class="title"
+        >Photoshop</h2>
+        <p>影像編輯和構圖。
+          <a href="#" class="xxx">link</a></p>
+      </div>
+
+      <div class="banner2">
+        <h2 class="title">Illustrator</h2>
+        <p>向量圖形和插圖。</p>
+      </div>
+
+      <div class="banner3">
+        <h2 class="title">Dreamweaver</h2>
+        <p>設計及開發現代化的互動式網站。</p>
+      </div>
+
+    </div>
+
+    <script>
+      let out = document.getElementById('out')
+      const banner1 = document.getElementById('banner1')
+
+      // out.addEventListener('click', function() {
+      //   alert('this is outer block')
+      // })
+
+      // banner1.addEventListener('mouseenter', function() {
+      //   alert('this is banner')
+      // })
+    </script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+		<style> 
+			p {
+				margin: 20px;
+				/* color: var(--my-color); */
+			}
+			article {
+				width: 90%;
+				margin: 30px auto;
+				outline: 1px solid #ccc;
+			}
+			article p {
+				/* color: var(--x); */
+				font-size: var(--sm-size);
+				/* transform: rotate(var(--chg-deg)); */
+				transition: var(--my-trans);
+			}
+			article p:hover {
+				transform: rotate(var(--chg-deg));
+			}
+			body {
+				background-color: lightgoldenrodyellow;
+			}
+			:root {
+				/* --my-color: deepskyblue; */
+				--x: pink;
+				--sm-size: 20px;
+				--chg-deg: 45deg;
+				--my-trans: all 1s ease 1s;
+			}
+			article {
+				--new-col: rgb(29, 111, 82);
+			}
+			/* article p {
+				color: var(--new-col);
+			} */
+			p {
+				/* color: var(--new-p-color); */
+				--my-blue: deepskyblue;
+				color: var(--my-blue);
+			}
+			p:hover {
+				--my-blue: darkblue;
+			}
+		</style>
+  </head>
+  <body>
+    <p >
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo ad quis
+      quidem rerum tempora consequuntur beatae tenetur qui, unde itaque dolorem
+      aperiam sint saepe magni, non et labore, voluptas fuga?
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo ad quis
+      quidem rerum tempora consequuntur beatae tenetur qui, unde itaque dolorem
+      aperiam sint saepe magni, non et labore, voluptas fuga?
+    </p>
+
+    <article>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo ad quis
+        quidem rerum tempora consequuntur beatae tenetur qui, unde itaque
+        dolorem aperiam sint saepe magni, non et labore, voluptas fuga?
+      </p>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo ad quis
+        quidem rerum tempora consequuntur beatae tenetur qui, unde itaque
+        dolorem aperiam sint saepe magni, non et labore, voluptas fuga?
+      </p>
+    </article>
+  </body>
+</html>

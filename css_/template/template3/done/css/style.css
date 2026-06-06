@@ -1,0 +1,223 @@
+@import url('reset.css');
+
+body{
+	font-family: Arial;
+	line-height: 1.6;
+	font-size: 15px;
+}
+
+/*--------- 頂端長條 ---------*/
+.top{
+	background-color: #232b38;
+	height: 50px;
+}
+
+.topMain{
+	width: 1170px;
+	height: 50px;
+	margin: 0 auto;
+}
+
+.list-media{
+	float: left;
+	margin-top: 12px;
+}
+
+.list-media li{
+	float: left;
+	margin-right: 10px;
+}
+
+.list-media a{
+	background-image: url(../img/icon_sprite.png);
+	display: block;
+	width: 24px;
+	height: 24px;
+	text-indent: -9999px;
+}
+
+.list-media_fb{ background-position: 0 0; }
+.list-media_tw{ background-position: 0 -24px; }
+.list-media_go{ background-position: 0 -48px; }
+.list-media_ig{ background-position: 0 -72px; }
+.list-media_sc{ background-position: 0 -96px; }
+
+.list-media_fb:hover{ background-position: -24px 0; }
+.list-media_tw:hover{ background-position: -24px -24px; }
+.list-media_go:hover{ background-position: -24px -48px; }
+.list-media_ig:hover{ background-position: -24px -72px; }
+.list-media_sc:hover{ background-position: -24px -96px; }
+
+.list-tools{
+	float: right;
+	margin-top: 12px;
+}
+
+.list-tools li{
+	float: left;
+	margin-left: 20px;
+}
+
+.list-tools a{
+	color: white;
+	text-decoration: none;
+	font-size: 12px;
+}
+
+/*--------- Logo 天 ---------*/
+.header{
+	height: 100px;
+	border-bottom: 1px solid #ccc;
+	padding-top: 20px;
+	box-sizing: border-box;
+}
+
+.header a{
+	display: block;
+	width: 184px;
+	height: 56px;
+	margin: 0 auto;
+}
+
+.header img{}
+
+/*--------- 主選單 ---------*/
+.nav{
+	height: 50px;
+	border-bottom: 1px solid #ccc;
+}
+
+.nav ul{
+	width: 1170px;
+	margin: 0 auto;
+	text-align: center;
+}
+
+.nav li{
+	display: inline-block;
+}
+
+.nav a{
+	display: block;
+	color: #333;
+	padding: 0 20px;
+	line-height: 50px;
+	text-decoration: none;
+}
+
+.nav a:hover{
+	background-color: #eebf00;
+	color: white;
+}
+
+/*--------- 主視覺 ---------*/
+.kv{
+	background-image: url(../img/kv_bg.png);
+	height: 600px;
+}
+
+.kvMain{
+	width: 1170px;
+	height: 600px;
+	margin: 0 auto;
+}
+
+.kvMain-pic{
+	float: right;
+}
+
+.kvMain-text{
+	width: 650px;
+	float: left;
+	padding-top: 150px;
+}
+
+.kvMain-text h2{
+	font-size: 24px;
+}
+
+.kvMain-text h1{
+	font-size: 40px;
+	font-weight: bold;
+	color: #232b38;
+}
+
+.kvMain-text span{
+	color: #eebf00;
+}
+
+.kvMain-text p{
+	margin-bottom: 30px;
+}
+
+.kvMain-text a{
+	display: block;
+	width: 150px;
+	line-height: 50px;
+	background-color: #232b38;
+	color: white;
+	text-decoration: none;
+	text-align: center;
+}
+
+.kvMain-text a:hover{
+	background-color: #eebf00;
+}
+
+/*--------- 關於我們 ---------*/
+.about{}
+
+.aboutMain{
+	width: 1170px;
+	padding: 50px 0;
+	margin: 0 auto;
+	overflow: hidden;
+}
+
+.aboutMain h1{
+	font-size: 34px;
+	text-align: center;
+	font-weight: bold;
+	color: #232b38;
+}
+
+.aboutMain-titleLine{
+	display: block;
+	margin: 0 auto;
+	margin-bottom: 50px;
+}
+
+.aboutMain-pic{
+	float: left;
+}
+
+.aboutMain-text{
+	float: right;
+	width: 600px;
+}
+
+.aboutMain-text h2{
+	font-size: 22px;
+	color: #232b38;
+	font-weight: bold;
+	margin-bottom: 20px;
+}
+
+.aboutMain-text p{
+	margin-bottom: 20px;
+}
+
+.aboutMain-text a{
+	display: block;
+	width: 150px;
+	line-height: 50px;
+	background-color: #232b38;
+	color: white;
+	text-align: center;
+	text-decoration: none;
+}
+
+.aboutMain-text a:hover{
+	background-color: #eebf00;
+}
+

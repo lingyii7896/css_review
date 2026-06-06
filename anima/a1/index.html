@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../reset.css">
+    <title>Basic intro</title>
+    <style>
+        /* div.anima {
+            width: 80px;
+            height: 80px;
+            background-color: orange;
+
+            position: absolute;
+            top: 30px;
+            left: 30px;
+
+
+            animation-name: moveDiv;
+            animation-duration: 6s;
+
+            animation-timing-function: ease-out;
+        } */
+
+        @keyframes moveDiv {
+            from {
+                left: 30px;  /* if 0 px? */
+            }
+            to {
+                left: 600px;
+            }
+        }
+
+        section {
+            outline: 1px solid #ccc;
+
+            width: 80px;
+            height: 80px;
+            margin: 50px 30px;
+        }
+
+        section .trans {
+            width: 80px;
+            height: 80px;
+            background-color: dodgerblue;
+
+            transition: all 3s ease 3s;
+        }
+
+        section:hover .trans {
+            transform: translateX(600px);
+        }
+        section:active .trans {
+            background-color: darkslateblue;
+        }
+
+        .anima {
+            width: 80px;
+            height: 80px;
+
+            position: absolute;
+            top: 600px;
+            left: 30px;
+
+            background-color: deeppink;
+            animation: sroll_block 3s linear 0.5s;
+        }
+
+        @keyframes sroll_block {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(600px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="anima"></div>
+    <section>
+        <div class="trans"></div>
+    </section>
+</body>
+</html>

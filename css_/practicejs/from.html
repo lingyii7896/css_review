@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>form</title>
+	<style>
+		* {
+		box-sizing: border-box;
+		}
+		input.card{
+		width: 42px;
+		}
+		.-error{
+		border: 1px solid red;
+		}
+	</style>
+</head>
+
+
+<body>
+		<form action="" method="" id="the_form">
+
+		<div class="group">
+		  <label>帳號：</label>
+		  <input type="text" id="account" name="username">
+		</div>
+	  
+		<div class="group">
+		  <label>email：</label>
+		  <input type="email" id="email">
+		</div>
+	  
+		<div class="group">
+		  <label>信用卡卡號：</label>
+		  <input type="text" class="card" maxlength="4">
+		  <input type="text" class="card" maxlength="4">
+		  <input type="text" class="card" maxlength="4">
+		  <input type="text" class="card" maxlength="4">
+		</div>
+	  
+		<div class="group">
+		  <label>商品數量：</label>
+		  <input type="range" min="1" max="10" value="5" class="product_count">
+		  <span class="num" data-default="5">5</span>
+		</div>
+	  
+		<div class="group">
+		  <button type="reset">清空</button>
+		  <button type="submit">資料送出</button>
+		</div>
+	  
+	  </form>
+			<!-- 介面調整：
+			信用卡介面：keydown、keyup、focus
+			商品數量的介面：mousemove、reset 事件
+			
+			資料送出時(submit)，資料驗證：
+			帳號必填
+			email：符合格式
+			信用卡卡號：符合格式 -->
+<script src="./venders/is_min.js"></script>
+<script>
+	document.addEventListener("DOMContentLoaded", function(){
+	//console.log("gogo");
+		var card_num = document.getElementsByClassName("card");
+		console.log (card_num);
+		for(let i=0;i<card_num.length;i++){
+		//console.log(i);
+		card_num[i].addEventListener("keydown", function(e){
+			/*console.log(e.target.value);
+			console.log(e.which);
+			e.preventDefault();*/ //
+			if(e.which >=48 && e.which <=57 || e.which == 8){
+				//console.log(e.target.value);
+				if(e.target.value.length == 0 && e.which==8){
+					//console.log("aaa");
+					let dv_v = this.previousElementSibling;
+					dv_v.focus();
+				}
+			}else{
+				//console.log(e.target.value);
+				e.preventDefault();
+			};
+		});
+
+		card_num[i].addEventListener("keyup", function(e){
+			console.log(e.target.value);
+			//e.target.value=999;
+			let v = (e.target.value).replace(/\D/g,"");
+			e.target.value = v;
+
+			console.log(v.length);
+			if(v.length == 4){
+				let v_vb = this.nextElementSibling;
+				//console.log(v_v);
+				if(v_vb != null){
+					v_vb.focus();
+				}
+				
+			}	
+		});
+		}
+
+
+		let product_count_el = document.getElementsByClassName("product_count")[0];
+		//console.log(product_count_el);
+		let num_el = document.getElementsByClassName("num")[0];
+		product_count_el.addEventListener("mousemove" , function(){
+			console.log(this.value);
+			num_el.innerHTML = this.value;
+		});
+
+		let the_form_el = document.getElementById("the_form");
+		the_form_el.addEventListener("reset", function(){
+			//console.log("bbb");
+			num_el.innerHTML = num_el.getAttribute("data-default");
+		});
+
+		the_form_el.addEventListener("submit", function(e){
+			console.log("ccc");
+
+			let account_el = document.getElementById("account");
+			let email_el = document.getElementById("email");
+
+			// let card_str ="";
+			// let cards = document.getElementsByClassName("card");
+			// for(let i = 0; i<cards.length; i++){
+			// 	card_str += card[i].value;
+			// }
+			
+
+			let send_data = true;
+
+			if(account_el.value ==""){
+				send_data = false;
+				account.classList.add('-error');
+			}else{
+				account.classList.remove('-error');
+			}
+
+			if(is.email(email_el.value)){
+				email_el.classList.remove("-error");
+			}else{
+				send_data = false;
+				email_el.classList.add("-error");
+			}
+
+			if(is.creditCard(card_str)){
+				alart("通過");
+				card[i].classList.remove("-error");
+			}else{
+				alart("不通過");
+				for(let i=0; i<card.length; i++){
+					card[i].classList.add("-error");
+				}
+			}
+
+			if(!send_data){
+				e.preventDefault();
+			}
+			
+		});
+	});
+</script>
+</body>
+</html>

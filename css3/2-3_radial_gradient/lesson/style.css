@@ -1,0 +1,108 @@
+@import url('reset.css');
+
+body{
+	font-family: Verdana;
+}
+
+.wrapper{
+	height: 600px;
+	padding-top: 50px;
+	overflow: hidden;
+}
+
+.main-top{
+	width: 1200px;
+	overflow: hidden;
+	margin: 0 auto;
+	padding-bottom: 20px;
+}
+
+.main-top img{
+	float: left;
+}
+
+.main-top ul{
+	float: right;
+	padding-top: 50px;
+}
+
+.main-top li{
+	float: left;
+	margin-left: 10px;
+}
+
+.main-top li a{
+	display: block;
+	line-height: 30px;
+	padding: 0 20px;
+	color: #333;
+	text-decoration: none;
+	font-size: 13px;
+
+	border: 1px solid #999;
+}
+
+.main-bottom{
+	width: 1200px;
+	overflow: hidden;
+	margin: 0 auto;
+}
+
+.main-bottom > img{
+	float: left;
+}
+
+.main-bottom_right{
+	float: right;
+	padding-top: 50px;
+}
+
+.main-bottom_right ul{
+	overflow: hidden;
+	padding-bottom: 30px;
+}
+
+.main-bottom_right li{
+	width: 200px;
+	height: 200px;
+	float: left;
+	border-radius: 50%;
+	background-color: #e5e5e5;
+	margin-left: 20px;
+	border: 1px solid #ccc;
+	text-align: center;
+	line-height: 250px;
+}
+
+.main-bottom_right li:nth-child(1){}
+
+.main-bottom_right li:nth-child(2){}
+
+.main-bottom_right li:nth-child(3){}
+
+.main-bottom_right h2{
+	font-size: 2em;
+	padding-bottom: 10px;
+	font-weight: bold;
+}
+
+.main-bottom_right p{
+	max-width: 700px;
+	line-height: 1.7;
+}
+
+.gradient-test{
+	height: 300px;
+	background-color: #e5e5e5;
+}
+
+
+/* radial-gradient: (形狀 尺寸(主要半徑[水平]寬/次要半徑[垂直]高) at 位置 / 起始顏色 / 結束顏色); */
+
+/* 圓形只能寫單邊尺寸，雙邊會出錯 */
+/* 陏圓只能寫雙邊尺寸，單邊會出錯 */
+
+
+
+
+

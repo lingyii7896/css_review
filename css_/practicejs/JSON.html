@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>setAttribute</title>
+
+	<style>
+
+		div.outer_block{
+		border: 1px solid lightblue;
+		background-color: orange;
+		padding: 20px;
+		}
+		div.inner_block{
+		border: 1px solid black;
+		background-color: black;
+		color: white;
+		}
+		div.parent_block{
+		border: 1px solid red;
+		background-color: red;
+		padding: 20px;
+		margin-top: 200px;
+		}
+
+	</style>
+
+</head>
+
+<body>
+
+	<div class="parent_block">這是紅色區域
+
+		<div class="outer_block">這是橘色區域
+
+			<div class="inner_block">這是黑色區域</div>
+
+		</div>
+
+	</div>
+
+<script>
+
+		var div_parent_block = document.getElementsByClassName("parent_block")[0];
+		div_parent_block.addEventListener("mouseover", function(e){
+		alert("點擊紅色區域in");
+		});
+		div_parent_block.addEventListener("mouseout", function(e){
+		alert("點擊紅色區域out");
+		});
+
+
+
+		var div_outer_block = document.getElementsByClassName("outer_block")[0];
+		div_outer_block.addEventListener("mouseover", function(e){
+		alert("點擊橘色區域in");
+		e.stopPropagation();
+		});
+		div_outer_block.addEventListener("mouseout", function(e){
+		alert("點擊橘色區域out");
+		e.stopPropagation();
+		});
+
+		var div_inner_block = document.getElementsByClassName("inner_block")[0];
+		div_inner_block.addEventListener("mouseover", function(e){
+		alert("點擊黑色區域in");
+		e.stopPropagation();
+		});
+		div_inner_block.addEventListener("mouseout", function(e){
+		alert("點擊黑色區域out");
+		e.stopPropagation();
+		});
+
+
+		e.stopPropagation();
+</script>
+</body>
+</html>

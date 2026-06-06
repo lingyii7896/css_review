@@ -1,0 +1,57 @@
+@import url("reset.css");
+
+body{
+    background-color: #e5e5e5;
+    font-family: monospace;
+    padding-top: 50px;
+}
+
+
+
+img{
+    display: block;
+    width: 1200px;
+    margin: 0 auto;
+}
+
+
+.sel{
+	 border: 1px solid #ccc;
+	 width: 1200px;
+	 margin: 0 auto;
+	 display: flex; 
+	 line-height: 4;
+}
+
+.sel li{
+	border: 1px solid #ccc;
+	background-image: linear-gradient(0deg, #e5e5e5 0%, #fff 100%);
+	flex-grow: 1;
+	text-align: center;
+}
+
+.sel li a{
+	text-decoration: none;
+	font-family: arial;
+	font-size: 20px;
+	color: gray;
+}
+
+.sel li:hover {
+		background-image: linear-gradient(0deg, #fff 0%, #e5e5e5 100%);
+}
+
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+

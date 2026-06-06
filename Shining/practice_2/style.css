@@ -1,0 +1,148 @@
+@import url('reset.css');
+
+.out{
+	background-image: url(./main_bg.jpg);
+	width: 1800px;
+	height: 1200px;
+	margin: 0 auto;
+
+	position: relative;
+}
+
+.main{
+	width: 700px;
+	height: 600px;
+	/* outline: 1px solid red; */
+	position: absolute;
+	left: 200px;
+	top: 150px;
+}
+
+h1{
+	font-size: 150px;
+	font-family: 'kanit',sans-serif;
+    color: white;
+	position: absolute;
+	left:76px ;
+	top:132px ;
+
+}
+
+h2{
+	font-size: 150px;
+	font-family: 'kanit',sans-serif;
+    color: white;
+	position: absolute;
+	left:22px ;
+	top:241px ;
+}
+
+h3{
+	font-size: 30px;
+    color: white;
+	position: absolute;
+	left:8px ;
+	bottom:174px ;
+
+}
+
+a{
+	text-decoration: none;
+	color: white;
+	background-color: #3954d9;
+	display: block;
+	width: 150px;
+	line-height: 50px;
+	border-radius: 25px;
+    text-align: center;
+
+	position: absolute;
+	left: 173px;
+	bottom:97px;
+	
+	
+}
+
+
+/*------------ Animation ------------*/
+
+
+h1{
+	animation: bigTitleA .8s ease  forwards;
+}
+
+
+@keyframes bigTitleA{
+
+	0%{ 
+		transform: translateX(-800px); 
+	}
+	100%{
+		transform: translateX(0px);
+	}
+	
+}
+
+h2{
+	animation: bigTitleB .8s ease-in forwards;
+
+}
+
+@keyframes bigTitleB{
+
+	0%{ 
+		transform: translateX(-800px); 
+		color: royalblue; 
+		opacity: 0;
+	}
+	50%{ 
+		transform: translateX(-400px); 
+		color: royalblue; 
+		opacity: 0;
+	}
+	100%{
+		transform: translateX(0px); 
+		color: aqua;
+		opacity: 1;
+	}
+	
+}
+
+h3{
+	animation: subTitl .8s ease-out forwards ;
+}
+
+@keyframes subTitl{
+
+	0%{ transform: translateX(-800px); color: white; }
+	100%{transform: translateX(0px); color: red;}
+	
+}
+
+a{
+	animation: btn .8s forwards;
+}
+
+@keyframes btn{
+
+	0%{  opacity: 0; }
+	100%{ opacity: 1;}
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

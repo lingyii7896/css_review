@@ -1,0 +1,88 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>css id & class & descendant</title>
+    <link rel="stylesheet" href="./reset.css">
+    <style>
+      body {
+        background-image: url(./html_bg.png);
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .banner {
+        background-image: url(./main_bg.png);
+        width: 700px;
+        height: 710px;
+        padding: 25px;
+        margin: 50px auto;
+        outline: 8px solid yellow;
+      }
+      .banner div {
+        /* outline: 1px solid darkblue; */
+        width: 700px;
+        height: 199px;
+        margin: 10px 0 30px;
+        padding-top: 1px;
+      }
+      h2 {
+        font-size: 42px;
+        font-weight: bold;
+        margin-top: 40px;
+      }
+      p {
+        font-size: 16px;
+        margin-top: 10px;
+      }
+      .banner1 {
+        background-image: url(./banner1.png);
+      }
+      .banner1 p, .banner1 h2 {
+        margin-left: 30px;
+        color: #f19ec2;
+      }
+      .banner2 {
+        background-image: url(./banner2.png);
+      }
+      .banner2 p, .banner2 h2 {
+        margin-right: 30px;
+        color: green;
+        text-align: right;
+      }
+      .banner3 {
+        background-image: url(./banner3.png);
+      }
+      .banner3 p, .banner3 h2 {
+        color: deepskyblue;
+        text-align: center;
+      }
+
+      h2 {
+        outline: 1px solid orange;
+      }
+
+      .banner2 h2 {
+        outline: 1px solid red;
+      }
+
+    </style>
+  </head>
+
+  <body>
+    <div class="banner" id="out">
+      <div class="banner1">
+        <h2>Photoshop</h2>
+        <p>影像編輯和構圖。</p>
+      </div>
+
+      <div class="banner2">
+        <h2>Illustrator</h2>
+        <p>向量圖形和插圖。</p>
+      </div>
+
+      <div class="banner3">
+        <h2>Dreamweaver</h2>
+        <p>設計及開發現代化的互動式網站。</p>
+      </div>
+    </div>
+  </body>
+</html>

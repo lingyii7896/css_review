@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>0304002</title>
+</head>
+<body>
+	<h1>0304002</h1>
+	<script>
+		// localStorage.colorSetting1 = '第一種方式';
+		// localStorage['colorSetting2'] = '第二種方式';
+		// localStorage.setItem('colorSetting3', '第三種方式');
+
+		var car = {doors:4, brand_name:"toyota"};
+
+		localStorage.setItem("car", JSON.stringify(car));
+
+		// var car_str = localStorage.getItem("car");
+		var car_str = JSON.parse(localStorage.getItem("car"));
+
+	
+		console.log(car_str.doors);
+
+		
+	</script>
+</body>
+</html>

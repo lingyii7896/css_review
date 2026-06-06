@@ -1,0 +1,137 @@
+@import url(./reset.css);
+
+body{
+    background-image: url(./html_bg.png);
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 40px;
+    background-size: cover;
+}
+
+h1{
+    font-size: 40px;
+    width: 25vw;
+    margin: 0 auto;
+}
+
+.wrapper{
+    outline: 1px solid red;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.clock{
+    display: inline-block;
+    background-image: url(./clock.png);
+    width: 600px;
+    height: 600px;
+    outline: 1px solid green;
+    position: relative;
+}
+
+.clock img{
+    position: absolute;
+    left: 49%;
+    bottom: 43%;
+    /* transform-origin: center bottom; */
+}
+
+/* --- 秒針 --- */
+
+.second{
+    /* transform: rotate(0deg); */
+    animation: second 60s steps(60,end) infinite;
+    margin-left: 3px;
+    margin-bottom: 43px;
+    transform-origin: center bottom;
+}
+
+@keyframes second{
+    0%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+/* --- 分針 --- */
+
+/*
+.minute{
+    transform: rotate(0deg);
+    animation: minute 60s steps(60,end) infinite;
+
+
+}
+
+@keyframes minute{
+
+    0%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform:rotata(360deg);
+    }
+}
+*/
+
+.clock .minute{
+    transform: rotate(0deg);
+    /* animation: minute 60s steps(60,end) infinite; */
+    animation: minute 3600s steps(60,end) infinite;
+    transform-origin: center 255px;
+    display: none;
+}
+@keyframes minute{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+/* ====== 走路動畫 ======*/
+
+.walk{
+    outline: 1px solid blue;
+    /* display: inline-block; */
+    width: 282px;
+    height: 377px;
+    /* overflow: hidden; */
+    position: relative;
+    display: block;
+    margin: 10px auto;
+}
+
+.walk::before{
+    content: '';
+    display: block;
+    width: 190px;
+    height: 78px;
+    border-radius: 50%;
+    background-color:rgba(0,0,0,.2) ;
+    position: absolute;
+    left:28px ;
+    bottom: 5px;
+
+}
+
+.walk img{
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation: walks 10s steps(8, start) 1;  
+}
+
+@keyframes walks {
+    0%{
+        left: 0;
+    }
+    100%{
+        left: -2112px;
+    }
+}

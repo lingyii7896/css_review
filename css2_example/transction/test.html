@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./reset.css">
+    <title>Document</title>
+    <style>
+        main {
+            width: 1199px;
+            min-height: 400px;
+            outline: 1px solid #ccc;
+            margin: 30px auto;
+            padding-top: 1px;
+            padding-bottom: 10px;
+        }
+        div {
+            width: 100px;
+            height: 100px;
+            background-color: dodgerblue;
+            margin: 10px;
+            cursor: pointer;
+        }
+        /* --- key points --- */
+        .my_test {
+            transition: background-color 1s ease;
+        }
+        .my_test:hover {
+            background-color: deeppink;
+            transition: background-color 0.3s ease;
+        }
+        .my_test:active {
+            background-color: darkslateblue;
+        }
+
+        .my_ball {
+            transition: border-radius 0.3s ease,  background-color 0.3s ease;
+        }
+        .my_ball:hover {
+            border-radius: 50%;
+            background-color: deeppink;
+            transition: border-radius 0.5s ease 0.5s,  background-color 1.2s ease;
+        }
+
+
+        .my_moving_wrapper {
+            background-color: transparent;
+            position: relative;
+            outline: 1px solid deeppink;
+        }
+        .my_moving_object {
+            background-color: dodgerblue;
+            outline: 1px solid lawngreen;
+            margin: 0;
+            position: absolute;
+            right: 0;
+            transform: rotate(10deg);
+            transition: all 1s ease;
+        }
+        .my_moving_wrapper:hover .my_moving_object {
+            right: -600px;
+            background-color: deeppink;
+            transform: rotate(360deg);
+            transition: all 1s ease;
+        }
+
+        .test a {
+            color: brown;
+            display: inline-block;
+        }
+
+        .test:hover {
+            background-color: lightblue;
+            color: deeppink;
+        }
+        .test:hover a {
+            color: orange;
+            transform: translateX(600px);
+        }
+        a:hover {
+            color: orangered !important;
+        }
+        .my_show {
+            /* display: block; */
+            opacity: 1;
+            transition: all 1s linear;
+        }
+        .my_show:active {
+            /* display: none; */
+            opacity: 0;
+            transition: all 1s linear;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="my_test"></div>
+
+        <hr>
+
+        <div class="my_ball"></div>
+
+        <hr>
+
+        <div class="my_moving_wrapper">
+            <div class="my_moving_object"></div>
+        </div>
+
+        <hr>
+
+        <div class="test">
+            test
+            <a href="#">link</a>
+        </div>
+
+        <hr>
+
+        <div class="my_show">show</div>
+    </main>
+</body>
+</html>

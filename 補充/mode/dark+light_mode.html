@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+    <style>
+        /*  basic setting  */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        *:not(hr, div) {
+            padding: 5px;
+        }
+        body {
+            background-color: #C4E1E1;
+        }
+        a {
+            color: #00AEAE;
+            text-decoration: none;
+        }
+        .mode {
+            text-align: right;
+            height: 50px;
+        }
+        .mode-item {
+            border: 1px solid #00AEAE;
+            background-color: #E8FFF5;
+            border-radius: 50px;
+            margin-left: 5px;
+            width: 135px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .mode-item:hover {
+            color: #F00078;
+            border-color: #F00078;
+        }
+
+        /*  .container setting  */
+        .container {
+            height: calc(100vh - 90px);
+            box-sizing: border-box;
+            border-radius: 5px;
+            padding: 15px;
+        }
+        .container p, .container ul {
+            margin: 10px 0;
+            font-size: 17px;
+            line-height: 1.5;
+            list-style: inside;
+        }
+        .container p {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+        }
+        .container nav {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+        .container a {
+            cursor: pointer;
+            font-size: 22px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 15px;
+        }
+        .container a:hover {
+            color: 	#FF7575;
+        }
+
+
+        /*---  Key Point ~~ !  ---*/
+        /*---  mode setting    ---*/
+        .container {
+            --page-color: 	#336666;                /* varible define */
+            --page-background: 	#C4E1E1;
+
+            background-color: var(--page-background); /* varible using  */
+            color: var(--page-color);
+            
+            transition: all 0.5s ease;
+        }
+        
+        #dark:target .container{
+            --page-color: 	#E8FFF5;                /* varible define */
+            --page-background: #003E3E;
+        }
+
+        #light:target .container{
+            --page-color: 	#336666;                /* varible define */
+            --page-background: 	#E8FFF5;
+        }
+    </style>
+</head>
+<body>
+    <nav class="mode">
+        <a href="#dark" class="mode-item">
+            <span class="material-symbols-outlined">dark_mode</span>
+            Dark mode
+        </a>
+        <a href="#light" class="mode-item">
+            <span class="material-symbols-outlined">light_mode</span>
+            Light mode
+        </a>
+        <a href="#" class="mode-item">
+            <span class="material-symbols-outlined">routine</span>
+            General mode
+        </a>
+    </nav>
+    <hr>
+
+    <div id="light">
+        <div id="dark">
+            <div class="container">
+                <nav>
+                    <a href="#home">
+                        <span class="material-symbols-outlined">home</span>
+                        Home
+                    </a>
+                    <a>
+                        <span class="material-symbols-outlined">qr_code</span>
+                        About
+                    </a>
+                    <a>
+                        <span class="material-symbols-outlined">contact_support</span>
+                        Q&A</a>
+                    <a>
+                        <span class="material-symbols-outlined">menu_book</span>
+                        Products</a>
+                </nav>
+                <hr>
+            
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Itaque dolorem, quae nam sequi unde eius 
+                    vel ad aperiam harum consequatur accusamus debitis nihil molestiae atque alias nostrum. Illo, excepturi! Eveniet.</p>
+            
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Itaque dolorem, quae nam sequi unde eius 
+                    vel ad aperiam harum consequatur accusamus debitis nihil molestiae atque alias nostrum. Illo, excepturi! Eveniet.</p>
+            
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Itaque dolorem, quae nam sequi unde eius 
+                    vel ad aperiam harum consequatur accusamus debitis nihil molestiae atque alias nostrum. Illo, excepturi! Eveniet.</p>
+            
+                <ul>
+                    <li>Lorem ipsum dolor, sit ametepturi ratione quo.</li>
+                    <li>sit ametepturi ratione quo. sit ametepturi rat</li>
+                    <li> nihil molestiae atque alias nostrum. Illo, exceptur tione quo.</li>
+                </ul>
+
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Itaque dolorem, quae nam sequi unde eius 
+                    vel ad aperiam harum consequatur accusamus debitis nihil molestiae atque alias nostrum. Illo, excepturi! Eveniet.</p>
+            </div>
+        </div>
+    </div>
+   
+</body>
+</html>

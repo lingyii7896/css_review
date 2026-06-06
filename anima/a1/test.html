@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            /* padding: 1px; */
+            min-width: 100vw;
+            min-height: 100vh;
+        }
+        * {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+        main {
+            width: 85vw;
+            height: 40vh;
+            outline: 1px solid #fff;
+
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+        .square {
+            width: 300px;
+            height: 300px;
+            background-color: dodgerblue;
+
+            animation: moveSquare 3s 3;
+        }
+        @keyframes moveSquare {
+            0% {
+                transform: translateX(0) rotate(0);
+            }
+            50% {
+                transform: translateX(calc(85vw - 300px)) rotate(720deg);
+            }
+            100% {
+                transform: translateX(0) rotate(0);
+            }
+        }
+
+        .square2 {
+            width: 300px;
+            height: 300px;
+            background-color: dodgerblue;
+            transition: transform 3s ease;
+        }
+
+        .transition_wrapper:hover {
+            outline: 1px solid yellow;
+        }
+        .transition_wrapper:hover .square2 {
+            transform: translateX(calc(85vw - 300px)) rotate(720deg);
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="square"></div>
+    </main>
+    <main class="transition_wrapper">
+        <div class="square2"></div>
+    </main>
+</body>
+</html>

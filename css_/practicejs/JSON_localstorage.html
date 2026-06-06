@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>JSON_localstorage</title>
+
+</head>
+
+
+<body>
+	<h1>JSON_localstorage</h1> 
+
+
+	<script >
+////practice1 storage "obj" to localstorage and get
+    var my_obj = {
+      test1: "文字一",
+      test2: "文字二",
+      test3: "文字三",
+      test4: "文字四"
+    };
+
+  ///put data to localStorage
+      localStorage.setItem("my_obj_local", JSON.stringify(my_obj));
+
+
+  ///get data from localStorage
+      var long_ago_data = localStorage.getItem("my_key");
+      console.log(long_ago_data);
+      var long_ago_data_transform = JSON.parse(long_ago_data);
+      console.log(long_ago_data_transform);
+
+
+    //可以直接把localstorage 跟 JSON.parse合在一起寫，設一個var就好。
+        var longago_datafinal = JSON.parse(localStorage.getItem("my_key"));
+        console.log(longago_datafinal);
+       
+      
+
+////practice2 storage "arr" to localstorage and get
+    var my_arr = [ "test1","test2","test3","test4" ];
+
+    localStorage.setItem("my_arr_local", JSON.stringify(my_arr));
+
+    var my_arrdata_transform = JSON.parse(localStorage.getItem("my_arr_local"));
+    console.log(my_arrdata_transform);
+
+	</script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+@import url("reset.css");
+
+body {
+  font-family: Verdana;
+}
+
+.wrapper {
+  height: 600px;
+  padding-top: 50px;
+  overflow: hidden;
+  background-image: linear-gradient(
+    0deg,
+    #bad2da 0%,
+    #e4e8ea 60%,
+    #fff 60%,
+    #fff 100%
+  );
+}
+
+.main-top {
+  width: 1200px;
+  overflow: hidden;
+  margin: 0 auto;
+  padding-bottom: 20px;
+}
+
+.main-top img {
+  float: left;
+}
+
+.main-top ul {
+  float: right;
+  padding-top: 50px;
+}
+
+.main-top li {
+  float: left;
+  margin-left: 10px;
+}
+
+.main-top li a {
+  display: block;
+  line-height: 30px;
+  padding: 0 20px;
+  color: #333;
+  text-decoration: none;
+  font-size: 13px;
+
+  border: 1px solid #999;
+  background-image: linear-gradient(
+    0deg,
+    #ccc 0%,
+    #ccc 3%,
+    #e5e5e5 4%,
+    #e5e5e5 6%,
+    #ccc 95%,
+    #f6f6f6 95%,
+    #ccc 100%
+  );
+}
+
+.main-bottom {
+  width: 1200px;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.main-bottom > img {
+  float: left;
+}
+
+.main-bottom_right {
+  float: right;
+  padding-top: 50px;
+}
+
+.main-bottom_right ul {
+  overflow: hidden;
+  padding-bottom: 30px;
+}
+
+.main-bottom_right li {
+  width: 200px;
+  height: 200px;
+  float: left;
+  border-radius: 50%;
+  background-color: #e5e5e5;
+  margin-left: 20px;
+  border: 1px solid #ccc;
+  text-align: center;
+  line-height: 250px;
+}
+
+.main-bottom_right li:nth-child(1) {
+  background-image: radial-gradient(#ccc, #666);
+}
+
+.main-bottom_right li:nth-child(2) {
+  background-image: radial-gradient(ellipse at right, #ffff00, #f39800);
+}
+
+.main-bottom_right li:nth-child(3) {
+  background-image: radial-gradient(50px at 70px 70px, #b3d465, #22ac38);
+}
+
+.main-bottom_right h2 {
+  font-size: 2em;
+  padding-bottom: 10px;
+  font-weight: bold;
+}
+
+.main-bottom_right p {
+  max-width: 700px;
+  line-height: 1.7;
+}
+
+.gradient-test {
+  /* height: 300px; */
+  aspect-ratio: 1/1;
+  background-color: #e5e5e5;
+
+  /* background-image: radial-gradient(
+    ellipse 300px 200px,
+    #000 0%,
+    #f29c9f 10%,
+    #f29c9f,
+    #00479d
+  ); */
+  background-image: radial-gradient(
+    #000 0%,
+    #000 20%,
+    #f29c9f 20%,
+    #f29c9f 40%,
+    #00479d 40%,
+    #00479d 60%,
+    yellow 60%
+  );
+  /*background-image: radial-gradient(100px 100px at 100px 100px, #ccc, #666);*/
+  /*background-image: repeating-radial-gradient(50px 30px, red, black);*/
+}
+
+/* radial-gradient: (形狀 尺寸(主要半徑[水平]寬/次要半徑[垂直]高) at 位置 / 起始顏色 / 結束顏色); */
+
+/* 圓形只能寫單邊尺寸，雙邊會出錯 */
+/* 陏圓只能寫雙邊尺寸，單邊會出錯 */

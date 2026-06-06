@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>CSS Animation 動畫</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="./reset.css">
+    <style>
+      body {
+        background-color: darkslateblue;
+        min-width: 100vw;
+        min-height: 100vh;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      article {
+        width: 1200px;
+        height: calc(358px * 2);
+        outline: 1px solid orange;
+        
+        overflow: hidden;
+      }
+
+      .anim1, .anim2 {
+        width: 100%;
+        height: 50%;
+
+        background-image: url(./anbg02.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+
+        position: relative;
+      }
+
+      .anim2 {
+        background-image: url(./anbg03.png);
+      }
+
+      .road {
+        width: 200%;
+        height: 10px;
+        outline: 1px solid orange;
+        /* border: 5px dashed #fff; */
+
+        background-image: linear-gradient(to right, transparent 0px, transparent 20px, #fff 20px);
+        background-size: 45px 100%;
+        background-repeat: no-repeat;
+        background-repeat: repeat-x;
+
+        position: absolute;
+        bottom: 20px;
+        left: 0;
+
+        animation: moveRoad 5s linear infinite;
+      }
+      @keyframes moveRoad {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+
+      .car1 {
+        position: absolute;
+        bottom: 30px;
+        right: -200px;
+
+        animation: moveCar 5s 1 alternate ;
+        /* transform: rotateY(180deg); */
+      }
+      @keyframes moveCar {
+        0% {
+          transform: translateX(0)  rotateY(0deg);
+        }
+        49.5% {
+          transform: translateX(calc(-1200px + 200px * -2)) rotateY(0deg);
+        }
+        50.5% {
+          transform: translateX(calc(-1200px + 200px * -2)) rotateY(180deg);
+        }
+        100% {
+          transform: translateX(0) rotateY(180deg);
+        }
+      }
+
+      .car2 {
+        position: absolute;
+        bottom: 40px;
+        right: -200px;
+        width: 180px;
+        height: 50px;
+
+        background-image: url(./car2.png);
+        background-position: center;
+        background-size: contain;
+        background-repeat: no-repeat;
+        outline: 1px solid orange;
+
+        animation: moveCar 5s 1 alternate ;
+        animation-delay: 7s;
+        animation-duration: 2s;
+      }
+
+      .car2 img {
+        position: absolute;
+        bottom: -20px;
+        left: 40px;
+        
+        animation: rotateTire 0.5s infinite linear;
+      }
+      .car2 img:last-of-type {
+        position: absolute;
+        bottom: -20px;
+        left: 110px;
+      }
+
+      @keyframes rotateTire {
+        0% {
+          transform: rotate(0);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+    </style>
+  </head>
+  <body>
+    <article>
+      <section class="anim1">
+        <!-- 道路 -->
+        <div class="road"></div>
+
+        <!-- 車 -->
+        <img src="car1.png" alt="" class="car1" />
+      </section>
+
+      <section class="anim2">
+        <!-- 道路 -->
+        <div class="road"></div>
+
+        <!-- 車 -->
+        <div class="car2">
+          <img src="tire.png" alt="" />
+          <img src="tire.png" alt="" />
+        </div>
+      </section>
+    </article>
+  </body>
+</html>

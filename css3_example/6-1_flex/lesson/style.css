@@ -1,0 +1,53 @@
+@import url("reset.css");
+
+body{
+    padding-top: 50px;
+    background-color: #e5e5e5;
+}
+
+*{
+	outline: 1px solid red;
+}
+
+.wrapper{
+	width: 800px;
+
+	margin: 0 auto;
+
+
+}
+.sel{
+	display: flex;
+	height: 50px;
+	background-color: white;
+
+}
+li{
+	flex-grow: 1;
+	line-height: 50px;
+
+}
+
+li:hover{
+	background-color: gray;}
+
+a{
+	text-decoration: none;
+
+
+}
+
+img{
+
+}
+
+
+
+
+
+
+
+
+
+
+

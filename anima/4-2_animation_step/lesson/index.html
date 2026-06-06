@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>CSS Animation 逐格動畫</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="./reset.css" />
+    <style>
+      body {
+        background-image: url(./html_bg.png);
+        overflow: hidden;
+      }
+      h1 {
+        font-size: 36px;
+        text-align: center;
+        margin: 30px auto;
+        padding: 20px 0;
+        width: 1000px;
+        border-bottom: 1px solid #ccc;
+      }
+      /* .walk {
+        display: none;
+      } */
+      .clock {
+        width: 600px;
+        height: 600px;
+        background-image: url(./clock.png);
+        outline: 1px solid orange;
+
+        position: absolute;
+        margin: auto;
+        right: 0;
+        left: 0;
+        bottom: 0;
+        top: 0;
+
+        transform: translateX(-400px);
+      }
+
+      .second {
+        position: absolute;
+        display: block;
+
+        margin: auto;
+        top: 53px;
+        left: 0;
+        right: 0;
+
+        transform: rotate(0);
+        transform-origin: bottom center;
+
+        animation: runningTime 60s 2 steps(60, start);
+      }
+      .minute {
+        position: absolute;
+        display: block;
+
+        margin: auto;
+        top: 53px;
+        left: 0;
+        right: 0;
+
+        transform: rotate(0);
+        transform-origin: center 83.35%;
+
+        animation: runningTime 360s infinite steps(60, start) 60s;
+      }
+
+      @keyframes runningTime {
+        0% {
+          transform: rotate(0);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      .walk {
+        /* outline: 1px solid dodgerblue; */
+        width: calc(2112px / 8);
+        height: 378px;
+        overflow: hidden;
+        /* background-color: rgba(1, 1, 1, 0.2); */
+        position: absolute;
+        margin: auto;
+        top: 0;
+        right: 0;
+        left: 0;
+        bottom: 0;
+        transform: translateX(200px);
+      }
+      .walk img {
+        outline: 1px solid lightseagreen;
+        display: block;
+
+        animation: moveImg 1s 0.5s step-end infinite;
+
+      }
+
+      @keyframes moveImg {
+        0% {
+          transform: translateX(0);
+        }
+        12.5% {
+          transform: translateX(calc(2112px / 8 * -1));
+        }
+        25% {
+          transform: translateX(calc(2112px / 8 * -2));
+        }
+        37.5% {
+          transform: translateX(calc(2112px / 8 * -3));
+        }
+        50% {
+          transform: translateX(calc(2112px / 8 * -4));
+        }
+        62.5% {
+          transform: translateX(calc(2112px / 8 * -5));
+        }
+        75% {
+          transform: translateX(calc(2112px / 8 * -6));
+        }
+        87.5% {
+          transform: translateX(calc(2112px / 8 * -7));
+        }
+        100% {
+          /* transform: translateX(calc(2112px / 8 * -8)); */
+          transform: translateX(-20000px);
+        }
+      }
+
+    </style>
+
+  </head>
+  <body>
+    <h1>Animation Steps 逐格動畫</h1>
+
+    <div class="wrapper">
+      <!-- 時鐘 -->
+      <div class="clock">
+        <img src="second_hand.png" alt="" class="second" />
+        <img src="minute_hand.png" alt="" class="minute" />
+      </div>
+
+      <!-- 走路 -->
+      <div class="walk">
+        <img src="walk.png" alt="" />
+      </div>
+    </div>
+  </body>
+</html>

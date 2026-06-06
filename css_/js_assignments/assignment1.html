@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>assignment1</title>
+</head>
+	
+<body>
+    <h1>assignment1</h1>
+
+
+	<script>
+var a = [50, 70, 83]; // a 學生各科成績
+var b = [24, 90, 61]; // b 學生各科成績
+var c = [85, 45, 72];
+var d = [100, 30, 60];
+var e = [73, 66, 70];
+
+var students_arr = [a, b, c, d, e];
+console.log(students_arr);
+
+
+var x = 0;
+var y = 0;
+var z = 0;
+for(var i = 0; i<students_arr.length; i++){
+    // console.log(i);
+    x = x + students_arr[i][0];
+    // console.log(x);
+    y = y + students_arr[i][1];
+    // console.log(y);
+    z = z + students_arr[i][2];
+    // console.log(z);
+}
+console.log(x);
+console.log(y);
+console.log(z);
+
+
+var p = x/students_arr.length;
+console.log(p);
+
+var q = y/students_arr.length;
+console.log(q);
+
+var r = z/students_arr.length;
+console.log(r);
+
+var show_string = "國文平均"+ p +"分；英文平均" + q +"分；數學平均" + r +"分。";
+console.log(show_string);
+
+
+	</script>
+</body>
+</html>

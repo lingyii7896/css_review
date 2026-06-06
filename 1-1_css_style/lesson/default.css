@@ -1,0 +1,71 @@
+*{ 
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box ;
+
+ }
+ body{
+    background-color: #e5e5e5;
+    margin: auto;
+    padding: 30px;
+ }
+
+ div{
+    width: 600px;
+    height: 400px;
+    margin: 0 342.003px;
+    padding: 30px;
+    background-color: #f1edea;
+   position: relative;
+ }
+
+ h1{
+
+margin: 21px 0;
+
+ }
+
+ h2{
+
+margin: 15px 0;
+
+ }
+
+ h3{
+
+margin: 16px 0;
+
+ }
+
+p{
+margin: 12px 0;
+padding: 0 340px 0 0 ;
+/* outline: 1px solid #333; */
+}
+.redcar{
+     
+    background-color: transparent;
+    /* display: inline; */
+    padding: 0;
+    margin: 0;
+    width: 401px;
+    height: 271px;
+
+    margin: auto 0;
+
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+}
+
+img {
+   display: block;
+}
+
+
+
+
+
+
+

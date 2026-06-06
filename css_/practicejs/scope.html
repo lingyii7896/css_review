@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>test3_0217</title>
+</head>
+<body>
+	<h1>test4</h1>
+<script>
+/*var a = 10; // a 是全域變數
+function add_number(){
+  a = a + 10; // 這裡的 a 取用到了全域變數
+}
+add_number();
+
+console.log(a); // 20
+console.log(window); // 瀏覽器內建的全域物件 window
+console.log(window.a); // 20*/
+
+
+/*var a = 10; // a 是全域變數
+function add_number(){
+  var x = 5; // x 是函式內的區域變數，可在函式內取用
+  console.log(a + x); // 15
+}
+add_number();
+
+console.log(a); // 10
+console.log(x); // 在 console 中出現了 error，因為 x 變數未定義*/
+
+/*var a = 10;
+function add_number(a){ // 這裡的 a 是函式內的區域變數
+  a = a + 10;
+  console.log("函式內 " + a); // 函式內 20
+}
+add_number(a);
+
+console.log("函式外 " + a); // 函式外 10*/
+
+var a = 1;
+
+if(a == 1){
+  var b = 2;
+}
+
+console.log(a+b); // 3
+
+</script>
+</body>
+</html>

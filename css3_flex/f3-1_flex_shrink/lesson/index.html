@@ -1,0 +1,98 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CSS3 Flexbox</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Raleway" rel="stylesheet">
+    <!-- <link href="style.css" rel="stylesheet" type="text/css"> -->
+    <link rel="stylesheet" href="./reset.css">
+    <style>
+      body {
+        background-color: #ccc;
+      }
+      .header {
+        display: block;
+        width: 1000px;
+        margin: 80px auto 15px;
+      }
+      .out {
+        /* outline: 1px solid orange; */
+        width: 1000px;
+        margin: 0 auto 200px;
+
+        position: relative;
+      }
+      i.fa {
+        position: absolute;
+        width: 50px;
+        height: 50px;
+        background-color: #444;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50px;
+
+        margin: auto;
+        top: 0;
+        bottom: 0;
+      }
+      i::before {
+        font-size: 30px;
+        color: #fff;
+      }
+      .fa-angle-left {
+        left: -100px;
+      }
+      .fa-angle-right {
+        right: -100px;
+      }
+      ul {
+        display: flex;
+        overflow: hidden;
+      }
+      li {
+        width: 300px;
+        outline: 1px solid #666;
+        flex-shrink: 0;
+        margin-left: 15px;
+      }
+      li:first-child {
+        margin-left: 0;
+      }
+      li img {
+        display: block;
+        width: 100%;
+      }
+      li span {
+        display: flex;
+        height: 40px;
+        font-size: 16px;
+
+        justify-content: center;
+        align-items: center;
+
+        font-family: Arial, Helvetica, sans-serif;
+        color: #fff;
+        background-color: #666;
+      }
+    </style>
+</head>
+<body>
+
+  <img src="header.jpg" alt="" class="header">
+
+  <div class="out">
+    <i class="fa fa-angle-left" aria-hidden="true"></i>
+    <ul>
+      <li class="man1"><img src="man1.jpg" alt=""><span>Krishna Barron</span></li>
+      <li class="man2"><img src="man2.jpg" alt=""><span>August Parenti</span></li>
+      <li class="man3"><img src="man3.jpg" alt=""><span>Eward Drum</span></li>
+      <li class="man4"><img src="man4.jpg" alt=""><span>Mal Mcmillan</span></li>
+      <li class="man5"><img src="man5.jpg" alt=""><span>Culley Crust</span></li>
+    </ul>
+    <i class="fa fa-angle-right" aria-hidden="true"></i>
+  </div>
+
+</body>
+</html>

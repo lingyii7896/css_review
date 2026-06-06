@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        section {
+            width: 900px;
+            height: 600px;
+            outline: 1px solid #ccc;
+            margin: 100px auto;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        div {
+            outline: 1px solid orange;
+            min-height: 50px;
+            width: 200px;
+
+            flex-shrink: 0;
+
+            /* display: inline-block; */
+            /* float: left; */
+        }
+        /* div:last-child {
+            background-color: lightpink;
+            height: 900px;
+        } */
+
+        /* article {
+            width: 300px;
+            height: 300px;
+            margin: 60px auto;
+            background-color: dodgerblue;
+
+            max-width: 250px;
+            min-width: 360px;
+        } */
+    </style>
+</head>
+<body>
+    <section>
+        <div>This is my first div</div>
+        <div>This is my secound div (in the middle)</div>
+        <div>This is my last div of all</div>
+        <div>This is my another div</div>
+        <div>This is my another div</div>
+        <div>This is my another div</div>
+        <div>This is my another div</div>
+    </section>
+
+    <!-- <article>
+        這是文章
+    </article> -->
+</body>
+</html>

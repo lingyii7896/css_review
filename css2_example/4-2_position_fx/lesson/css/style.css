@@ -1,0 +1,86 @@
+@import url('reset.css');
+
+body{
+	font-family: arial;
+	line-height: 1.6;
+}
+
+.top{
+	background-color: gray;
+	position: fixed;
+	width: 100%;
+	z-index: 1;
+}
+
+.top img{
+	/*width: 800px;*/
+	/*寬度不能寫死  不然縮放會有問題*/
+	display: block;
+	margin: 0 auto;
+
+}
+
+.template{
+	background-image: url(../img/template.jpg);
+	width: 1600px;
+	height: 3886px;
+	background-repeat: no-repeat;
+	margin: 0 auto;
+}
+
+.list-out{
+	outline: 1px solid black;
+	width: 1200px;
+	height: 600px;
+	margin: 0 auto;
+	position: relative;
+
+}
+
+li {
+	width: 300px;
+	height: 377px;
+	padding: 150px 50px 0;
+	box-sizing: border-box;
+	position: absolute;
+}
+
+h3{
+	text-align: center;
+}
+
+p{}
+
+.item1{
+	background-image: url(../img/list_bg1.png);
+	right: 0;
+	top: 0;
+
+}
+
+.item2{
+	background-image: url(../img/list_bg2.png);
+	right: 0;
+	left: 0;
+	top: 0;
+	margin: auto;
+}
+
+.item3{
+	background-image: url(../img/list_bg3.png);
+	left: : 0;
+	top: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

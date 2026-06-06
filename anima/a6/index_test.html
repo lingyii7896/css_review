@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../reset.css">
+    <title>Basic intro</title>
+    <style>
+        :root {
+            --w: calc(733px / 4);
+            --h: calc(538px / 4);
+        }
+        body {
+            background-color: #333;
+            overflow: hidden;
+        }
+        picture {
+            display: block;
+            width: var(--w);
+            height: var(--h);
+            outline: 3px solid orangered;
+            margin: auto;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+
+            overflow: hidden;
+
+            zoom: 3;
+        }
+        img {
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            animation: moveImg 1s 0s step-end infinite;
+        }
+
+        @keyframes moveImg {
+            0% {
+                transform: translate(0, 0);
+            }
+            6.25% {
+                transform: translate(calc(var(--w) * -1), 0);
+            }
+            12.5% {
+                transform: translate(calc(var(--w) * -2), 0);
+            }
+            18.75% {
+                transform: translate(calc(var(--w) * -3), 0);
+            }
+            25% {
+                transform: translate(0, calc(var(--h) * -1));
+            }
+            31.25% {
+                transform: translate(calc(var(--w) * -1), calc(var(--h) * -1));
+            }
+            37.5% {
+                transform: translate(calc(var(--w) * -2), calc(var(--h) * -1));
+            }
+            43.75% {
+                transform: translate(calc(var(--w) * -3), calc(var(--h) * -1));
+            }
+            50% {
+                transform: translate(calc(var(--w) * 0), calc(var(--h) * -2));
+            }
+            56.25% {
+                transform: translate(calc(var(--w) * -1), calc(var(--h) * -2));
+            }
+            62.5% {
+                transform: translate(calc(var(--w) * -2), calc(var(--h) * -2));
+            }
+            68.75% {
+                transform: translate(calc(var(--w) * -3), calc(var(--h) * -2));
+            }
+            75% {
+                transform: translate(calc(var(--w) * 0), calc(var(--h) * -3));
+            }
+            81.25% {
+                transform: translate(calc(var(--w) * -1), calc(var(--h) * -3));
+            }
+            87.5% {
+                transform: translate(calc(var(--w) * -2), calc(var(--h) * -3));
+            }
+            93.75% {
+                transform: translate(calc(var(--w) * -3), calc(var(--h) * -3));
+            }
+            100% {
+                transform: translate(20000px, 20000px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <picture>
+            <img src="../img/Muybridge_race_horse_gallop.jpg" alt="">
+        </picture>
+    </main>
+</body>
+</html>

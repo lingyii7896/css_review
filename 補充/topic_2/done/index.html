@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./reset.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        .container {
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            position: relative;
+            background-color: #434750;
+        }
+
+        .linker {
+            display: inline-block;
+            position: absolute;
+            top: 30%;
+            left: calc(50% - 60px);
+
+            transform: skewY(-15deg);
+            
+        }
+
+        a {
+            display: block;
+            width: 130px;
+            background-color: #3e3f46;
+
+            padding: 15px;
+            transition: all 0.6s ease;
+
+            z-index: calc(1 * var(--i));
+            position: relative;
+
+            font-family: Arial, Helvetica, sans-serif;
+            text-decoration: none;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        a:hover {
+            transform: translateX(-50px);
+            transition: all 0.6s ease;
+            background-color: var(--clr);
+        }
+
+        a::before {
+            content: '';
+            display: block;
+            position: absolute;
+            top: 0;
+            left: -40px;
+            width: 40px;
+            height: 100%;
+            background-color: #3e3f46;
+            filter: brightness(0.7);
+
+            transform: skewY(45deg);
+            transform-origin: right;
+            transition: all 0.6s ease;
+        }
+        a:hover::before {
+            background-color: var(--clr);
+            transition: all 0.6s ease;
+        }
+
+        a::after {
+            content: '';
+            display: block;
+            width: 100%;
+            height: 40px;
+
+            position: absolute;
+            top: -40px;
+            left: 0;
+
+            transform: skewX(45deg);
+            transform-origin: bottom;
+
+            background-color: #3e3f46;
+            filter: brightness(0.9);
+            transition: all 0.6s ease;
+        }
+
+        a:hover::after {
+            background-color: var(--clr);
+            transition: all 0.6s ease;
+        }
+
+        a:last-child::after {
+            box-shadow: -140px 140px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .linker a i {
+            display: block;
+            position: absolute;
+            top: 0;
+            left: -40px;
+            width: 40px;
+            height: 100%;
+
+            transform: skewY(45deg);
+            transform-origin: right;
+
+            text-align: center;
+            line-height: 50px;
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <nav class="linker">
+            <a 
+            style="--i: 6;  --clr: #1877f2;"
+            href="#" >
+                <i class="fa-brands fa-facebook-f"></i>
+                <span>Facebook</span>
+            </a>
+            <a 
+            style="--i: 5;  --clr: #25d366;"
+            href="#" >
+                <i class="fa-brands fa-line"></i>
+                <span>Line</span>
+            </a>
+            <a 
+            style="--i: 4;  --clr: #1da1f2;"
+            href="#" >
+                <i class="fa-brands fa-twitter"></i>
+                <span>Twitter</span>
+            </a>
+            <a 
+            style="--i: 3;  --clr: #c32aa3;"
+            href="#" >
+                <i class="fa-brands fa-instagram"></i>
+                <span>Instagram</span>
+            </a>
+            <a 
+            style="--i: 2;  --clr: #ff0000;"
+            href="#" >
+                <i class="fa-brands fa-youtube"></i>
+                <span>Youtube</span>
+            </a>
+            <a 
+            style="--i: 1;  --clr: #0a66c2;"
+            href="#" >
+                <i class="fa-brands fa-linkedin"></i>
+                <span>Linkedin</span>
+            </a>
+        </nav>
+    </main>
+</body>
+</html>

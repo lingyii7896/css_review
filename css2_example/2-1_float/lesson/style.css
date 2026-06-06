@@ -1,0 +1,38 @@
+body{
+	background-image: url(html_bg.png);
+	padding-top: 50px;
+}
+div{
+	background-color: #fff;
+	width: 1200px;
+	height: 800px;
+	margin: 0 auto;
+	padding: 30px;
+}
+h1{
+	text-align: center;
+
+}
+h2{
+	outline: 1px solid black;
+	width: 600px;
+	text-align: center;
+	padding: 0 100px 0;
+	margin-left: 200px;
+}
+ul{
+	list-style: none;
+}
+li{
+	float: left;
+	margin: 33px;
+}
+img{
+
+}
+h3{
+
+}
+p{
+	width: 300px;
+}

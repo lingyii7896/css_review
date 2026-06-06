@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+        body {
+            background-color: #333;
+        }
+        main {
+            width: 90vw;
+            height: 30vw;
+            outline: 1px solid #ccc;
+            margin: 30vw auto;
+
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+
+            box-sizing: border-box;
+            padding: 20px;
+        }
+
+        div {
+            width: 100px;
+            height: 100px;
+            background-color: dodgerblue;
+            /* transition: all 0.5s ease; */
+            animation: 1s moveDiv linear infinite both alternate;
+        }
+        /* div:hover {
+            animation-play-state: paused;
+        } */
+        /* main:hover div {
+            transform: translateX(calc(90vw - 40px - 100px));
+        } */
+        @keyframes moveDiv {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(calc(90vw - 40px - 100px));
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div></div>
+    </main>
+</body>
+</html>

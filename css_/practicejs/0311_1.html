@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <title>location</title>
+
+    <style>
+         *{
+          box-sizing: border-box;
+        }
+        div.parent_block{
+          border: 1px solid black;
+          display: flex;
+        }
+        div.left_block{
+          border: 1px solid red;
+          flex-basis: 100px;
+        }
+        div.left_block a.link{
+          text-decoration: none;
+        }
+        div.left_block a.-on{
+          color: red;
+        }
+        div.right_block{
+          border: 1px solid blue;
+          flex-grow: 1;
+          height: 300px;
+          overflow-y: auto;
+          position: relative; /* offsetTop 才會相對於這個元素 */
+        }
+        div.each_block{
+          border: 1px solid orange;
+          height: 500px;
+          /* min-height: 100%; */
+        }
+    </style>
+
+  </head>
+
+
+  <body>
+    <div style="border: 1px solid blue; height: 1000px; margin-bottom: 20px;" ></div>
+    <div class="parent_block">
+
+      <div class="left_block">
+        <ul class="list">
+          <li><a href="#" id="link1" class="link -on">一</a></li>
+          <li><a href="#" id="link2" class="link">二</a></li>
+          <li><a href="#" id="link3" class="link">三</a></li>
+        </ul>
+      </div>
+    
+      <div class="right_block" id="scroll_block">
+        <div class="each_block" data-id="link1">內容一</div>
+        <div class="each_block" data-id="link2">內容二</div>
+        <div class="each_block" data-id="link3">內容三</div>
+      </div>
+    
+    </div>
+
+
+    <script>
+      var scroll_block_el = document.getElementById("scroll_block");
+      scroll_block_el.addEventListener("scroll", function(){
+        //console.log("aaa");
+        let blocks = this.querySelectorAll("div.each_block");
+        //console.log(this);
+        let left_links = this.closest("div.parent_block").querySelectorAll("a.link");
+        //console.log(this);
+        left_links.forEach(function(item, i){
+          //console.log(i);
+          //console.log(item);
+          item.classList.remove("-on");
+        });
+
+        var leftlinks = document.getElementByClassName("link");
+        for(let i=0; i < leftlinks.length; i++){
+          leftlinks[i].addEventListener("click", function(e){
+          e.preventDefult();
+          let scroll_block = document.getElementById("scroll_block");
+          let blocks_target = this.getAttribute("id");
+          let blocks = document.getElementByClassName("each_block");
+          for(let i =0; i<blocks.length; i++){
+            if(blocks[i].getAttribute("data-id") == blocks_target){
+              scroll_block.scrollTop = block[i].offsetTop;
+            }
+          }
+          });
+        }
+
+        let link;
+        for(let i = 0; i<blocks.length; i++){
+          let each_pos = blocks[i].offsetTop - this.scrollTop;
+          // if(each_pos<=0 && each_pos>=-500){
+          //   let link_id = blocks[i].getAttribute("data-id");
+          //   //console.log(link_id + blocks[i].offsetTop - this.scrollTop);
+          //   //console.log(link_id);
+          //   link = document.getElementById(link_id);
+          // }
+          if(each_pos<=0 && each_pos>=-blocks[i].offsetHeight){
+            let link_id = blocks[i].getAttribute("data-id");
+            //console.log(link_id + blocks[i].offsetTop - this.scrollTop);
+            //console.log(link_id);
+            link = document.getElementById(link_id);
+          }
+        }
+        //console.log( blocks[1].offsetTop ); //離父層最近的距離
+        //console.log(this.scrollTop);
+        //console.log(blocks[1].offsetTop - this.scrollTop);
+
+        link.classList.add("-on");
+      });
+      
+    </script>
+  </body>
+</html>

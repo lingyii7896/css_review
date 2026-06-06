@@ -1,0 +1,115 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<!-- <link href="css/style.css" rel="stylesheet" type="text/css" /> -->
+<link rel="stylesheet" href="./css/reset.css">
+<style>
+  .wrapper {
+    width: 1200px;
+    height: 600px;
+    /* outline: 1px solid #ddd; */
+    background-image: url(./img/main_bg.jpg);
+    margin: 80px auto;
+  }
+  li {
+    width: 300px;
+    height: 89px;
+    /* outline: 1px solid orange; */
+    background-image: url(./img/list_bg.png);
+    overflow: hidden;
+  }
+  li img {
+    display: block;
+    width: 65px;
+    float: left;
+    margin: 15px 10px 15px 15px;
+  }
+  li h3, li p {
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  li h3 {
+    color: darkblue;
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 5px;
+  }
+  li p {
+    font-size: 12px;
+    margin-right: 15px;
+  }
+
+  .wrapper {
+    position: relative;
+  }
+
+  .wrapper > img {
+    display: block;
+    width: 300px;
+    position: absolute;
+    top: 116px;
+    left: 271px;
+  }
+
+  .wrapper ul {
+    position: absolute;
+    top: 81px;
+    left: 620px;
+  }
+
+  .wrapper li:first-child {
+    position: relative;
+    top: -20px;
+    left: -60px;
+  }
+  .wrapper li:nth-child(2) {
+    position: relative;
+    top: -8px;
+  }
+  .wrapper li:nth-child(3) {
+    position: relative;
+    bottom: -8px;
+  }
+  .wrapper li:last-child {
+    position: relative;
+    bottom: -20px;
+    left: -60px;
+  }
+</style>
+
+<title>Position</title>
+</head>
+
+<body>
+
+  <div class="wrapper">
+    
+    <img src="img/circle_big.png" alt="" class="bigCircle" />
+
+    <ul class="list">
+      <li class="item1">
+        <img src="img/list_icon1.png" alt="" />
+        <h3>IDEAS 1</h3>
+        <p>Lorem ipsum dolor sit amet.</p>
+      </li>
+      <li class="item2">
+        <img src="img/list_icon2.png" alt="" />
+        <h3>GROW 2</h3>
+        <p>Lorem ipsum dolor sit amet.</p>
+      </li>
+      <li class="item3">
+        <img src="img/list_icon3.png" alt="" />
+        <h3>TIME 3</h3>
+        <p>Lorem ipsum dolor sit amet.</p>
+      </li>
+      <li class="item4">
+        <img src="img/list_icon4.png" alt="" />
+        <h3>WORKS 4</h3>
+        <p>Lorem ipsum dolor sit amet.</p>
+      </li>
+    </ul>
+
+  </div>
+
+</body>
+</html>

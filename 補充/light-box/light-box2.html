@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./reset.css">
+    <style>
+        * {
+            scroll-behavior: smooth;  
+        }
+        a {
+            margin: 20px;
+            display: inline-block;
+            width: 100px;
+            height: 40px;
+            text-align: center;
+            line-height: 40px;
+            border: 1px solid #333;
+            text-decoration: none;
+            color: #333;
+            border-radius: 3px;
+        }
+        a:hover {
+            color: orange;
+            border-color: orange;
+        }
+        p {
+            margin: 50px;
+        }
+        #myblock {
+            display: block;
+            width: 300px;
+            height: 300px;
+            background-color: orange;
+            margin: 80px auto;
+        }
+        #myblock:target {
+            background-color: dodgerblue;
+        }
+        #lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            display: none;
+        }
+        #lightbox:target {
+            display: block;
+        }
+        .lightbox-bg {
+            display: block;
+            width: 100%;
+            height: 100vh;
+            margin: 0;
+
+            position: fixed;
+            top: 0;
+            left: 0;
+
+            background-color: rgba(0,0,0,0.3);
+            border: 0px solid transparent;
+            border-radius: 0;
+        }
+        .lightbox-box {
+            width: 65%;
+            height: 60vh;
+            background-color: white;
+            border-radius: 10px;
+
+            position: fixed;
+            margin: auto;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+
+            z-index: 2;
+        }
+        .lightbox-box > p {
+            font-size: 40px;
+            text-align: center;
+            line-height: 1.3;
+        }
+        .light-box-close {
+            font-family: Arial, Helvetica, sans-serif;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            display: inline-block;
+            border: 0px solid transparent;
+        }
+        .light-box-close:hover {
+            color: orange;
+        }
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <div id="lightbox">
+        <section class="lightbox-box">
+            <a href="#" class="light-box-close">X</a>
+            <p>這是彈窗</p>
+        </section>
+        <a href="#" class="lightbox-bg"></a>
+    </div>
+
+
+    <a href="#myblock">前往色塊區</a>
+    <a href="#lightbox">彈窗</a>
+    <a href="#">About</a>
+    
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Exercitationem harum architecto soluta impedit repellendus repudiandae dicta beatae amet excepturi? Id molestias possimus sint voluptates rerum, ad exercitationem ullam asperiores pariatur?</p>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Exercitationem harum architecto soluta impedit repellendus repudiandae dicta beatae amet excepturi? Id molestias possimus sint voluptates rerum, ad exercitationem ullam asperiores pariatur?</p>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Exercitationem harum architecto soluta impedit repellendus repudiandae dicta beatae amet excepturi? Id molestias possimus sint voluptates rerum, ad exercitationem ullam asperiores pariatur?</p>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Exercitationem harum architecto soluta impedit repellendus repudiandae dicta beatae amet excepturi? Id molestias possimus sint voluptates rerum, ad exercitationem ullam asperiores pariatur?</p>
+
+    <div id="myblock">123</div>
+
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Exercitationem harum architecto soluta impedit repellendus repudiandae dicta beatae amet excepturi? Id molestias possimus sint voluptates rerum, ad exercitationem ullam asperiores pariatur?</p>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Exercitationem harum architecto soluta impedit repellendus repudiandae dicta beatae amet excepturi? Id molestias possimus sint voluptates rerum, ad exercitationem ullam asperiores pariatur?</p>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Exercitationem harum architecto soluta impedit repellendus repudiandae dicta beatae amet excepturi? Id molestias possimus sint voluptates rerum, ad exercitationem ullam asperiores pariatur?</p>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Exercitationem harum architecto soluta impedit repellendus repudiandae dicta beatae amet excepturi? Id molestias possimus sint voluptates rerum, ad exercitationem ullam asperiores pariatur?</p>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Exercitationem harum architecto soluta impedit repellendus repudiandae dicta beatae amet excepturi? Id molestias possimus sint voluptates rerum, ad exercitationem ullam asperiores pariatur?</p>
+
+</body>
+</html>

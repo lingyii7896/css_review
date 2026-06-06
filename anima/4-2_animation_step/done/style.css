@@ -1,0 +1,132 @@
+@import url('reset.css');
+
+body{
+	background-image: url(html_bg.png);
+	background-size: cover;
+	font-family: Arial, '微軟正黑體';
+	padding-top: 50px;
+}
+
+h1{
+	font-size: 3em;
+	width: 80%;
+	margin: 0 auto 50px auto;
+	padding-bottom: 30px;
+	text-align: center;
+	border-bottom: 1px solid #ccc;
+}
+
+.wrapper{
+	width: 900px;
+	margin: 0 auto;
+}
+
+.clock{
+	display: inline-block;
+	vertical-align: middle;
+	background-image: url(clock.png);
+	width: 600px;
+	height: 600px;
+	position: relative;
+}
+
+.clock img{
+	position: absolute;
+	left: 50%;
+	bottom: 50%;
+	transform-origin: center bottom;
+}
+
+/* --- 秒針 --- */
+.second{
+	margin-left: -2px;
+	transform: rotate(0deg);
+
+	animation: second 60s steps(60,end) infinite;
+}
+
+@keyframes second{
+	0%{
+		transform: rotate(0deg);
+	}
+	100%{
+		transform: rotate(360deg);
+		/* end 的關係，最後一跳不是到 360，而是回到 0 */
+	}
+}
+
+/* --- 分針 --- */
+.minute{
+	margin-left: -8px;
+	margin-bottom: -45px;
+	transform: rotate(0deg);
+	transform-origin: center 255px !important;
+
+	animation: minute 3600s steps(60,end) infinite;
+}
+
+@keyframes minute{
+	0%{
+		transform: rotate(0deg);
+	}
+	100%{
+		transform: rotate(360deg);
+	}
+}
+
+
+/* ====== 走路動畫 ======*/
+.walk{
+	display: inline-block;
+	vertical-align: bottom;
+	margin-left: 20px;
+	width: 264px;
+	height: 377px;
+	overflow: hidden;
+	position: relative;
+}
+
+.walk:before{
+	content: '';
+	display: block;
+	width: 170px;
+	height: 40px;
+	border-radius: 50%;
+	background-color: rgba(0,0,0,.2);
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 10px;
+	margin: auto;
+}
+
+.walk img{
+	position: absolute;
+	left: 0;
+	top: 0;
+
+	animation: walk 1s steps(8,end) infinite;
+}
+
+@keyframes walk{
+	0%{
+		left: 0;
+	}
+	100%{
+		left: -2112px;
+		/* end 的關係，最後一跳原本 -2112 會讓整張圖片向左移出消失，但被省略掉了 */
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

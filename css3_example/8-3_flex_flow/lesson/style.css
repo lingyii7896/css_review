@@ -1,0 +1,46 @@
+@import url("reset.css");
+
+body{
+    background-color: #e5e5e5;
+    line-height: 1.6;
+    font-family: Verdana;
+    color: #333;
+    font-size: 13px;
+}
+
+.wrapper{
+    width: 95%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1{
+    font-size: 3em;
+    text-align: center;
+    padding: 20px;
+}
+
+
+ul{
+    display: flex;
+    padding: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+  
+}
+
+li{
+    margin: 8.5px;
+    background-color: white;
+    flex-basis: 300px;
+    flex-grow: 1;
+}
+
+img{
+    width: 100%;
+}
+
+p{
+    padding: 10px;
+    box-sizing: border-box;
+}

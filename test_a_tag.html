@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        main {
+            margin: 0 auto;
+            overflow: hidden;
+        }
+        aside {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 150px;
+            padding: 20px 0;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 1);
+            border-radius: 0 10px 10px 10px;
+        }
+        aside a {
+            display: block;
+            line-height: 2;
+            color: #555;
+            text-decoration: none;
+
+            &:hover {
+                color: #ccc;
+            }
+        }
+        section {
+            float: left;
+            outline: 1px solid orange;
+            width: 100vw;
+        }
+        div {
+            outline: 1px solid orange;
+            height: 90vh;
+            text-align: center;
+            line-height: 90vh;
+            font-size: 5vh;
+        }
+        
+    </style>
+</head>
+<body>
+    <main>
+        <section>
+            <div id="block_1" style="background-color: deeppink;">區塊一</div>
+            <div id="block_2" style="background-color: lightcoral;">區塊二</div>
+            <div id="block_3" style="background-color: yellow;">區塊三</div>
+            <div id="block_4" style="background-color: lightseagreen;">區塊四</div>
+            <div id="block_5" style="background-color: dodgerblue;">區塊五</div>
+            <div id="block_6" style="background-color: blue;">區塊六</div>
+            <div id="block_7" style="background-color: gray;">區塊七</div>
+        </section>
+        <aside>
+            <a href="#block_1">連結一</a>
+            <a href="#block_2">連結二</a>
+            <a href="#block_3">連結三</a>
+            <a href="#block_4">連結四</a>
+            <a href="#block_5">連結五</a>
+            <a href="#block_6">連結六</a>
+            <a href="#block_7">連結七</a>
+        </aside>
+    </main>
+</body>
+</html>

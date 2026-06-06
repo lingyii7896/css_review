@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  span {
+    display: block;
+  }
+
+  /* 這會選擇每個 ul 中的第一個子元素，並將其文字顏色設為藍色 */
+  ul > li:first-child {
+    color: red;
+  }
+
+  /* 這會選擇每個 ul 中的第一個 li 類型的元素，並將其背景顏色設為黃色 */
+  ul > li:first-of-type {
+    background-color: yellow;
+  }
+</style>
+</head>
+<body>
+
+<ul>
+  <li>List item 2</li>
+  <span>Not a list item</span>
+  <li>List item 1</li> <!-- 這個 li 同時被兩個選擇器選中 -->
+  <li>List item 2</li>
+  <span>Not a list item</span>
+  <span>Not a list item</span>
+</ul>
+
+<ul>
+  <li>List item 2</li>
+  <span>Not a list item</span>
+  <span>Not a list item</span>
+  <li>List item 1</li> <!-- 只有 :first-of-type 會選中這個 li -->
+  <li>List item 2</li>
+</ul>
+
+</body>
+</html>

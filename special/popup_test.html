@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      header {
+        padding: 15px;
+      }
+      header a {
+        margin: 0 15px;
+      }
+      .myPopup {
+        /* display: none; */
+        margin: auto;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 2;
+        width: 75vw;
+        height: 60vh;
+
+        border: 1px solid #ccc;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 5vh;
+        border-radius: 10px;
+        background-color: #fff;
+        box-shadow: 0px 0px 0px 100vh rgba(1, 1, 1, 0.1);
+
+        display: none;
+      }
+      .myPopup:target {
+        display: flex;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <b>LOGO</b>
+      <a href="#myPopup">open popup</a>
+      <a href="#">close popup</a>
+    </header>
+    <hr />
+    <main>
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa inventore
+      asperiores numquam harum dicta accusamus libero quam reprehenderit
+      laborum, hic dignissimos nam fugiat odio iusto atque voluptates quis
+      reiciendis voluptas.
+
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa inventore
+      asperiores numquam harum dicta accusamus libero quam reprehenderit
+      laborum, hic dignissimos nam fugiat odio iusto atque voluptates quis
+      reiciendis voluptas.
+
+      <div id="myPopup" class="myPopup">
+        This is my Popup
+      </div>
+    </main>
+  </body>
+</html>

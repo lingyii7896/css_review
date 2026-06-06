@@ -1,0 +1,91 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<!-- <link href="css/style.css" rel="stylesheet" type="text/css" /> -->
+<title>CSS sprite</title>
+<link rel="stylesheet" href="./css/reset.css">
+<style>
+	body {
+		background-image: url(./img/html_bg.jpg);
+	}
+	.wrapper {
+		outline: 1px solid orange;
+		width: 1300px;
+		height: 600px;
+		background-color: #fff;
+		margin: 100px auto;
+		overflow: hidden;
+	}
+	.nav {
+		float: left;
+		display: block;
+		width: 300px;
+	}
+	.contain {
+		float: right;
+		display: block;
+	}
+
+	.nav img {
+		display: block;
+		width: 40%;
+		margin: 60px auto;
+	}
+	a {
+		text-decoration: none;
+		font-family: Arial, Helvetica, sans-serif;
+		font-size: 24px;
+		color: gray;
+	}
+	ul {
+		/* outline: 1px solid orange; */
+	}
+	li {
+		height: 60px;
+		line-height: 60px;
+		text-align: center;
+		border-bottom: 1px solid #ccc;
+
+		background-image: url(./img/icon_sprite2.png);
+		background-repeat: no-repeat;
+		background-size: 50px auto;
+	}
+	li:first-child {
+		background-position: 20px -5px;
+	}
+	li:nth-child(2) {
+		background-position: 20px -75px;
+	}
+	li:nth-child(3) {
+		background-position: 20px -145px;
+	}
+	li:nth-child(4) {
+		background-position: 20px -215px;
+	}
+	li:nth-child(5) {
+		background-position: 20px -285px;
+	}
+</style>
+</head>
+
+<body>
+<div class="wrapper">
+
+	<div class="nav">
+		<img src="../lesson/img/logo.png" alt="">
+		<ul>
+			<li><a href="#">About Us</a></li>
+			<li><a href="#">Company</a></li>
+			<li><a href="#">Projects</a></li>
+			<li><a href="#">Help</a></li>
+			<li><a href="#">Social Media</a></li>
+		</ul>
+	</div>
+	<img src="../lesson/img/content.jpg" alt="" class="contain">
+
+</div>
+  
+
+</body>
+</html>

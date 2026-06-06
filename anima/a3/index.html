@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../reset.css">
+    <title>Basic intro</title>
+    <style>
+        div {
+            animation: moveDiv 3s linear;
+            animation-fill-mode: forwards;
+        }
+        div:first-child {
+            width: 80px;
+            height: 80px;
+            background-color: deeppink;
+
+            position: absolute;
+            top: 30px;
+            left: 30px;
+
+            /* anima */
+            animation-delay: 3s;
+        }
+        div:nth-child(2) {
+            width: 80px;
+            height: 80px;
+            background-color: dodgerblue;
+
+            position: absolute;
+            top: 150px;
+            left: 30px;
+
+            /* anima */
+            animation-delay: 4s;
+        }
+        div:nth-child(3) {
+            width: 80px;
+            height: 80px;
+            background-color: lightseagreen;
+
+            position: absolute;
+            top: 270px;
+            left: 30px;
+
+            /* anima */
+            animation-delay: 5s;
+        }
+
+        @keyframes moveDiv {
+            0% {
+                left: 30px;  
+            }
+            100% {
+                left: calc(100vw - 110px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+    <div></div>
+    <div></div>
+</body>
+</html>

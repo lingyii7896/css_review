@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CSS3 Flexbox 進階排版班</title>
+    <!-- <link href="style.css" rel="stylesheet" type="text/css"> -->
+    <link rel="stylesheet" href="./reset.css">
+    <style>
+        body {
+            background-color: #ccc;
+        }
+        .wrapper {
+            width: 900px;
+            margin: 50px auto;
+            padding: 30px 0;
+            /* outline: 1px solid orange; */
+            background-color: #fff;
+            border-radius: 15px;
+
+            /* text-align: center; */
+        }
+
+        img {
+            display: block;
+            margin: 0 auto;
+        }
+
+        ul {
+            /* outline: 1px solid darkcyan; */
+            width: 800px;
+            margin: 0 auto 10px;
+            font-size: 0;
+        }
+
+        li {
+            display: inline-block;
+            height: 50px;
+            line-height: 50px;
+            /* outline: 1px solid orangered; */
+            font-size: 18px;
+            background-color: brown;
+            width: calc(785px / 6);
+
+            margin-right: 3px;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        li:last-child {
+            margin-right: 0;
+        }
+        li a {
+           color: whitesmoke;
+           text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<section class="wrapper">
+    
+    <ul class="sel">
+        <li><a href="#">Photoshop</a></li>
+        <li><a href="#">Dreamweaver</a></li>
+        <li><a href="#">illustrator</a></li>
+        <li><a href="#">Node.JS</a></li>
+        <li><a href="#">Bootstrap</a></li>
+        <li><a href="#">JavaScript</a></li>
+    </ul>
+    
+    <img src="pic01.png" alt="">
+    
+</section>
+
+</body>
+</html>

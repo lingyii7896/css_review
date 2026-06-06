@@ -1,0 +1,46 @@
+@import url(reset.css);
+
+body{
+  background-image: url(html_bg.jpg);
+  background-size: cover;
+  font-family: Candara;
+  line-height: 1.6;
+}
+
+.wrapper{
+  max-width: 1200px;
+  background-color: rgba(255,255,255,.7);
+  margin: 0 auto;
+}
+
+/*---------------- Header ----------------*/
+
+
+/*---------------- Main ----------------*/
+
+
+/*---------------- Nav ----------------*/
+
+
+/*---------------- Article ----------------*/
+
+
+/*---------------- Aside ----------------*/
+
+
+/*---------------- Footer ----------------*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

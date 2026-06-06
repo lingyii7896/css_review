@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>web4</title>
+	<style>
+		ul.list{
+		border: 1px solid black;
+		}
+
+		ul.list > li{
+		border: 1px solid red;
+
+		
+		/* opacity: 1;
+		transition: opacity 1s;*/
+		
+		}
+
+		
+		/*ul.list > li.remove_gogo{
+		opacity: 0;
+		} */
+		
+
+		ul.list > li::after{
+		content: "";
+		display: block;
+		clear: both;
+		}
+		button.del{
+		float: right;
+		}
+	</style>
+</head>
+
+
+<body>
+
+	<ul class="list">
+		<li>
+		<button type="button" class="del">刪除</button>
+		這是文字1
+		</li>
+		<li>
+		<button type="button" class="del">刪除</button>
+		這是文字2
+		</li>
+	</ul>
+
+
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+	<!-- jQuery 3.x snippet -->
+	<script>
+
+$("button.del").on("click",function(){
+	$(this).closest("li").fadeOut(1000, function(){
+		$(this).remove();
+	});
+
+});
+//-----------------------------------------------------------方法四
+
+
+
+// 	var x = document.getElementsByClassName("del");//此時為陣列，getElementByClassName取出來的一定是陣列(預設是陣列)
+// 														//所以如果classname只有一個，就不用for迴圈，但是需要指定陣列位置，
+// 														//i.e. x[0],my_array[0].addEventListener("click", function(){alert("test funtion");})
+// 														//如果是document.getElementsById，因為是只有一個，所以就預設只會是變數
+// 		console.log(x);
+
+// 		for(let i=0; i<x.length; i++){
+// 			console.log(i);
+// 			x[i].addEventListener("click", function(){
+// 				/*//alert("test funtion");//測試功能的好方法
+// 				//this.closest("li").remove(); //如果只是單純刪掉不佳動畫，已經完成
+// 				if(this.disabled){}
+// 				else{
+// 					this.disabled = true;
+// 					var y = this.closest("li");
+// 				y.style.opacity = 1;
+
+// 				let z = setInterval(function(){
+// 					//console.log(y.style.opacity);
+// 					if(y.style.opacity<=0){
+// 						console.log("stop");
+// 						clearInterval(z);
+// 						y.remove();
+// 					}
+// 					else{ y.style.opacity -= 0.1; }
+// 				},100);
+// 				};
+
+// 				// disabled:屬性，不能再按*/
+// //-----------------------------------------------------------方法一
+
+// 				/*var y = this.closest("li"); 
+// 				y.classList.add("remove_gogo");
+// 				console.log(y.classList);
+// 				setTimeout(function(){
+// 					y.remove();
+// 				},1000);*/
+// //-----------------------------------------------------------方法二
+
+// 				console.log(this);
+// 				$(this).closest("li").fadeOut(1000, function(){
+// 					console.log(this);//不確定this指甚麼，直接印出來看
+// 					$(this).remove();
+// 				}); //$符號為飲用jQuery //.closest是往父層找 
+// 					//.remove()一樣是jQuary有寫程式，引用的；如果不寫remove，li僅display:none;而不會消失。
+// //-----------------------------------------------------------方法三
+
+// 			});
+// 		}
+
+	</script>
+</body>
+</html>

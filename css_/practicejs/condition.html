@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>condition</title>
+</head>
+	<h1>condition</h1>
+<body>
+	<script>
+		var store_name = ["A店家","B店家","C店家","D店家","E店家","F店家",];
+        var store_star = [2,3,-1,0,1,4];
+
+        //星等是 -1(含) 以下，就在 console 中顯示「A 店家星等是負的」。
+        //是 0 顆星，就在 console 中顯示「A 店家無獲得星等」。
+        //是 1 顆星，就在 console 中顯示「A 店家星等 1 顆星」。
+        //是 2 顆星，就在 console 中顯示「A 店家星等 2 顆星」。
+        //超過 2 顆星，就在 console 中顯示「A 店家星等超過 2 顆星」。
+
+
+        for(i=0;i<store_name.length;i++){
+            // console.log(i);
+            console.log(store_star[i]);
+
+            // switch(store_star[i]){
+            //     case store_star[i] < 0:
+            //     console.log(store_name[i] + "星等是負的");
+            //     case store_star[i] == 0:
+            //     console.log(store_name[i] + "無獲得星等");
+            //     case store_star[i] == 1:
+            //     console.log(store_name[i] + "星等1顆星");
+            //     case store_star[i] == 2:
+            //     console.log(store_name[i] + "星等2顆星");
+            //     case store_star[i] > 2:
+            //     console.log(store_name[i] + "星等超過2顆星");
+            // }
+
+            
+
+
+            if(store_star[i]<0){
+                console.log(store_name[i] + "星等是負的");
+            }
+            else if(store_star[i]==0){
+                console.log(store_name[i] + "無獲得星等");
+            }
+            else if(store_star[i]==1){
+                console.log(store_name[i] + "星等1顆星");
+            }
+            else if(store_star[i]==2){
+                console.log(store_name[i] + "星等2顆星");
+            }
+            else if(store_star[i]>2){
+                console.log(store_name[i] + "星等超過2顆星");
+            }
+
+            
+        };
+
+
+
+
+	</script>
+</body>
+</html>

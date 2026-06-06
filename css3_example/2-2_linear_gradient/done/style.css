@@ -1,0 +1,95 @@
+@import url(reset.css);
+
+body{
+	padding-top: 50px;
+	background-image: url(html_bg.png);
+	font-family: Arial, Verdana;
+}
+
+.wrapper{
+	width: 1000px;
+	margin: 0 auto;
+	background-color: #fff;
+	padding: 10px;
+}
+
+ul{
+	overflow: hidden;
+
+	/* background-image: linear-gradient(red,black); */
+	/*background-image: linear-gradient(to bottom, green, black);*/
+	/*background-image: linear-gradient(0deg, yellow, black);*/
+	/*background-image: linear-gradient(0deg, #666 0%, #e5e5e5 100%);*/
+	/*background-image: linear-gradient(0deg, #333 0%, #999 10%, #333 15%, #333 90%, #666 100%);*/
+	/*background-image: linear-gradient(0deg, rgba(0,0,0,.5) 0%, rgba(125,90,117) 100%);*/
+	/* background-image: 
+	linear-gradient(60deg,yellow 10%,orange 40%,purple 100%) */
+}
+ul {
+	/* background-color: orange;
+	background-image: url(./banner.jpg);
+	background-size: contain;
+	background-repeat: no-repeat; */
+	background-color: black;
+	background-image: linear-gradient(to right, transparent , yellow);
+}
+
+li{
+	float: left;
+	position: relative;
+}
+
+li:not(:last-child):after{
+	content: '';
+	display: block;
+	width: 1px;
+	height: 10px;
+	background-color: #ccc;
+	position: absolute;
+	right: 0;
+	top: 0;
+	bottom: 0;
+	margin: auto;
+}
+
+a{
+	display: block;
+	width: 200px;
+	line-height: 50px;
+	text-align: center;
+	color: #fff;
+	text-decoration: none;
+
+	/*background-image: linear-gradient(45deg, black, gray);*/
+}
+
+img{
+	display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

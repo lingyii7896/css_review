@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>rwd</title>
+    <style>
+        h1{
+         border: 1px solid blue;
+        color: blue;
+        }
+        a{
+            color: blue;
+            text-decoration: none;
+        }
+        /* 使用 print 這 media type 來指定列印時，要套用的 CSS */
+        @media (min-width: 768px) and (max-width: 991px){
+         h1{
+        border: 1px solid red;
+        color: red;
+         }
+         a{
+         color: red;
+         }
+
+
+
+        }
+    </style>
+</head>
+
+<body>
+    <h1> This is title</h1>
+    <h2>RWD</h2>
+    <a href="#">this is rwd link</a>
+
+</body>
+</html>

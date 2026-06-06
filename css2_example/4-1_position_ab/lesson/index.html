@@ -1,0 +1,116 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<!-- <link href="css/style.css" rel="stylesheet" type="text/css" /> -->
+<link rel="stylesheet" href="./css/reset.css">
+<style>
+  * {
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  .wrapper {
+    width: 1200px;
+    height: 600px;
+    outline: 1px solid #ccc;
+    margin: 150px auto;
+    background-image: url(./img/main_bg.jpg);
+
+    position: relative;
+  }
+  
+  .bigCircle {
+    display: block;
+    width: 300px;
+
+    /* position: absolute;
+    top: 150px;
+    left: 300px; */
+
+    position: relative;
+    top: 166px;
+    left: 303px;
+  }
+
+  .list {
+    outline: 1px solid orange;
+  }
+  .list li {
+    width: 300px;
+    height: 89px;
+    /* outline: 1px solid gray; */
+    background-image: url(./img/list_bg.png);
+  }
+  .list img {
+    width: 60px;
+    float: left;
+    margin: 14px 10px 0 15px;
+  } 
+  h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: darkslateblue;
+    padding-top: 24px;
+  }
+  p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: darkslateblue;
+  }
+
+  .list li {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  .list .item1 {
+    top: 120px;
+    left: 560px;
+  }
+  .list .item2 {
+    top: 220px;
+    left: 623px;
+  }
+  .list .item3 {
+    top: 330px;
+    left: 623px;
+  }
+  .list .item4 {
+    top: 432px;
+    left: 548px;
+  }
+</style>
+<title>Position</title>
+</head>
+
+<body>
+	
+	<div class="wrapper">
+    
+    <img src="img/circle_big.png" alt="" class="bigCircle" />
+
+    <ul class="list">
+      <li class="item1">
+        <img src="img/list_icon1.png" alt="" />
+        <h3>IDEAS 1</h3>
+        <p>Lorem ipsum dolor sit amet.</p>
+      </li>
+      <li class="item2">
+        <img src="img/list_icon2.png" alt="" />
+        <h3>GROW 2</h3>
+        <p>Lorem ipsum dolor sit amet.</p>
+      </li>
+      <li class="item3">
+        <img src="img/list_icon3.png" alt="" />
+        <h3>TIME 3</h3>
+        <p>Lorem ipsum dolor sit amet.</p>
+      </li>
+      <li class="item4">
+        <img src="img/list_icon4.png" alt="" />
+        <h3>WORKS 4</h3>
+        <p>Lorem ipsum dolor sit amet.</p>
+      </li>
+    </ul>
+  </div>
+
+  
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        main {
+            width: 900px;
+            height: 900px;
+            margin: 100px auto;
+            outline: 1px solid #aaa;
+            padding-top: 1px;
+        }
+        div:first-child {
+            margin-top: 14px;
+        }
+        div {
+            margin: 10px 20px;
+            margin-bottom: 30px;
+            /* outline: 1px solid #ccc; */
+
+            display: flex;
+            align-items: center;
+        }
+        p {
+            /* outline: 1px solid orangered; */
+            background-color: lightpink;
+            padding: 10px;
+            min-width: 300px;
+            max-width: 600px;
+        }
+        div::before {
+            content: "";
+            display: block;
+            width: 20px;
+            height: 20px;
+            background-color: lightpink;
+            clip-path: polygon(100% 0, 0 50%, 100% 100%);
+        }
+
+        .you {
+            flex-direction: row;
+        }
+
+        .mine {
+            flex-direction: row-reverse;
+        }
+        .mine::before {
+            clip-path: polygon(100% 50%, 0 0, 0 100%);
+        }
+        .mine p {
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="you"><p>First</p></div>
+        <div class="mine"><p>Secound</p></div>
+        <div class="you"><p>Third</p></div>
+        <div class="mine"><p>Others</p></div>
+        <div class="mine"><p>Others</p></div>
+        <div class="you"><p>Last</p></div>
+        
+        <div class="mine"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad ea aliquam vitae unde. Qui earum, nulla aperiam veritatis cupiditate, fuga minima eveniet unde reprehenderit deleniti harum quisquam eaque praesentium ullam?</p></div>
+        <div class="you"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur eveniet ut nobis sed deleniti dicta, explicabo ipsum ratione adipisci ex alias consectetur illum, ad sint cumque quam quod vitae perspiciatis!</p></div>
+        <div class="you"><p>sint cumque quam sint cumque quam quod vitae perspiciatis!</p></div>
+
+        <img src="https://down-tw.img.susercontent.com/file/tw-50009109-856f4bf7259b111d0f0f00e019d21f36" alt="">
+        <img src="https://down-tw.img.susercontent.com/file/tw-11134207-23020-be01pzo9xzmvf2_tn" alt="">
+    </main>
+</body>
+</html>

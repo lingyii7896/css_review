@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+        .bk {
+            width: 800px;
+            height: 200px;
+            outline: 1px solid orange;
+            margin:  0 auto;
+        }
+        .bk1 {
+            height: auto;
+            overflow: hidden;
+        }
+        .ch {
+            width: 360px;
+            height: 360px;
+            background-color: deepskyblue;
+            display: inline-block;
+            opacity: 0.5;
+
+            float: left;
+        }
+
+        .bk2 {
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <div
+        class="bk bk1"
+    >
+        <section
+         class="ch"
+        >
+            子層
+        </section>
+        區塊一
+    </div>
+    <div
+        class="bk bk2"
+    >
+        區塊二
+    </div>
+</body>
+</html>

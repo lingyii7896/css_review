@@ -1,0 +1,44 @@
+@import url('reset.css');
+
+body{
+	background-image: url(../img/html_bg.jpg);
+}
+.wrapper{
+	width: 1200px;
+	height: 600px;
+	margin: 50px auto;
+	border: 5px solid white;
+}
+.nav{
+	width: 200px;
+	height: 600px;
+	background-color: #fff;
+	/*outline: 1px solid black;*/
+	float: left;
+}
+.nav img{
+	width: 100px;
+	display: block;
+	margin: 50px auto; 
+}
+ul{}
+li{
+margin: 0 10px;
+border-bottom: 1px solid #f6f6f6;
+}
+a{
+	text-decoration: none;
+	display: block;
+	line-height: 50px;
+}
+.contain{
+	float:right;
+}
+
+
+
+
+
+
+
+
